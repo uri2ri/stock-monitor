@@ -7,6 +7,7 @@ import notion_repo as n
 
 @pytest.fixture
 def setup(monkeypatch):
+    monkeypatch.setattr(k.market_turtle, 'buy_permission', lambda *a: (True, 'test'))
     for name, value in [('_auto_trade_configured', True), ('_auto_trade_paused', False),
                         ('_within_trading_hours', True), ('_is_trading_day', True),
                         ('get_access_token', 'dummy')]:
@@ -53,6 +54,17 @@ def test_no_sell_when_sellable_zero(monkeypatch, setup):
     monkeypatch.setattr(k, 'get_current_price', Mock(side_effect=AssertionError('No quote needed')))
     k.run_auto_sell([('page', setup)])
     k.place_market_sell_order.assert_not_called()
+
+
+def test_index_blocks_pyramid_but_not_stop_sell(monkeypatch, setup):
+    monkeypatch.setattr(k.market_turtle, 'buy_permission', lambda *a: (False, '지수 이탈'))
+    monkeypatch.setattr(k, 'get_price_quote', Mock(side_effect=AssertionError('no add quote')))
+    k.run_auto_pyramid([setup])
+    k.place_market_buy_order.assert_not_called()
+    k.get_access_token.assert_not_called()
+    monkeypatch.setattr(k, 'get_current_price', lambda *a: 8900)
+    k.run_auto_sell([('page', setup)])
+    k.place_market_sell_order.assert_called_once()
 
 
 def test_no_pending_sell_skips_holding_lookup_for_pyramid(monkeypatch, setup):

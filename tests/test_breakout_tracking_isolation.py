@@ -184,6 +184,7 @@ def test_order_path_makes_no_tracking_io_and_still_orders(monkeypatch):
     bt.set_store(store)
 
     monkeypatch.setattr(kis_client, "_auto_trade_configured", lambda: True)
+    monkeypatch.setattr(kis_client.market_turtle, "buy_permission", lambda *a: (True, "test"))
     monkeypatch.setattr(kis_client, "_auto_trade_paused", lambda: False)
     monkeypatch.setattr(kis_client, "warn_pending_orders_at_startup", lambda: None)
     monkeypatch.setattr(kis_client, "_within_trading_hours", lambda: True)

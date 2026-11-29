@@ -45,6 +45,7 @@ import requests
 import breakout_tracker
 import core
 import kakao
+import market_turtle
 import notion_repo
 
 # .env 지원 (로컬 테스트용, 없으면 무시)
@@ -1729,6 +1730,17 @@ def run_auto_pyramid(holdings: Optional[list] = None) -> None:
     if not holdings:
         return
 
+    eligible = []
+    for inp in holdings:
+        allowed, reason = market_turtle.buy_permission(inp.market, _today())
+        if allowed:
+            eligible.append(inp)
+        else:
+            logger.info("[%s] 추가매수 보류: %s", inp.ticker, reason)
+    holdings = eligible
+    if not holdings:
+        return
+
     token = get_access_token()
     try:
         balance = get_account_balance(token)
@@ -2775,8 +2787,18 @@ def run_auto_trade(candidates: list[dict]) -> None:
         _track_no_entry_all(candidates, "휴장일 - 자동매수 건너뜀")
         return
 
+    eligible = []
+    for c in candidates:
+        allowed, reason = market_turtle.buy_permission(c.get("market"), _today())
+        if allowed:
+            eligible.append(c)
+        else:
+            logger.info("[%s] 신규매수 보류: %s", c.get("ticker"), reason)
+            _track_no_entry(c, reason)
+    if not eligible:
+        return
     token = get_access_token()
-    selected = select_buy_candidates(token, candidates)
+    selected = select_buy_candidates(token, eligible)
     if not selected:
         logger.info("자동매수 후보 없음 (게이트 통과 0건, 후보 %d건)", len(candidates))
         return

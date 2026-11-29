@@ -124,6 +124,7 @@ def test_pyramid_skipped_entirely(env, monkeypatch):
     그게 안 불렸다면 집계 단계에서 멈춘 것이다.
     """
     _break_notion(monkeypatch)
+    monkeypatch.setattr(kis_client.market_turtle, 'buy_permission', lambda *a: (True, 'test'))
     inp = core.HoldingInput("000001", "종목", "KOSPI", 10_000.0, 10,
                             units=1, corr_group="전기전자")
     monkeypatch.setattr(kis_client, "_within_trading_hours", lambda *a, **k: True)
