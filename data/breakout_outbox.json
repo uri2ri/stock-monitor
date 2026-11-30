@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "641d9126515f4f7eb742c2b34bfba0d5",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "204320",
-          "name": "HL만도",
-          "high20": 36500.0,
-          "price": 37200.0,
-          "atr20": 2090.0
-        },
-        {
-          "__datetime__": "2026-11-30T09:03:40.950869+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "cf511a1296e249ea93831f5e29fcc83e",
       "operation": "record_breakout",
       "args": [
@@ -138,23 +121,6 @@
       }
     },
     {
-      "id": "787575dadba24c2aa144fdbf40f3c2b5",
-      "operation": "_set_outcome",
-      "args": [
-        "204320",
-        "미주문",
-        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        {
-          "__datetime__": "2026-11-30T09:03:50.754498+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "f6579314a6e14ba58cb6a087970e7925",
       "operation": "_set_outcome",
       "args": [
@@ -225,50 +191,6 @@
   ],
   "plans": [
     {
-      "id": "4069d5a9f7c44542b3643ab4be0d577d",
-      "owner": "46326580854:1",
-      "events": [
-        "641d9126515f4f7eb742c2b34bfba0d5",
-        "787575dadba24c2aa144fdbf40f3c2b5"
-      ],
-      "record": {
-        "event_id": "641d9126515f4f7eb742c2b34bfba0d5",
-        "ticker": "204320",
-        "name": "HL만도",
-        "first_detected_at": {
-          "__datetime__": "2026-11-30T09:03:40.950869+09:00"
-        },
-        "first_threshold": 36500.0,
-        "first_price": 37200.0,
-        "first_atr": 2090.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-11-30T09:03:50.754498+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "641d9126515f4f7eb742c2b34bfba0d5",
-        "ticker": "204320",
-        "name": "HL만도",
-        "first_detected_at": {
-          "__datetime__": "2026-11-30T09:03:40.950869+09:00"
-        },
-        "first_threshold": 36500.0,
-        "first_price": 37200.0,
-        "first_atr": 2090.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-11-30T09:03:50.754498+09:00"
-        }
-      },
-      "state": "creating"
-    },
-    {
       "id": "6cab127d2c1a48deb427bde86a09e069",
       "owner": "46326580854:1",
       "events": [
@@ -310,7 +232,7 @@
           "__datetime__": "2026-11-30T09:03:50.776288+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "fe3c7cda6cce4483aa4a4de57d091651",
@@ -552,7 +474,7 @@
     }
   ],
   "prepare_cursor": "e62955fde9ee46e5be20588f632cb113",
-  "deliver_cursor": "4069d5a9f7c44542b3643ab4be0d577d",
+  "deliver_cursor": "6cab127d2c1a48deb427bde86a09e069",
   "excluded_events": [
     {
       "event": {
