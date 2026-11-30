@@ -1,8 +1,89 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "14653e754f9d4aedb0dc0b1d337e4be8",
+  "events": [
+    {
+      "id": "83b266e5e8d24be4a540787e6ac70db0",
+      "operation": "_set_outcome",
+      "args": [
+        "298050",
+        "미주문",
+        "KOSPI 지수 필터: 2026-11-27 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-11-30T14:43:59.041495+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "39fa8d38fd704522880a336fd8920d01",
+      "owner": "46361451337:1",
+      "events": [
+        "83b266e5e8d24be4a540787e6ac70db0"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "32adf84ab1b8404a9ad3783de1469514",
+        "order_no": "",
+        "order_day": null,
+        "key": "4170fc3e-53fc-81ba-9910-eba69220be44",
+        "page_id": "4170fc3e-53fc-81ba-9910-eba69220be44",
+        "name": "HS효성첨단소재",
+        "ticker": "298050",
+        "first_detected_at": {
+          "__datetime__": "2026-11-13T11:13:00+09:00"
+        },
+        "first_threshold": 165300.0,
+        "first_price": 167500.0,
+        "first_atr": 7444.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-11-27 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-11-30T14:43:59.041495+09:00"
+        },
+        "latest_close": 165100.0,
+        "latest_date": {
+          "__date__": "2026-11-27"
+        },
+        "latest_atr": 7780.0,
+        "latest_line": 167600.0,
+        "change_pct": -0.12,
+        "atr_mult": -0.03,
+        "dist_to_line": 2500.0,
+        "dist_to_line_atr": 0.32,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4170fc3e-53fc-81ba-9910-eba69220be44",
+      "fields": {
+        "outcome_reason": "KOSPI 지수 필터: 2026-11-27 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-11-30T14:43:59.041495+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "cfeb5ae3757d4201bfaebaf7bceafee1",
   "deliver_cursor": "752784e561f84179bcda3a82558a776a",
   "excluded_events": [
     {
