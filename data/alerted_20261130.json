@@ -14,7 +14,9 @@
       "value_avg_20": 9207665372.0,
       "value_avg_5": 10543553940.0,
       "vol_active_days": 3,
-      "status": "진입가능"
+      "status": "진입가능",
+      "price_10am": 37400.0,
+      "time_10am": "10:03"
     },
     "439260": {
       "time": "09:03",
@@ -29,7 +31,9 @@
       "value_avg_20": 1718602168.0,
       "value_avg_5": 1334485250.0,
       "vol_active_days": 0,
-      "status": "진입가능"
+      "status": "진입가능",
+      "price_10am": 38600.0,
+      "time_10am": "10:03"
     },
     "032190": {
       "time": "09:03",
@@ -44,7 +48,9 @@
       "value_avg_20": 899624941.0,
       "value_avg_5": 1008839320.0,
       "vol_active_days": 3,
-      "status": "진입가능"
+      "status": "진입가능",
+      "price_10am": 17540.0,
+      "time_10am": "10:03"
     },
     "009450": {
       "time": "09:03",
@@ -59,7 +65,9 @@
       "value_avg_20": 2132279000.0,
       "value_avg_5": 1362038700.0,
       "vol_active_days": 0,
-      "status": "진입가능"
+      "status": "진입가능",
+      "price_10am": 63300.0,
+      "time_10am": "10:03"
     },
     "005940": {
       "time": "09:03",
@@ -74,7 +82,9 @@
       "value_avg_20": 10810584572.0,
       "value_avg_5": 10610945320.0,
       "vol_active_days": 1,
-      "status": "진입가능"
+      "status": "진입가능",
+      "price_10am": 25750.0,
+      "time_10am": "10:03"
     },
     "454910": {
       "time": "09:03",
@@ -89,7 +99,9 @@
       "value_avg_20": 15865231522.0,
       "value_avg_5": 23777221640.0,
       "vol_active_days": 5,
-      "status": "진입가능"
+      "status": "진입가능",
+      "price_10am": 56800.0,
+      "time_10am": "10:03"
     },
     "212560": {
       "time": "09:03",
@@ -104,7 +116,9 @@
       "value_avg_20": 1008211621.0,
       "value_avg_5": 2210550060.0,
       "vol_active_days": 4,
-      "status": "진입가능"
+      "status": "진입가능",
+      "price_10am": 11060.0,
+      "time_10am": "10:03"
     },
     "060720": {
       "time": "09:03",
@@ -119,7 +133,9 @@
       "value_avg_20": 12324162414.0,
       "value_avg_5": 46658483364.0,
       "vol_active_days": 4,
-      "status": "추격금지"
+      "status": "추격금지",
+      "price_10am": 16930.0,
+      "time_10am": "10:03"
     },
     "203650": {
       "time": "09:03",
@@ -134,7 +150,9 @@
       "value_avg_20": 3435190637.0,
       "value_avg_5": 5161591850.0,
       "vol_active_days": 3,
-      "status": "추격금지"
+      "status": "추격금지",
+      "price_10am": 2630.0,
+      "time_10am": "10:03"
     },
     "389650": {
       "time": "09:13",
@@ -149,7 +167,9 @@
       "value_avg_20": 600455360.0,
       "value_avg_5": 619820440.0,
       "vol_active_days": 2,
-      "status": "진입가능"
+      "status": "진입가능",
+      "price_10am": 32200.0,
+      "time_10am": "10:03"
     },
     "078600": {
       "time": "09:13",
@@ -164,6 +184,23 @@
       "value_avg_20": 22184198345.0,
       "value_avg_5": 28685348840.0,
       "vol_active_days": 2,
+      "status": "진입가능",
+      "price_10am": 100500.0,
+      "time_10am": "10:03"
+    },
+    "042510": {
+      "time": "10:03",
+      "name": "라온시큐어",
+      "sector": "IT 서비스",
+      "market": "KOSDAQ",
+      "price": 21200.0,
+      "high20": 20800.0,
+      "atr20": 2013.0,
+      "gap_atr": 0.199,
+      "unit_shares": 248,
+      "value_avg_20": 30465592046.0,
+      "value_avg_5": 50680603568.0,
+      "vol_active_days": 3,
       "status": "진입가능"
     }
   }
