@@ -1,8 +1,89 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "8a085bcdae414d19bfdb22b9430805d4",
+  "events": [
+    {
+      "id": "acb88c629da54dc0903fbb14ef9f5700",
+      "operation": "_set_outcome",
+      "args": [
+        "003570",
+        "미주문",
+        "KOSPI 지수 필터: 2026-11-27 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-11-30T15:14:04.474025+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "a75be431c22440ed98be7d8cb6178c48",
+      "owner": "46364780355:1",
+      "events": [
+        "acb88c629da54dc0903fbb14ef9f5700"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "f1857e2b86a543cca7a7d4afd0b45c8a",
+        "order_no": "",
+        "order_day": null,
+        "key": "4220fc3e-53fc-816a-8e9a-d1942d7eb43e",
+        "page_id": "4220fc3e-53fc-816a-8e9a-d1942d7eb43e",
+        "name": "SNT다이내믹스",
+        "ticker": "003570",
+        "first_detected_at": {
+          "__datetime__": "2026-11-24T14:53:00+09:00"
+        },
+        "first_threshold": 30700.0,
+        "first_price": 30850.0,
+        "first_atr": 1799.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-11-27 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-11-30T15:14:04.474025+09:00"
+        },
+        "latest_close": 30500.0,
+        "latest_date": {
+          "__date__": "2026-11-27"
+        },
+        "latest_atr": 1756.0,
+        "latest_line": 31500.0,
+        "change_pct": -0.65,
+        "atr_mult": -0.11,
+        "dist_to_line": 1000.0,
+        "dist_to_line_atr": 0.57,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4220fc3e-53fc-816a-8e9a-d1942d7eb43e",
+      "fields": {
+        "outcome_reason": "KOSPI 지수 필터: 2026-11-27 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-11-30T15:14:04.474025+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "581c484989a4489186b4029016e46ffb",
   "deliver_cursor": "39fa8d38fd704522880a336fd8920d01",
   "excluded_events": [
     {
