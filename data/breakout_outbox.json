@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "e3dc23a31c2249c6b0f4c969db8ef1a2",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "032190",
-          "name": "다우데이타",
-          "high20": 17150.0,
-          "price": 17460.0,
-          "atr20": 686.0
-        },
-        {
-          "__datetime__": "2026-11-30T09:03:40.950869+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "9278ac38d2d8426f97888182bd3f7cd6",
       "operation": "record_breakout",
       "args": [
@@ -104,23 +87,6 @@
       }
     },
     {
-      "id": "6c489534e4ac4eb59c1605ebd2582e3f",
-      "operation": "_set_outcome",
-      "args": [
-        "032190",
-        "미주문",
-        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        {
-          "__datetime__": "2026-11-30T09:03:50.795004+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "12b27109415549aa93196f207f10ede5",
       "operation": "_set_outcome",
       "args": [
@@ -156,50 +122,6 @@
     }
   ],
   "plans": [
-    {
-      "id": "fe3c7cda6cce4483aa4a4de57d091651",
-      "owner": "46326580854:1",
-      "events": [
-        "e3dc23a31c2249c6b0f4c969db8ef1a2",
-        "6c489534e4ac4eb59c1605ebd2582e3f"
-      ],
-      "record": {
-        "event_id": "e3dc23a31c2249c6b0f4c969db8ef1a2",
-        "ticker": "032190",
-        "name": "다우데이타",
-        "first_detected_at": {
-          "__datetime__": "2026-11-30T09:03:40.950869+09:00"
-        },
-        "first_threshold": 17150.0,
-        "first_price": 17460.0,
-        "first_atr": 686.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-11-30T09:03:50.795004+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "e3dc23a31c2249c6b0f4c969db8ef1a2",
-        "ticker": "032190",
-        "name": "다우데이타",
-        "first_detected_at": {
-          "__datetime__": "2026-11-30T09:03:40.950869+09:00"
-        },
-        "first_threshold": 17150.0,
-        "first_price": 17460.0,
-        "first_atr": 686.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-11-30T09:03:50.795004+09:00"
-        }
-      },
-      "state": "creating"
-    },
     {
       "id": "0338a81c647c4a4482e1796cff716fbd",
       "owner": "46326580854:1",
@@ -242,7 +164,7 @@
           "__datetime__": "2026-11-30T09:03:50.831643+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "3d93f741fb624bc7b53bbb2c413bf5b0",
@@ -396,7 +318,7 @@
     }
   ],
   "prepare_cursor": "e62955fde9ee46e5be20588f632cb113",
-  "deliver_cursor": "fe3c7cda6cce4483aa4a4de57d091651",
+  "deliver_cursor": "0338a81c647c4a4482e1796cff716fbd",
   "excluded_events": [
     {
       "event": {
