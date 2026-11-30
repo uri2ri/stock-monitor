@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "c022887cf8774fd992f2eb2ba8449c9b",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "212560",
-          "name": "네오오토",
-          "high20": 11380.0,
-          "price": 11560.0,
-          "atr20": 770.0
-        },
-        {
-          "__datetime__": "2026-11-30T09:03:40.950869+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "79fd5aea472a437e91c420b9f130ffac",
       "operation": "record_breakout",
       "args": [
@@ -68,70 +51,9 @@
         "order_day": null,
         "identity": null
       }
-    },
-    {
-      "id": "e62955fde9ee46e5be20588f632cb113",
-      "operation": "_set_outcome",
-      "args": [
-        "212560",
-        "미주문",
-        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        {
-          "__datetime__": "2026-11-30T09:03:50.869407+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
     }
   ],
   "plans": [
-    {
-      "id": "3d93f741fb624bc7b53bbb2c413bf5b0",
-      "owner": "46326580854:1",
-      "events": [
-        "c022887cf8774fd992f2eb2ba8449c9b",
-        "e62955fde9ee46e5be20588f632cb113"
-      ],
-      "record": {
-        "event_id": "c022887cf8774fd992f2eb2ba8449c9b",
-        "ticker": "212560",
-        "name": "네오오토",
-        "first_detected_at": {
-          "__datetime__": "2026-11-30T09:03:40.950869+09:00"
-        },
-        "first_threshold": 11380.0,
-        "first_price": 11560.0,
-        "first_atr": 770.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-11-30T09:03:50.869407+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "c022887cf8774fd992f2eb2ba8449c9b",
-        "ticker": "212560",
-        "name": "네오오토",
-        "first_detected_at": {
-          "__datetime__": "2026-11-30T09:03:40.950869+09:00"
-        },
-        "first_threshold": 11380.0,
-        "first_price": 11560.0,
-        "first_atr": 770.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-11-30T09:03:50.869407+09:00"
-        }
-      },
-      "state": "creating"
-    },
     {
       "id": "1b6d92ff299e4052a2eb7326ed3a3c27",
       "owner": "46326580854:1",
@@ -174,7 +96,7 @@
           "__datetime__": "2026-11-30T09:03:40.950869+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "81f8e72473c84bd199ddbfe778245cf4",
@@ -240,7 +162,7 @@
     }
   ],
   "prepare_cursor": "e62955fde9ee46e5be20588f632cb113",
-  "deliver_cursor": "3d93f741fb624bc7b53bbb2c413bf5b0",
+  "deliver_cursor": "1b6d92ff299e4052a2eb7326ed3a3c27",
   "excluded_events": [
     {
       "event": {
