@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "9278ac38d2d8426f97888182bd3f7cd6",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "005940",
-          "name": "NH투자증권",
-          "high20": 24600.0,
-          "price": 25075.0,
-          "atr20": 1048.0
-        },
-        {
-          "__datetime__": "2026-11-30T09:03:40.950869+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "c022887cf8774fd992f2eb2ba8449c9b",
       "operation": "record_breakout",
       "args": [
@@ -87,23 +70,6 @@
       }
     },
     {
-      "id": "12b27109415549aa93196f207f10ede5",
-      "operation": "_set_outcome",
-      "args": [
-        "005940",
-        "미주문",
-        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        {
-          "__datetime__": "2026-11-30T09:03:50.831643+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "e62955fde9ee46e5be20588f632cb113",
       "operation": "_set_outcome",
       "args": [
@@ -122,50 +88,6 @@
     }
   ],
   "plans": [
-    {
-      "id": "0338a81c647c4a4482e1796cff716fbd",
-      "owner": "46326580854:1",
-      "events": [
-        "9278ac38d2d8426f97888182bd3f7cd6",
-        "12b27109415549aa93196f207f10ede5"
-      ],
-      "record": {
-        "event_id": "9278ac38d2d8426f97888182bd3f7cd6",
-        "ticker": "005940",
-        "name": "NH투자증권",
-        "first_detected_at": {
-          "__datetime__": "2026-11-30T09:03:40.950869+09:00"
-        },
-        "first_threshold": 24600.0,
-        "first_price": 25075.0,
-        "first_atr": 1048.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-11-30T09:03:50.831643+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "9278ac38d2d8426f97888182bd3f7cd6",
-        "ticker": "005940",
-        "name": "NH투자증권",
-        "first_detected_at": {
-          "__datetime__": "2026-11-30T09:03:40.950869+09:00"
-        },
-        "first_threshold": 24600.0,
-        "first_price": 25075.0,
-        "first_atr": 1048.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-11-30T09:03:50.831643+09:00"
-        }
-      },
-      "state": "creating"
-    },
     {
       "id": "3d93f741fb624bc7b53bbb2c413bf5b0",
       "owner": "46326580854:1",
@@ -208,7 +130,7 @@
           "__datetime__": "2026-11-30T09:03:50.869407+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "1b6d92ff299e4052a2eb7326ed3a3c27",
@@ -318,7 +240,7 @@
     }
   ],
   "prepare_cursor": "e62955fde9ee46e5be20588f632cb113",
-  "deliver_cursor": "0338a81c647c4a4482e1796cff716fbd",
+  "deliver_cursor": "3d93f741fb624bc7b53bbb2c413bf5b0",
   "excluded_events": [
     {
       "event": {
