@@ -1,8 +1,88 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "a304bbe3252744c39bb1a29c7cf741e9",
+  "events": [
+    {
+      "id": "c6e90d3af21c4ae3bef5e38e8ec2414c",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "086960",
+          "name": "MDS테크",
+          "high20": 2185.0,
+          "price": 2190.0,
+          "atr20": 130.0
+        },
+        {
+          "__datetime__": "2026-12-01T11:43:40.554194+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "21e00c8f470f4aa2943f7cc60576fdf8",
+      "operation": "_set_outcome",
+      "args": [
+        "086960",
+        "미주문",
+        "KOSDAQ 지수 필터: 2026-11-30 마감 기준 · 2026-11-06 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-01T11:44:00.347568+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "5ea82c1d34c84580b7ecf119939f5435",
+      "owner": "46563174591:1",
+      "events": [
+        "c6e90d3af21c4ae3bef5e38e8ec2414c",
+        "21e00c8f470f4aa2943f7cc60576fdf8"
+      ],
+      "record": {
+        "event_id": "c6e90d3af21c4ae3bef5e38e8ec2414c",
+        "ticker": "086960",
+        "name": "MDS테크",
+        "first_detected_at": {
+          "__datetime__": "2026-12-01T11:43:40.554194+09:00"
+        },
+        "first_threshold": 2185.0,
+        "first_price": 2190.0,
+        "first_atr": 130.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "KOSDAQ 지수 필터: 2026-11-30 마감 기준 · 2026-11-06 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-01T11:44:00.347568+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "c6e90d3af21c4ae3bef5e38e8ec2414c",
+        "ticker": "086960",
+        "name": "MDS테크",
+        "first_detected_at": {
+          "__datetime__": "2026-12-01T11:43:40.554194+09:00"
+        },
+        "first_threshold": 2185.0,
+        "first_price": 2190.0,
+        "first_atr": 130.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "KOSDAQ 지수 필터: 2026-11-30 마감 기준 · 2026-11-06 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-01T11:44:00.347568+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "0f4fb93068ed4195a3f0877662e43094",
   "deliver_cursor": "4f44415b7b9246ce8cea67a53de0e622",
   "excluded_events": [
     {
