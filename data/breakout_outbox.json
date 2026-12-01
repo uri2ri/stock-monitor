@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "be2e1187d81448a98926d896892c91c4",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "380550",
-          "name": "뉴로핏",
-          "high20": 6310.0,
-          "price": 6530.0,
-          "atr20": 581.0
-        },
-        {
-          "__datetime__": "2026-12-01T09:03:36.052618+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "546795903d5745d5b7dfeec6ddb9a786",
       "operation": "record_breakout",
       "args": [
@@ -325,23 +308,6 @@
       }
     },
     {
-      "id": "e8620d605e1448c09c5a8f3a1c860026",
-      "operation": "_set_outcome",
-      "args": [
-        "380550",
-        "미주문",
-        "야간 스캔 신선도 불량(scan_date=20261127) - 신규 진입 보류",
-        {
-          "__datetime__": "2026-12-01T09:03:36.052618+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "18f95fae29a140aea25bcafe0582f9ac",
       "operation": "_set_outcome",
       "args": [
@@ -395,50 +361,6 @@
   ],
   "plans": [
     {
-      "id": "2116d2ed5ab64d5a8544af7a81354858",
-      "owner": "46541913695:1",
-      "events": [
-        "be2e1187d81448a98926d896892c91c4",
-        "e8620d605e1448c09c5a8f3a1c860026"
-      ],
-      "record": {
-        "event_id": "be2e1187d81448a98926d896892c91c4",
-        "ticker": "380550",
-        "name": "뉴로핏",
-        "first_detected_at": {
-          "__datetime__": "2026-12-01T09:03:36.052618+09:00"
-        },
-        "first_threshold": 6310.0,
-        "first_price": 6530.0,
-        "first_atr": 581.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261127) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-01T09:03:36.052618+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "be2e1187d81448a98926d896892c91c4",
-        "ticker": "380550",
-        "name": "뉴로핏",
-        "first_detected_at": {
-          "__datetime__": "2026-12-01T09:03:36.052618+09:00"
-        },
-        "first_threshold": 6310.0,
-        "first_price": 6530.0,
-        "first_atr": 581.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261127) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-01T09:03:36.052618+09:00"
-        }
-      },
-      "state": "creating"
-    },
-    {
       "id": "9cff529f281b4e9e9568018e124ca8a4",
       "owner": "46541913695:1",
       "events": [
@@ -480,7 +402,7 @@
           "__datetime__": "2026-12-01T09:03:36.052618+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "f2a049fe696d43d4bbe61c6318218e12",
@@ -1644,7 +1566,7 @@
     }
   ],
   "prepare_cursor": "63813fe412ac40ff9d6c28f1155d5891",
-  "deliver_cursor": "2116d2ed5ab64d5a8544af7a81354858",
+  "deliver_cursor": "9cff529f281b4e9e9568018e124ca8a4",
   "excluded_events": [
     {
       "event": {
