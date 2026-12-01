@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "fa0d064435644b02a04aaa157c141f24",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "024850",
-          "name": "HLB이노베이션",
-          "high20": 18010.0,
-          "price": 19320.0,
-          "atr20": 1397.0
-        },
-        {
-          "__datetime__": "2026-12-01T10:53:40.767287+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "e042e748d67c4e1d9e66daca2f4becca",
       "operation": "record_breakout",
       "args": [
@@ -119,23 +102,6 @@
         }
       ],
       "kwargs": {}
-    },
-    {
-      "id": "5d69d6cd1184484ca15db06a1f7a6b6d",
-      "operation": "_set_outcome",
-      "args": [
-        "024850",
-        "미주문",
-        "추격 구간(+0.94N) - 매수 대상 제외",
-        {
-          "__datetime__": "2026-12-01T10:53:40.767287+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
     },
     {
       "id": "cb770b5febf046ae8cd6be4fae39a70b",
@@ -446,50 +412,6 @@
   ],
   "plans": [
     {
-      "id": "00b01872e8554913ab4b23b88d2f5228",
-      "owner": "46556829600:1",
-      "events": [
-        "fa0d064435644b02a04aaa157c141f24",
-        "5d69d6cd1184484ca15db06a1f7a6b6d"
-      ],
-      "record": {
-        "event_id": "fa0d064435644b02a04aaa157c141f24",
-        "ticker": "024850",
-        "name": "HLB이노베이션",
-        "first_detected_at": {
-          "__datetime__": "2026-12-01T10:53:40.767287+09:00"
-        },
-        "first_threshold": 18010.0,
-        "first_price": 19320.0,
-        "first_atr": 1397.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "추격 구간(+0.94N) - 매수 대상 제외",
-        "outcome_at": {
-          "__datetime__": "2026-12-01T10:53:40.767287+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "fa0d064435644b02a04aaa157c141f24",
-        "ticker": "024850",
-        "name": "HLB이노베이션",
-        "first_detected_at": {
-          "__datetime__": "2026-12-01T10:53:40.767287+09:00"
-        },
-        "first_threshold": 18010.0,
-        "first_price": 19320.0,
-        "first_atr": 1397.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "추격 구간(+0.94N) - 매수 대상 제외",
-        "outcome_at": {
-          "__datetime__": "2026-12-01T10:53:40.767287+09:00"
-        }
-      },
-      "state": "creating"
-    },
-    {
       "id": "e37b92e044304e9bbd1f863549bdba33",
       "owner": "46556829600:1",
       "events": [
@@ -531,7 +453,7 @@
           "__datetime__": "2026-12-01T10:54:06.642654+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "186d2f55395a4a6cb25f81225965b044",
@@ -1495,7 +1417,7 @@
     }
   ],
   "prepare_cursor": "18868ed0122243c58bd154b9a7f87e36",
-  "deliver_cursor": "00b01872e8554913ab4b23b88d2f5228",
+  "deliver_cursor": "e37b92e044304e9bbd1f863549bdba33",
   "excluded_events": [
     {
       "event": {
