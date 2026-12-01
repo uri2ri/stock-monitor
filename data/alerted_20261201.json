@@ -509,6 +509,36 @@
       "value_avg_5": 5799095923.0,
       "vol_active_days": 5,
       "status": "추격금지"
+    },
+    "033500": {
+      "time": "11:03",
+      "name": "동성화인텍",
+      "sector": "화학",
+      "market": "KOSDAQ",
+      "price": 12800.0,
+      "high20": 12790.0,
+      "atr20": 659.0,
+      "gap_atr": 0.015,
+      "unit_shares": 758,
+      "value_avg_20": 1336536632.0,
+      "value_avg_5": 1757457634.0,
+      "vol_active_days": 3,
+      "status": "진입가능"
+    },
+    "486990": {
+      "time": "11:03",
+      "name": "노타",
+      "sector": "IT 서비스",
+      "market": "KOSDAQ",
+      "price": 14400.0,
+      "high20": 14240.0,
+      "atr20": 1109.0,
+      "gap_atr": 0.144,
+      "unit_shares": 450,
+      "value_avg_20": 2190833992.0,
+      "value_avg_5": 3199100552.0,
+      "vol_active_days": 3,
+      "status": "진입가능"
     }
   }
 }
