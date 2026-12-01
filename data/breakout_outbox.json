@@ -1,90 +1,9 @@
 {
   "version": 1,
-  "events": [
-    {
-      "id": "6172c6f8b4cf49b68c1848eb51205352",
-      "operation": "_set_outcome",
-      "args": [
-        "089230",
-        "미주문",
-        "KOSDAQ 지수 필터: 2026-11-30 마감 기준 · 2026-11-06 종가 10일 저가 이탈",
-        {
-          "__datetime__": "2026-12-01T13:34:00.622223+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    }
-  ],
-  "plans": [
-    {
-      "id": "2778c94b009a498799bc3106bb796dc0",
-      "owner": "46576540333:1",
-      "events": [
-        "6172c6f8b4cf49b68c1848eb51205352"
-      ],
-      "record": {
-        "account_type": "",
-        "account_key": "",
-        "order_side": "",
-        "order_qty": null,
-        "filled_qty": null,
-        "unverified_qty": null,
-        "execution_price": null,
-        "execution_state": "",
-        "execution_checked_at": null,
-        "event_id": "48c86e549d364350b417a6fb95da95ef",
-        "order_no": "",
-        "order_day": null,
-        "key": "3fe0fc3e-53fc-81bd-a645-fdb5f88278cb",
-        "page_id": "3fe0fc3e-53fc-81bd-a645-fdb5f88278cb",
-        "name": "THE E&M",
-        "ticker": "089230",
-        "first_detected_at": {
-          "__datetime__": "2026-10-19T10:13:00+09:00"
-        },
-        "first_threshold": 2470.0,
-        "first_price": 2475.0,
-        "first_atr": 227.0,
-        "status": "추적중",
-        "closed_reason": "",
-        "closed_at": null,
-        "outcome": "미주문",
-        "outcome_reason": "KOSDAQ 지수 필터: 2026-11-30 마감 기준 · 2026-11-06 종가 10일 저가 이탈",
-        "outcome_at": {
-          "__datetime__": "2026-12-01T13:34:00.622223+09:00"
-        },
-        "latest_close": 2325.0,
-        "latest_date": {
-          "__date__": "2026-11-30"
-        },
-        "latest_atr": 241.0,
-        "latest_line": 2515.0,
-        "change_pct": -5.87,
-        "atr_mult": -0.64,
-        "dist_to_line": 190.0,
-        "dist_to_line_atr": 0.79,
-        "level_state": "최초선아래",
-        "new_breakout": "미해당",
-        "refresh_state": "갱신됨",
-        "refresh_note": "",
-        "user_memo": ""
-      },
-      "page_id": "3fe0fc3e-53fc-81bd-a645-fdb5f88278cb",
-      "fields": {
-        "outcome_reason": "KOSDAQ 지수 필터: 2026-11-30 마감 기준 · 2026-11-06 종가 10일 저가 이탈",
-        "outcome_at": {
-          "__datetime__": "2026-12-01T13:34:00.622223+09:00"
-        }
-      },
-      "state": "queued"
-    }
-  ],
+  "events": [],
+  "plans": [],
   "prepare_cursor": "e6b5ff12be924b3b9d34a571cb8d8397",
-  "deliver_cursor": "1a49e70ed2d24a94913da22f3becf4b5",
+  "deliver_cursor": "2778c94b009a498799bc3106bb796dc0",
   "excluded_events": [
     {
       "event": {
