@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "e042e748d67c4e1d9e66daca2f4becca",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "267260",
-          "name": "HD현대일렉트릭",
-          "high20": 459500.0,
-          "price": 461000.0,
-          "atr20": 33410.0
-        },
-        {
-          "__datetime__": "2026-12-01T10:53:40.767287+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "c74a570d5cd442f6b2c4d947bf73bb69",
       "operation": "record_breakout",
       "args": [
@@ -112,23 +95,6 @@
         "추격 구간(+0.62N) - 매수 대상 제외",
         {
           "__datetime__": "2026-12-01T10:53:40.767287+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
-      "id": "519ec41b70af4ba0ba6c3b2b973276b5",
-      "operation": "_set_outcome",
-      "args": [
-        "267260",
-        "미주문",
-        "KOSPI 지수 필터: 2026-11-30 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
-        {
-          "__datetime__": "2026-12-01T10:54:06.642654+09:00"
         }
       ],
       "kwargs": {
@@ -412,50 +378,6 @@
   ],
   "plans": [
     {
-      "id": "e37b92e044304e9bbd1f863549bdba33",
-      "owner": "46556829600:1",
-      "events": [
-        "e042e748d67c4e1d9e66daca2f4becca",
-        "519ec41b70af4ba0ba6c3b2b973276b5"
-      ],
-      "record": {
-        "event_id": "e042e748d67c4e1d9e66daca2f4becca",
-        "ticker": "267260",
-        "name": "HD현대일렉트릭",
-        "first_detected_at": {
-          "__datetime__": "2026-12-01T10:53:40.767287+09:00"
-        },
-        "first_threshold": 459500.0,
-        "first_price": 461000.0,
-        "first_atr": 33410.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "KOSPI 지수 필터: 2026-11-30 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
-        "outcome_at": {
-          "__datetime__": "2026-12-01T10:54:06.642654+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "e042e748d67c4e1d9e66daca2f4becca",
-        "ticker": "267260",
-        "name": "HD현대일렉트릭",
-        "first_detected_at": {
-          "__datetime__": "2026-12-01T10:53:40.767287+09:00"
-        },
-        "first_threshold": 459500.0,
-        "first_price": 461000.0,
-        "first_atr": 33410.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "KOSPI 지수 필터: 2026-11-30 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
-        "outcome_at": {
-          "__datetime__": "2026-12-01T10:54:06.642654+09:00"
-        }
-      },
-      "state": "creating"
-    },
-    {
       "id": "186d2f55395a4a6cb25f81225965b044",
       "owner": "46556829600:1",
       "events": [
@@ -497,7 +419,7 @@
           "__datetime__": "2026-12-01T10:54:06.688119+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "c33a69ae1e4141c388eb58c49350526e",
@@ -1417,7 +1339,7 @@
     }
   ],
   "prepare_cursor": "18868ed0122243c58bd154b9a7f87e36",
-  "deliver_cursor": "e37b92e044304e9bbd1f863549bdba33",
+  "deliver_cursor": "186d2f55395a4a6cb25f81225965b044",
   "excluded_events": [
     {
       "event": {
