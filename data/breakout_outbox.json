@@ -1,26 +1,8 @@
 {
   "version": 1,
-  "events": [
-    {
-      "id": "38016e510b2f49c8aa92d82c5f7d2bec",
-      "operation": "_set_outcome",
-      "args": [
-        "042510",
-        "미주문",
-        "야간 스캔 신선도 불량(scan_date=20261127) - 신규 진입 보류",
-        {
-          "__datetime__": "2026-12-01T09:23:33.816549+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    }
-  ],
+  "events": [],
   "plans": [],
-  "prepare_cursor": "701445e0876e4dd0b13763edfe01863e",
+  "prepare_cursor": "e62388633c8a48f9b919c014e8d5cf91",
   "deliver_cursor": "16f73f4027774a269a66a096afd6206b",
   "excluded_events": [
     {
