@@ -17,6 +17,57 @@
         "order_day": null,
         "identity": null
       }
+    },
+    {
+      "id": "1eb425c19ca747c3809481d6530134cb",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "347850",
+          "name": "디앤디파마텍",
+          "high20": 44900.0,
+          "price": 45300.0,
+          "atr20": 3698.0
+        },
+        {
+          "__datetime__": "2026-12-01T09:13:44.187963+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "a3521d4fa97e4ca8b1ba7fbff89c7f6d",
+      "operation": "_set_outcome",
+      "args": [
+        "347850",
+        "미주문",
+        "야간 스캔 신선도 불량(scan_date=20261127) - 신규 진입 보류",
+        {
+          "__datetime__": "2026-12-01T09:13:44.187963+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "701445e0876e4dd0b13763edfe01863e",
+      "operation": "_set_outcome",
+      "args": [
+        "042510",
+        "미주문",
+        "야간 스캔 신선도 불량(scan_date=20261127) - 신규 진입 보류",
+        {
+          "__datetime__": "2026-12-01T09:13:44.187963+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
     }
   ],
   "plans": [
@@ -79,9 +130,53 @@
         }
       },
       "state": "queued"
+    },
+    {
+      "id": "16f73f4027774a269a66a096afd6206b",
+      "owner": "46543338886:1",
+      "events": [
+        "1eb425c19ca747c3809481d6530134cb",
+        "a3521d4fa97e4ca8b1ba7fbff89c7f6d"
+      ],
+      "record": {
+        "event_id": "1eb425c19ca747c3809481d6530134cb",
+        "ticker": "347850",
+        "name": "디앤디파마텍",
+        "first_detected_at": {
+          "__datetime__": "2026-12-01T09:13:44.187963+09:00"
+        },
+        "first_threshold": 44900.0,
+        "first_price": 45300.0,
+        "first_atr": 3698.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261127) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-01T09:13:44.187963+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "1eb425c19ca747c3809481d6530134cb",
+        "ticker": "347850",
+        "name": "디앤디파마텍",
+        "first_detected_at": {
+          "__datetime__": "2026-12-01T09:13:44.187963+09:00"
+        },
+        "first_threshold": 44900.0,
+        "first_price": 45300.0,
+        "first_atr": 3698.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261127) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-01T09:13:44.187963+09:00"
+        }
+      },
+      "state": "queued"
     }
   ],
-  "prepare_cursor": "63813fe412ac40ff9d6c28f1155d5891",
+  "prepare_cursor": "701445e0876e4dd0b13763edfe01863e",
   "deliver_cursor": "ea57087e0b8f40dea6e2defe483808c2",
   "excluded_events": [
     {
