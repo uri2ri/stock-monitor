@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "259f2b0e94c24cb4896dfaea2cb171e4",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "011070",
-          "name": "LG이노텍",
-          "high20": 320500.0,
-          "price": 321000.0,
-          "atr20": 27833.0
-        },
-        {
-          "__datetime__": "2026-12-02T09:53:34.788681+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "f9b388e86c6c41598192081a740ec50d",
       "operation": "record_breakout",
       "args": [
@@ -34,23 +17,6 @@
         }
       ],
       "kwargs": {}
-    },
-    {
-      "id": "9dcf0367361f4237bae4bf4ff0757afe",
-      "operation": "_set_outcome",
-      "args": [
-        "011070",
-        "미주문",
-        "야간 스캔 신선도 불량(scan_date=20261130) - 신규 진입 보류",
-        {
-          "__datetime__": "2026-12-02T09:53:34.788681+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
     },
     {
       "id": "d7e99ff814c744f7b081b8714a69e008",
@@ -71,50 +37,6 @@
     }
   ],
   "plans": [
-    {
-      "id": "7d5d0c2c147446f496319916bd8ce7de",
-      "owner": "46782648891:1",
-      "events": [
-        "259f2b0e94c24cb4896dfaea2cb171e4",
-        "9dcf0367361f4237bae4bf4ff0757afe"
-      ],
-      "record": {
-        "event_id": "259f2b0e94c24cb4896dfaea2cb171e4",
-        "ticker": "011070",
-        "name": "LG이노텍",
-        "first_detected_at": {
-          "__datetime__": "2026-12-02T09:53:34.788681+09:00"
-        },
-        "first_threshold": 320500.0,
-        "first_price": 321000.0,
-        "first_atr": 27833.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261130) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-02T09:53:34.788681+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "259f2b0e94c24cb4896dfaea2cb171e4",
-        "ticker": "011070",
-        "name": "LG이노텍",
-        "first_detected_at": {
-          "__datetime__": "2026-12-02T09:53:34.788681+09:00"
-        },
-        "first_threshold": 320500.0,
-        "first_price": 321000.0,
-        "first_atr": 27833.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261130) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-02T09:53:34.788681+09:00"
-        }
-      },
-      "state": "creating"
-    },
     {
       "id": "fb083f6abe3949e1b0c1e3aa9715605d",
       "owner": "46782648891:1",
@@ -157,11 +79,11 @@
           "__datetime__": "2026-12-02T09:53:34.788681+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     }
   ],
   "prepare_cursor": "874a5044795949b09b76bcce1865a9fd",
-  "deliver_cursor": "7d5d0c2c147446f496319916bd8ce7de",
+  "deliver_cursor": "fb083f6abe3949e1b0c1e3aa9715605d",
   "excluded_events": [
     {
       "event": {
