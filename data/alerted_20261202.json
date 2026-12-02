@@ -210,6 +210,51 @@
       "value_avg_5": 27983206530.0,
       "vol_active_days": 3,
       "status": "진입가능"
+    },
+    "012030": {
+      "time": "09:13",
+      "name": "DB",
+      "sector": "IT 서비스",
+      "market": "KOSPI",
+      "price": 2545.0,
+      "high20": 2530.0,
+      "atr20": 160.0,
+      "gap_atr": 0.094,
+      "unit_shares": 3125,
+      "value_avg_20": 1669961401.0,
+      "value_avg_5": 1399510889.0,
+      "vol_active_days": 1,
+      "status": "진입가능"
+    },
+    "420770": {
+      "time": "09:13",
+      "name": "기가비스",
+      "sector": "기계·장비",
+      "market": "KOSDAQ",
+      "price": 88200.0,
+      "high20": 86800.0,
+      "atr20": 9184.0,
+      "gap_atr": 0.152,
+      "unit_shares": 54,
+      "value_avg_20": 8620686180.0,
+      "value_avg_5": 6868786420.0,
+      "vol_active_days": 1,
+      "status": "진입가능"
+    },
+    "001440": {
+      "time": "09:13",
+      "name": "대한전선",
+      "sector": "전기전자",
+      "market": "KOSPI",
+      "price": 20450.0,
+      "high20": 20200.0,
+      "atr20": 1405.0,
+      "gap_atr": 0.178,
+      "unit_shares": 355,
+      "value_avg_20": 26494085444.0,
+      "value_avg_5": 22574594478.0,
+      "vol_active_days": 1,
+      "status": "진입가능"
     }
   }
 }
