@@ -1,8 +1,87 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "09ff869724914364add15abb19a9efbd",
+  "events": [
+    {
+      "id": "d49facb0223e4c8d8bb859ea6f05e7cb",
+      "operation": "_set_outcome",
+      "args": [
+        "347850",
+        "미주문",
+        "야간 스캔 신선도 불량(scan_date=20261130) - 신규 진입 보류",
+        {
+          "__datetime__": "2026-12-02T09:43:40.314232+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "37eebec4c7d442a6bfbb527b7bebe605",
+      "owner": "46781247540:1",
+      "events": [
+        "d49facb0223e4c8d8bb859ea6f05e7cb"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "1eb425c19ca747c3809481d6530134cb",
+        "order_no": "",
+        "order_day": null,
+        "key": "4290fc3e-53fc-8178-910f-cd2d059eff3d",
+        "page_id": "4290fc3e-53fc-8178-910f-cd2d059eff3d",
+        "name": "디앤디파마텍",
+        "ticker": "347850",
+        "first_detected_at": {
+          "__datetime__": "2026-12-01T09:13:00+09:00"
+        },
+        "first_threshold": 44900.0,
+        "first_price": 45300.0,
+        "first_atr": 3698.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261130) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-02T09:43:40.314232+09:00"
+        },
+        "latest_close": null,
+        "latest_date": null,
+        "latest_atr": null,
+        "latest_line": null,
+        "change_pct": null,
+        "atr_mult": null,
+        "dist_to_line": null,
+        "dist_to_line_atr": null,
+        "level_state": "확인불가",
+        "new_breakout": "확인불가",
+        "refresh_state": "갱신실패",
+        "refresh_note": "확정 종가 기준일/시각 검증 실패",
+        "user_memo": ""
+      },
+      "page_id": "4290fc3e-53fc-8178-910f-cd2d059eff3d",
+      "fields": {
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261130) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-02T09:43:40.314232+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "49febf35ccc44fdd9261480d221dbb61",
   "deliver_cursor": "7df729b242834844ad3303bac9bbdba7",
   "excluded_events": [
     {
