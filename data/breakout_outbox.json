@@ -1,90 +1,9 @@
 {
   "version": 1,
-  "events": [
-    {
-      "id": "d898a654912a49e99c5e05ad78054b06",
-      "operation": "_set_outcome",
-      "args": [
-        "034730",
-        "미주문",
-        "KOSPI 지수 필터: 2026-12-02 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
-        {
-          "__datetime__": "2026-12-03T13:44:04.633666+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    }
-  ],
-  "plans": [
-    {
-      "id": "1001288d51b7436883ffe442d313ef43",
-      "owner": "47037294019:1",
-      "events": [
-        "d898a654912a49e99c5e05ad78054b06"
-      ],
-      "record": {
-        "account_type": "",
-        "account_key": "",
-        "order_side": "",
-        "order_qty": null,
-        "filled_qty": null,
-        "unverified_qty": null,
-        "execution_price": null,
-        "execution_state": "",
-        "execution_checked_at": null,
-        "event_id": "647b4819b31548acac88c58702472d24",
-        "order_no": "",
-        "order_day": null,
-        "key": "4290fc3e-53fc-81d1-8733-fe0d7e8fb9a1",
-        "page_id": "4290fc3e-53fc-81d1-8733-fe0d7e8fb9a1",
-        "name": "SK",
-        "ticker": "034730",
-        "first_detected_at": {
-          "__datetime__": "2026-12-01T10:53:00+09:00"
-        },
-        "first_threshold": 535000.0,
-        "first_price": 545000.0,
-        "first_atr": 36992.0,
-        "status": "추적중",
-        "closed_reason": "",
-        "closed_at": null,
-        "outcome": "미주문",
-        "outcome_reason": "KOSPI 지수 필터: 2026-12-02 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
-        "outcome_at": {
-          "__datetime__": "2026-12-03T13:44:04.633666+09:00"
-        },
-        "latest_close": 552000.0,
-        "latest_date": {
-          "__date__": "2026-12-02"
-        },
-        "latest_atr": 36005.0,
-        "latest_line": 568000.0,
-        "change_pct": 3.18,
-        "atr_mult": 0.46,
-        "dist_to_line": 16000.0,
-        "dist_to_line_atr": 0.44,
-        "level_state": "최초선위",
-        "new_breakout": "미해당",
-        "refresh_state": "갱신됨",
-        "refresh_note": "",
-        "user_memo": ""
-      },
-      "page_id": "4290fc3e-53fc-81d1-8733-fe0d7e8fb9a1",
-      "fields": {
-        "outcome_reason": "KOSPI 지수 필터: 2026-12-02 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
-        "outcome_at": {
-          "__datetime__": "2026-12-03T13:44:04.633666+09:00"
-        }
-      },
-      "state": "queued"
-    }
-  ],
+  "events": [],
+  "plans": [],
   "prepare_cursor": "1ac3a10ba365410d8e9317e0aea3b385",
-  "deliver_cursor": "27191c5d7cf946728951b0e6a3067f0b",
+  "deliver_cursor": "1001288d51b7436883ffe442d313ef43",
   "excluded_events": [
     {
       "event": {
