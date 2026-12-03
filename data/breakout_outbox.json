@@ -2,7 +2,7 @@
   "version": 1,
   "events": [],
   "plans": [],
-  "prepare_cursor": "5618b9ea46044d458fda61085503f0c7",
+  "prepare_cursor": "41e142b7f71d48d59e5e77f85a3c8ef6",
   "deliver_cursor": "27191c5d7cf946728951b0e6a3067f0b",
   "excluded_events": [
     {
@@ -14893,6 +14893,69 @@
       },
       "reason": "held_without_active_track",
       "resolved_by": "47028513228:1"
+    },
+    {
+      "event": {
+        "id": "2e2eaf1e45874cbba2f36dfbe235db8a",
+        "operation": "record_breakout",
+        "args": [
+          {
+            "ticker": "000660",
+            "name": "SK하이닉스",
+            "high20": 1332000.0,
+            "price": 1338500.0,
+            "atr20": 101288.0
+          },
+          {
+            "__datetime__": "2026-12-03T12:43:50.883175+09:00"
+          }
+        ],
+        "kwargs": {}
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "47029775548:1"
+    },
+    {
+      "event": {
+        "id": "a314e176d92a4c3c906f85c061ae79fd",
+        "operation": "_set_outcome",
+        "args": [
+          "000660",
+          "미주문",
+          "KOSPI 지수 필터: 2026-12-02 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+          {
+            "__datetime__": "2026-12-03T12:44:06.314875+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "47029775548:1"
+    },
+    {
+      "event": {
+        "id": "2b52766e82b44dce8f59fed109244aa7",
+        "operation": "_set_outcome",
+        "args": [
+          "010120",
+          "미주문",
+          "KOSPI 지수 필터: 2026-12-02 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+          {
+            "__datetime__": "2026-12-03T12:44:07.511730+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "47029775548:1"
     }
   ]
 }
