@@ -1,8 +1,89 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "13f715edf6e3412f9e70178cec1ab55a",
+  "events": [
+    {
+      "id": "73db794dfe9543a9b56f985e977a33b0",
+      "operation": "_set_outcome",
+      "args": [
+        "024850",
+        "미주문",
+        "KOSDAQ 지수 필터: 2026-12-02 마감 기준 · 2026-11-06 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-03T10:33:53.368360+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "f84c12c67493453b9ecf53e1b1bdb92e",
+      "owner": "47012486212:1",
+      "events": [
+        "73db794dfe9543a9b56f985e977a33b0"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "fa0d064435644b02a04aaa157c141f24",
+        "order_no": "",
+        "order_day": null,
+        "key": "4290fc3e-53fc-811d-a3be-e7f6ce75b2b7",
+        "page_id": "4290fc3e-53fc-811d-a3be-e7f6ce75b2b7",
+        "name": "HLB이노베이션",
+        "ticker": "024850",
+        "first_detected_at": {
+          "__datetime__": "2026-12-01T10:53:00+09:00"
+        },
+        "first_threshold": 18010.0,
+        "first_price": 19320.0,
+        "first_atr": 1397.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "KOSDAQ 지수 필터: 2026-12-02 마감 기준 · 2026-11-06 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-03T10:33:53.368360+09:00"
+        },
+        "latest_close": 19230.0,
+        "latest_date": {
+          "__date__": "2026-12-02"
+        },
+        "latest_atr": 1423.0,
+        "latest_line": 19910.0,
+        "change_pct": 6.77,
+        "atr_mult": 0.87,
+        "dist_to_line": 680.0,
+        "dist_to_line_atr": 0.48,
+        "level_state": "최초선위",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4290fc3e-53fc-811d-a3be-e7f6ce75b2b7",
+      "fields": {
+        "outcome_reason": "KOSDAQ 지수 필터: 2026-12-02 마감 기준 · 2026-11-06 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-03T10:33:53.368360+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "f165917dea9043fa89df3b1c977224c3",
   "deliver_cursor": "063f7026a08d48d68c8e152f95651c79",
   "excluded_events": [
     {
@@ -14620,6 +14701,27 @@
       },
       "reason": "held_without_active_track",
       "resolved_by": "47011093830:1"
+    },
+    {
+      "event": {
+        "id": "f3e30f5e8f0d4719811404b4a6035509",
+        "operation": "_set_outcome",
+        "args": [
+          "010120",
+          "미주문",
+          "KOSPI 지수 필터: 2026-12-02 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+          {
+            "__datetime__": "2026-12-03T10:33:54.735824+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "47012486212:1"
     }
   ]
 }
