@@ -1,8 +1,246 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "936000de44de43ff9b4c42dca60a3f1d",
+  "events": [
+    {
+      "id": "6832491ed67447ef99f8dd838a177daa",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "073490",
+          "name": "LIG아큐버",
+          "high20": 48600.0,
+          "price": 49950.0,
+          "atr20": 3178.0
+        },
+        {
+          "__datetime__": "2026-12-03T09:53:30.334399+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "9e04895d618d413881559909464b4fc8",
+      "operation": "_set_outcome",
+      "args": [
+        "332570",
+        "미주문",
+        "KOSDAQ 지수 필터: 2026-12-02 마감 기준 · 2026-11-06 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-03T09:53:51.817890+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "332b24f4975d4bfaab2482daaecbeff0",
+      "operation": "_set_outcome",
+      "args": [
+        "073490",
+        "미주문",
+        "KOSDAQ 지수 필터: 2026-12-02 마감 기준 · 2026-11-06 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-03T09:53:51.831247+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "33ebb36e6968405080d3ae2c8bd14ec9",
+      "operation": "_set_outcome",
+      "args": [
+        "078600",
+        "미주문",
+        "KOSDAQ 지수 필터: 2026-12-02 마감 기준 · 2026-11-06 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-03T09:53:51.841925+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "1d5281fa78854370859b883f10058fea",
+      "owner": "47006921691:1",
+      "events": [
+        "6832491ed67447ef99f8dd838a177daa",
+        "332b24f4975d4bfaab2482daaecbeff0"
+      ],
+      "record": {
+        "event_id": "6832491ed67447ef99f8dd838a177daa",
+        "ticker": "073490",
+        "name": "LIG아큐버",
+        "first_detected_at": {
+          "__datetime__": "2026-12-03T09:53:30.334399+09:00"
+        },
+        "first_threshold": 48600.0,
+        "first_price": 49950.0,
+        "first_atr": 3178.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "KOSDAQ 지수 필터: 2026-12-02 마감 기준 · 2026-11-06 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-03T09:53:51.831247+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "6832491ed67447ef99f8dd838a177daa",
+        "ticker": "073490",
+        "name": "LIG아큐버",
+        "first_detected_at": {
+          "__datetime__": "2026-12-03T09:53:30.334399+09:00"
+        },
+        "first_threshold": 48600.0,
+        "first_price": 49950.0,
+        "first_atr": 3178.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "KOSDAQ 지수 필터: 2026-12-02 마감 기준 · 2026-11-06 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-03T09:53:51.831247+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "70199dccb76545f599fad2bb157c210a",
+      "owner": "47006921691:1",
+      "events": [
+        "9e04895d618d413881559909464b4fc8"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "0f0d52c7077a46baa6fe2c1294efec8a",
+        "order_no": "",
+        "order_day": null,
+        "key": "3e20fc3e-53fc-81fd-84bf-f9907073ca46",
+        "page_id": "3e20fc3e-53fc-81fd-84bf-f9907073ca46",
+        "name": "PS일렉트로닉스",
+        "ticker": "332570",
+        "first_detected_at": {
+          "__datetime__": "2026-09-21T09:53:00+09:00"
+        },
+        "first_threshold": 9330.0,
+        "first_price": 9580.0,
+        "first_atr": 766.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "KOSDAQ 지수 필터: 2026-12-02 마감 기준 · 2026-11-06 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-03T09:53:51.817890+09:00"
+        },
+        "latest_close": 7350.0,
+        "latest_date": {
+          "__date__": "2026-12-02"
+        },
+        "latest_atr": 591.0,
+        "latest_line": 7420.0,
+        "change_pct": -21.22,
+        "atr_mult": -2.58,
+        "dist_to_line": 70.0,
+        "dist_to_line_atr": 0.12,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "3e20fc3e-53fc-81fd-84bf-f9907073ca46",
+      "fields": {
+        "outcome_reason": "KOSDAQ 지수 필터: 2026-12-02 마감 기준 · 2026-11-06 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-03T09:53:51.817890+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "e5241c2de6d343499b284681ae1a00a5",
+      "owner": "47006921691:1",
+      "events": [
+        "33ebb36e6968405080d3ae2c8bd14ec9"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "a290cc4f293a4fec9bd7b541797e0b4a",
+        "order_no": "",
+        "order_day": null,
+        "key": "3ed0fc3e-53fc-81d8-a127-d4e62d9e0380",
+        "page_id": "3ed0fc3e-53fc-81d8-a127-d4e62d9e0380",
+        "name": "대주전자재료",
+        "ticker": "078600",
+        "first_detected_at": {
+          "__datetime__": "2026-10-02T09:03:00+09:00"
+        },
+        "first_threshold": 97700.0,
+        "first_price": 102100.0,
+        "first_atr": 5264.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "KOSDAQ 지수 필터: 2026-12-02 마감 기준 · 2026-11-06 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-03T09:53:51.841925+09:00"
+        },
+        "latest_close": 93800.0,
+        "latest_date": {
+          "__date__": "2026-11-27"
+        },
+        "latest_atr": 8743.0,
+        "latest_line": 97000.0,
+        "change_pct": -3.99,
+        "atr_mult": -0.74,
+        "dist_to_line": 3200.0,
+        "dist_to_line_atr": 0.37,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "3ed0fc3e-53fc-81d8-a127-d4e62d9e0380",
+      "fields": {
+        "outcome_reason": "KOSDAQ 지수 필터: 2026-12-02 마감 기준 · 2026-11-06 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-03T09:53:51.841925+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "7d89085eb5884b0e88f6de09adef8a5d",
   "deliver_cursor": "6c548134a3864ab9a78af72019fe5d07",
   "excluded_events": [
     {
@@ -14536,6 +14774,27 @@
       },
       "reason": "held_without_active_track",
       "resolved_by": "47005561453:1"
+    },
+    {
+      "event": {
+        "id": "fa7f78bbabd34492b605ec40ddbd7a80",
+        "operation": "_set_outcome",
+        "args": [
+          "010120",
+          "미주문",
+          "KOSPI 지수 필터: 2026-12-02 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+          {
+            "__datetime__": "2026-12-03T09:53:53.192600+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "47006921691:1"
     }
   ]
 }
