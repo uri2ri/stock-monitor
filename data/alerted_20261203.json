@@ -422,6 +422,36 @@
       "value_avg_5": 87908601600.0,
       "vol_active_days": 3,
       "status": "진입가능"
+    },
+    "417200": {
+      "time": "14:13",
+      "name": "LS머트리얼즈",
+      "sector": "전기전자",
+      "market": "KOSDAQ",
+      "price": 11890.0,
+      "high20": 11840.0,
+      "atr20": 966.0,
+      "gap_atr": 0.052,
+      "unit_shares": 517,
+      "value_avg_20": 8941480514.0,
+      "value_avg_5": 14656012358.0,
+      "vol_active_days": 2,
+      "status": "진입가능"
+    },
+    "001510": {
+      "time": "14:13",
+      "name": "SK증권",
+      "sector": "증권",
+      "market": "KOSPI",
+      "price": 1940.0,
+      "high20": 1939.0,
+      "atr20": 105.0,
+      "gap_atr": 0.01,
+      "unit_shares": 4761,
+      "value_avg_20": 2731895919.0,
+      "value_avg_5": 3747267585.0,
+      "vol_active_days": 3,
+      "status": "진입가능"
     }
   }
 }
