@@ -1,8 +1,88 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "299943ca71a1432b87b34197ef2f39c0",
+  "events": [
+    {
+      "id": "8b2daa9a56184b668cc7d5cd7f962d6f",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "047040",
+          "name": "대우건설",
+          "high20": 12230.0,
+          "price": 12310.0,
+          "atr20": 911.0
+        },
+        {
+          "__datetime__": "2026-12-03T11:13:42.064531+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "e00acd4dfcd74e70b486b76cf1025f9b",
+      "operation": "_set_outcome",
+      "args": [
+        "047040",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-02 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-03T11:14:00.138302+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "fde6eed2ce5243f3be3658f2f08bcc26",
+      "owner": "47017919459:1",
+      "events": [
+        "8b2daa9a56184b668cc7d5cd7f962d6f",
+        "e00acd4dfcd74e70b486b76cf1025f9b"
+      ],
+      "record": {
+        "event_id": "8b2daa9a56184b668cc7d5cd7f962d6f",
+        "ticker": "047040",
+        "name": "대우건설",
+        "first_detected_at": {
+          "__datetime__": "2026-12-03T11:13:42.064531+09:00"
+        },
+        "first_threshold": 12230.0,
+        "first_price": 12310.0,
+        "first_atr": 911.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-02 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-03T11:14:00.138302+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "8b2daa9a56184b668cc7d5cd7f962d6f",
+        "ticker": "047040",
+        "name": "대우건설",
+        "first_detected_at": {
+          "__datetime__": "2026-12-03T11:13:42.064531+09:00"
+        },
+        "first_threshold": 12230.0,
+        "first_price": 12310.0,
+        "first_atr": 911.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-02 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-03T11:14:00.138302+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "2412651e21304c72bfd5977625ebe9b6",
   "deliver_cursor": "919940dd4c3d40dc82d2f60b6541676f",
   "excluded_events": [
     {
@@ -14704,6 +14784,27 @@
       },
       "reason": "held_without_active_track",
       "resolved_by": "47016574321:1"
+    },
+    {
+      "event": {
+        "id": "a84f457933684e2a940696140f36cf2d",
+        "operation": "_set_outcome",
+        "args": [
+          "010120",
+          "미주문",
+          "KOSPI 지수 필터: 2026-12-02 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+          {
+            "__datetime__": "2026-12-03T11:14:01.631775+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "47017919459:1"
     }
   ]
 }
