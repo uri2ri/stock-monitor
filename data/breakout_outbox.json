@@ -2,7 +2,7 @@
   "version": 1,
   "events": [],
   "plans": [],
-  "prepare_cursor": "41e142b7f71d48d59e5e77f85a3c8ef6",
+  "prepare_cursor": "724a4624061c4458aea6ebbed0866197",
   "deliver_cursor": "27191c5d7cf946728951b0e6a3067f0b",
   "excluded_events": [
     {
@@ -14956,6 +14956,48 @@
       },
       "reason": "held_without_active_track",
       "resolved_by": "47029775548:1"
+    },
+    {
+      "event": {
+        "id": "b1f6fe2a06874b288162a28298a9e93c",
+        "operation": "_set_outcome",
+        "args": [
+          "010120",
+          "미주문",
+          "KOSPI 지수 필터: 2026-12-02 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+          {
+            "__datetime__": "2026-12-03T12:54:06.646595+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "47031041692:1"
+    },
+    {
+      "event": {
+        "id": "724a4624061c4458aea6ebbed0866197",
+        "operation": "_set_outcome",
+        "args": [
+          "000660",
+          "미주문",
+          "KOSPI 지수 필터: 2026-12-02 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+          {
+            "__datetime__": "2026-12-03T12:54:07.052985+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "47031041692:1"
     }
   ]
 }
