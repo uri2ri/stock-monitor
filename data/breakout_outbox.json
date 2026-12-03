@@ -1,8 +1,89 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "897f5bdd8cac409b90c5c396068ffe69",
+  "events": [
+    {
+      "id": "18a3d992ddd64b2b8025a2407b063b2d",
+      "operation": "_set_outcome",
+      "args": [
+        "178920",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-02 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-03T14:34:00.897991+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "6b1ed90a41784bcb8621f5df9dd338e4",
+      "owner": "47043400161:1",
+      "events": [
+        "18a3d992ddd64b2b8025a2407b063b2d"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "29e22b68398f4175ab4cc94e8215db4e",
+        "order_no": "",
+        "order_day": null,
+        "key": "3f30fc3e-53fc-817d-af12-cbedcf00deba",
+        "page_id": "3f30fc3e-53fc-817d-af12-cbedcf00deba",
+        "name": "PI첨단소재",
+        "ticker": "178920",
+        "first_detected_at": {
+          "__datetime__": "2026-10-08T09:53:00+09:00"
+        },
+        "first_threshold": 20600.0,
+        "first_price": 20650.0,
+        "first_atr": 813.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-02 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-03T14:34:00.897991+09:00"
+        },
+        "latest_close": 14880.0,
+        "latest_date": {
+          "__date__": "2026-12-02"
+        },
+        "latest_atr": 800.0,
+        "latest_line": 15420.0,
+        "change_pct": -27.77,
+        "atr_mult": -7.04,
+        "dist_to_line": 540.0,
+        "dist_to_line_atr": 0.68,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "3f30fc3e-53fc-817d-af12-cbedcf00deba",
+      "fields": {
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-02 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-03T14:34:00.897991+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "88faeda4cb684b21964e79143aa6f9d2",
   "deliver_cursor": "2ccd2021de574dbfbd9304aaaead72ad",
   "excluded_events": [
     {
@@ -15376,6 +15457,48 @@
       },
       "reason": "held_without_active_track",
       "resolved_by": "47042180349:1"
+    },
+    {
+      "event": {
+        "id": "eecd99447cc54819958e704e7607b3b9",
+        "operation": "_set_outcome",
+        "args": [
+          "010120",
+          "미주문",
+          "KOSPI 지수 필터: 2026-12-02 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+          {
+            "__datetime__": "2026-12-03T14:34:02.132655+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "47043400161:1"
+    },
+    {
+      "event": {
+        "id": "4961b476302f4f19be78128151d560c5",
+        "operation": "_set_outcome",
+        "args": [
+          "000660",
+          "미주문",
+          "KOSPI 지수 필터: 2026-12-02 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+          {
+            "__datetime__": "2026-12-03T14:34:02.516630+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "47043400161:1"
     }
   ]
 }
