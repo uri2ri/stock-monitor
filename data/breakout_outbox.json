@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "1b2e0cd28f6c46aca7760ec498c7aaa8",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "064260",
-          "name": "다날",
-          "high20": 4000.0,
-          "price": 4170.0,
-          "atr20": 218.0
-        },
-        {
-          "__datetime__": "2026-12-03T09:03:46.395691+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "a2802fe208eb48e8bac41e321d55e0fa",
       "operation": "record_breakout",
       "args": [
@@ -51,23 +34,6 @@
         }
       ],
       "kwargs": {}
-    },
-    {
-      "id": "0aa5f82cacdf4dab8c2d7da274bcb91b",
-      "operation": "_set_outcome",
-      "args": [
-        "064260",
-        "미주문",
-        "추격 구간(+0.78N) - 매수 대상 제외",
-        {
-          "__datetime__": "2026-12-03T09:03:46.395691+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
     },
     {
       "id": "0bd21e676d1f43818b64c35f090c4647",
@@ -174,50 +140,6 @@
   ],
   "plans": [
     {
-      "id": "e842fd2ff56d4199aab774facabe5eba",
-      "owner": "46999999985:1",
-      "events": [
-        "1b2e0cd28f6c46aca7760ec498c7aaa8",
-        "0aa5f82cacdf4dab8c2d7da274bcb91b"
-      ],
-      "record": {
-        "event_id": "1b2e0cd28f6c46aca7760ec498c7aaa8",
-        "ticker": "064260",
-        "name": "다날",
-        "first_detected_at": {
-          "__datetime__": "2026-12-03T09:03:46.395691+09:00"
-        },
-        "first_threshold": 4000.0,
-        "first_price": 4170.0,
-        "first_atr": 218.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "추격 구간(+0.78N) - 매수 대상 제외",
-        "outcome_at": {
-          "__datetime__": "2026-12-03T09:03:46.395691+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "1b2e0cd28f6c46aca7760ec498c7aaa8",
-        "ticker": "064260",
-        "name": "다날",
-        "first_detected_at": {
-          "__datetime__": "2026-12-03T09:03:46.395691+09:00"
-        },
-        "first_threshold": 4000.0,
-        "first_price": 4170.0,
-        "first_atr": 218.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "추격 구간(+0.78N) - 매수 대상 제외",
-        "outcome_at": {
-          "__datetime__": "2026-12-03T09:03:46.395691+09:00"
-        }
-      },
-      "state": "creating"
-    },
-    {
       "id": "da2fb8751ef149bf89987e07b3c5c229",
       "owner": "46999999985:1",
       "events": [
@@ -259,7 +181,7 @@
           "__datetime__": "2026-12-03T09:03:57.142274+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "e3f431b1f60744ee90da605c98ca87e9",
@@ -555,7 +477,7 @@
     }
   ],
   "prepare_cursor": "7b0122b1fe09470292ddc8e62b545861",
-  "deliver_cursor": "e842fd2ff56d4199aab774facabe5eba",
+  "deliver_cursor": "da2fb8751ef149bf89987e07b3c5c229",
   "excluded_events": [
     {
       "event": {
