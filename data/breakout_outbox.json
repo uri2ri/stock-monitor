@@ -1,8 +1,88 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "ecf9e4fc8dbc4c1aa25e480f4a7f3a13",
+  "events": [
+    {
+      "id": "9c44576243f94a45bb1e1e3ac95106ae",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "145720",
+          "name": "덴티움",
+          "high20": 43650.0,
+          "price": 43800.0,
+          "atr20": 1498.0
+        },
+        {
+          "__datetime__": "2026-12-03T10:13:42.302230+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "beb55fdca111469d9efff06413d2d2d8",
+      "operation": "_set_outcome",
+      "args": [
+        "145720",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-02 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-03T10:14:01.177062+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "063f7026a08d48d68c8e152f95651c79",
+      "owner": "47009696049:1",
+      "events": [
+        "9c44576243f94a45bb1e1e3ac95106ae",
+        "beb55fdca111469d9efff06413d2d2d8"
+      ],
+      "record": {
+        "event_id": "9c44576243f94a45bb1e1e3ac95106ae",
+        "ticker": "145720",
+        "name": "덴티움",
+        "first_detected_at": {
+          "__datetime__": "2026-12-03T10:13:42.302230+09:00"
+        },
+        "first_threshold": 43650.0,
+        "first_price": 43800.0,
+        "first_atr": 1498.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-02 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-03T10:14:01.177062+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "9c44576243f94a45bb1e1e3ac95106ae",
+        "ticker": "145720",
+        "name": "덴티움",
+        "first_detected_at": {
+          "__datetime__": "2026-12-03T10:13:42.302230+09:00"
+        },
+        "first_threshold": 43650.0,
+        "first_price": 43800.0,
+        "first_atr": 1498.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-02 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-03T10:14:01.177062+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "fe39a8ebc4b0434e9ae3401141ca2932",
   "deliver_cursor": "d3e1d79fc90b45b8b95c3abd538420ee",
   "excluded_events": [
     {
@@ -14578,6 +14658,27 @@
       },
       "reason": "held_without_active_track",
       "resolved_by": "47008279833:1"
+    },
+    {
+      "event": {
+        "id": "ad5a9cba642a4addbe7567bc45293a35",
+        "operation": "_set_outcome",
+        "args": [
+          "010120",
+          "미주문",
+          "KOSPI 지수 필터: 2026-12-02 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+          {
+            "__datetime__": "2026-12-03T10:14:02.297191+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "47009696049:1"
     }
   ]
 }
