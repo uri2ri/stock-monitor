@@ -1,8 +1,245 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "7d89085eb5884b0e88f6de09adef8a5d",
+  "events": [
+    {
+      "id": "0854bc6158524190af0fb397ef35f47c",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "100090",
+          "name": "SK오션플랜트",
+          "high20": 10200.0,
+          "price": 10220.0,
+          "atr20": 537.0
+        },
+        {
+          "__datetime__": "2026-12-03T10:03:58.911074+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "9a4c4b4c51d84fbfb7bce20bce17009a",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "066570",
+          "name": "LG전자",
+          "high20": 156900.0,
+          "price": 157300.0,
+          "atr20": 8885.0
+        },
+        {
+          "__datetime__": "2026-12-03T10:03:58.911074+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "6f1f5ec5c6d44f97817fedf8d45552c8",
+      "operation": "_set_outcome",
+      "args": [
+        "011070",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-02 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-03T10:04:18.018982+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "994dae481c00495bab79bc320908bdde",
+      "operation": "_set_outcome",
+      "args": [
+        "100090",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-02 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-03T10:04:18.033997+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "cb16c2499056422ca202ca0a731d56f4",
+      "operation": "_set_outcome",
+      "args": [
+        "066570",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-02 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-03T10:04:18.047170+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "714eac0cd3344a1d934db6ccb553fd65",
+      "owner": "47008279833:1",
+      "events": [
+        "0854bc6158524190af0fb397ef35f47c",
+        "994dae481c00495bab79bc320908bdde"
+      ],
+      "record": {
+        "event_id": "0854bc6158524190af0fb397ef35f47c",
+        "ticker": "100090",
+        "name": "SK오션플랜트",
+        "first_detected_at": {
+          "__datetime__": "2026-12-03T10:03:58.911074+09:00"
+        },
+        "first_threshold": 10200.0,
+        "first_price": 10220.0,
+        "first_atr": 537.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-02 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-03T10:04:18.033997+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "0854bc6158524190af0fb397ef35f47c",
+        "ticker": "100090",
+        "name": "SK오션플랜트",
+        "first_detected_at": {
+          "__datetime__": "2026-12-03T10:03:58.911074+09:00"
+        },
+        "first_threshold": 10200.0,
+        "first_price": 10220.0,
+        "first_atr": 537.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-02 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-03T10:04:18.033997+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "e107fd6ce0e54f69833ded0d5e832173",
+      "owner": "47008279833:1",
+      "events": [
+        "9a4c4b4c51d84fbfb7bce20bce17009a",
+        "cb16c2499056422ca202ca0a731d56f4"
+      ],
+      "record": {
+        "event_id": "9a4c4b4c51d84fbfb7bce20bce17009a",
+        "ticker": "066570",
+        "name": "LG전자",
+        "first_detected_at": {
+          "__datetime__": "2026-12-03T10:03:58.911074+09:00"
+        },
+        "first_threshold": 156900.0,
+        "first_price": 157300.0,
+        "first_atr": 8885.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-02 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-03T10:04:18.047170+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "9a4c4b4c51d84fbfb7bce20bce17009a",
+        "ticker": "066570",
+        "name": "LG전자",
+        "first_detected_at": {
+          "__datetime__": "2026-12-03T10:03:58.911074+09:00"
+        },
+        "first_threshold": 156900.0,
+        "first_price": 157300.0,
+        "first_atr": 8885.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-02 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-03T10:04:18.047170+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "d3e1d79fc90b45b8b95c3abd538420ee",
+      "owner": "47008279833:1",
+      "events": [
+        "6f1f5ec5c6d44f97817fedf8d45552c8"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "259f2b0e94c24cb4896dfaea2cb171e4",
+        "order_no": "",
+        "order_day": null,
+        "key": "42a0fc3e-53fc-811e-9071-f0f02511eb6d",
+        "page_id": "42a0fc3e-53fc-811e-9071-f0f02511eb6d",
+        "name": "LG이노텍",
+        "ticker": "011070",
+        "first_detected_at": {
+          "__datetime__": "2026-12-02T09:53:00+09:00"
+        },
+        "first_threshold": 320500.0,
+        "first_price": 321000.0,
+        "first_atr": 27833.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-02 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-03T10:04:18.018982+09:00"
+        },
+        "latest_close": 313000.0,
+        "latest_date": {
+          "__date__": "2026-12-02"
+        },
+        "latest_atr": 26503.0,
+        "latest_line": 324000.0,
+        "change_pct": -2.34,
+        "atr_mult": -0.27,
+        "dist_to_line": 11000.0,
+        "dist_to_line_atr": 0.42,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "42a0fc3e-53fc-811e-9071-f0f02511eb6d",
+      "fields": {
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-02 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-03T10:04:18.018982+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "ecf9e4fc8dbc4c1aa25e480f4a7f3a13",
   "deliver_cursor": "e5241c2de6d343499b284681ae1a00a5",
   "excluded_events": [
     {
@@ -14557,6 +14794,27 @@
       },
       "reason": "held_without_active_track",
       "resolved_by": "47006921691:1"
+    },
+    {
+      "event": {
+        "id": "7c7509e01a4249f7a8371e077e885f87",
+        "operation": "_set_outcome",
+        "args": [
+          "010120",
+          "미주문",
+          "KOSPI 지수 필터: 2026-12-02 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+          {
+            "__datetime__": "2026-12-03T10:04:19.238198+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "47008279833:1"
     }
   ]
 }
