@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "a2802fe208eb48e8bac41e321d55e0fa",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "006260",
-          "name": "LS",
-          "high20": 217000.0,
-          "price": 220000.0,
-          "atr20": 15226.0
-        },
-        {
-          "__datetime__": "2026-12-03T09:03:46.395691+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "29b0607b8afc401d81945f22d1fdff0d",
       "operation": "record_breakout",
       "args": [
@@ -87,23 +70,6 @@
       }
     },
     {
-      "id": "778c98e178dc4179a4917a8e910b9a37",
-      "operation": "_set_outcome",
-      "args": [
-        "006260",
-        "미주문",
-        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        {
-          "__datetime__": "2026-12-03T09:03:57.142274+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "b85469b3c7314dd7879f9af61ea6115a",
       "operation": "_set_outcome",
       "args": [
@@ -139,50 +105,6 @@
     }
   ],
   "plans": [
-    {
-      "id": "da2fb8751ef149bf89987e07b3c5c229",
-      "owner": "46999999985:1",
-      "events": [
-        "a2802fe208eb48e8bac41e321d55e0fa",
-        "778c98e178dc4179a4917a8e910b9a37"
-      ],
-      "record": {
-        "event_id": "a2802fe208eb48e8bac41e321d55e0fa",
-        "ticker": "006260",
-        "name": "LS",
-        "first_detected_at": {
-          "__datetime__": "2026-12-03T09:03:46.395691+09:00"
-        },
-        "first_threshold": 217000.0,
-        "first_price": 220000.0,
-        "first_atr": 15226.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-03T09:03:57.142274+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "a2802fe208eb48e8bac41e321d55e0fa",
-        "ticker": "006260",
-        "name": "LS",
-        "first_detected_at": {
-          "__datetime__": "2026-12-03T09:03:46.395691+09:00"
-        },
-        "first_threshold": 217000.0,
-        "first_price": 220000.0,
-        "first_atr": 15226.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-03T09:03:57.142274+09:00"
-        }
-      },
-      "state": "creating"
-    },
     {
       "id": "e3f431b1f60744ee90da605c98ca87e9",
       "owner": "46999999985:1",
@@ -225,7 +147,7 @@
           "__datetime__": "2026-12-03T09:03:57.191669+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "3384ed8d52724f6aa56477ddcca7128f",
@@ -477,7 +399,7 @@
     }
   ],
   "prepare_cursor": "7b0122b1fe09470292ddc8e62b545861",
-  "deliver_cursor": "da2fb8751ef149bf89987e07b3c5c229",
+  "deliver_cursor": "e3f431b1f60744ee90da605c98ca87e9",
   "excluded_events": [
     {
       "event": {
