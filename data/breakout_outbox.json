@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "0501e5b0ebef4201877ee392b1aa1993",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "317330",
-          "name": "덕산테코피아",
-          "high20": 9590.0,
-          "price": 9600.0,
-          "atr20": 650.0
-        },
-        {
-          "__datetime__": "2026-12-04T09:03:57.550879+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "3f88a43fa70643aebb52adfca2ffd4e3",
       "operation": "record_breakout",
       "args": [
@@ -146,23 +129,6 @@
         "추격 구간(+1.03N) - 매수 대상 제외",
         {
           "__datetime__": "2026-12-04T09:03:57.550879+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
-      "id": "20983ea2502c4b279a0ff581615967c6",
-      "operation": "_set_outcome",
-      "args": [
-        "317330",
-        "미주문",
-        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        {
-          "__datetime__": "2026-12-04T09:04:20.668136+09:00"
         }
       ],
       "kwargs": {
@@ -327,50 +293,6 @@
   ],
   "plans": [
     {
-      "id": "5ba2b5b7aa3e4de1a74bac6f7db18579",
-      "owner": "47232872617:1",
-      "events": [
-        "0501e5b0ebef4201877ee392b1aa1993",
-        "20983ea2502c4b279a0ff581615967c6"
-      ],
-      "record": {
-        "event_id": "0501e5b0ebef4201877ee392b1aa1993",
-        "ticker": "317330",
-        "name": "덕산테코피아",
-        "first_detected_at": {
-          "__datetime__": "2026-12-04T09:03:57.550879+09:00"
-        },
-        "first_threshold": 9590.0,
-        "first_price": 9600.0,
-        "first_atr": 650.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-04T09:04:20.668136+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "0501e5b0ebef4201877ee392b1aa1993",
-        "ticker": "317330",
-        "name": "덕산테코피아",
-        "first_detected_at": {
-          "__datetime__": "2026-12-04T09:03:57.550879+09:00"
-        },
-        "first_threshold": 9590.0,
-        "first_price": 9600.0,
-        "first_atr": 650.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-04T09:04:20.668136+09:00"
-        }
-      },
-      "state": "creating"
-    },
-    {
       "id": "86842d8d539642d9baa43eab7bce0726",
       "owner": "47232872617:1",
       "events": [
@@ -412,7 +334,7 @@
           "__datetime__": "2026-12-04T09:04:20.724481+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "8c43dbd764434910b218cae538486f86",
@@ -866,7 +788,7 @@
     }
   ],
   "prepare_cursor": "27e8fc04d57249bfaceb82a496712e5b",
-  "deliver_cursor": "5ba2b5b7aa3e4de1a74bac6f7db18579",
+  "deliver_cursor": "86842d8d539642d9baa43eab7bce0726",
   "excluded_events": [
     {
       "event": {
