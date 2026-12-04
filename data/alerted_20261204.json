@@ -468,6 +468,36 @@
       "value_avg_5": 3368262680.0,
       "vol_active_days": 3,
       "status": "진입가능"
+    },
+    "049080": {
+      "time": "11:03",
+      "name": "기가레인",
+      "sector": "전기전자",
+      "market": "KOSDAQ",
+      "price": 6290.0,
+      "high20": 6280.0,
+      "atr20": 581.0,
+      "gap_atr": 0.017,
+      "unit_shares": 860,
+      "value_avg_20": 311441667.0,
+      "value_avg_5": 519466906.0,
+      "vol_active_days": 4,
+      "status": "진입가능"
+    },
+    "002710": {
+      "time": "11:03",
+      "name": "TCC스틸",
+      "sector": "금속",
+      "market": "KOSPI",
+      "price": 10270.0,
+      "high20": 10220.0,
+      "atr20": 739.0,
+      "gap_atr": 0.068,
+      "unit_shares": 676,
+      "value_avg_20": 953709815.0,
+      "value_avg_5": 1189175686.0,
+      "vol_active_days": 4,
+      "status": "진입가능"
     }
   }
 }
