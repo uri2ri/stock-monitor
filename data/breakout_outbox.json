@@ -1,8 +1,88 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "6a5cfb3d7f484614acc3d296aa6e069f",
+  "events": [
+    {
+      "id": "63c16b3244a247e8bac22f3d0ed56465",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "108380",
+          "name": "대양전기공업",
+          "high20": 16590.0,
+          "price": 16600.0,
+          "atr20": 747.0
+        },
+        {
+          "__datetime__": "2026-12-04T10:23:43.514116+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "340722d3829645d4bc786c2ab39730cf",
+      "operation": "_set_outcome",
+      "args": [
+        "108380",
+        "미주문",
+        "유동성 미달(20일 4.8억 < 5억)",
+        {
+          "__datetime__": "2026-12-04T10:24:09.730355+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "cefc5b4b09154692889e819adfce1321",
+      "owner": "47243017576:1",
+      "events": [
+        "63c16b3244a247e8bac22f3d0ed56465",
+        "340722d3829645d4bc786c2ab39730cf"
+      ],
+      "record": {
+        "event_id": "63c16b3244a247e8bac22f3d0ed56465",
+        "ticker": "108380",
+        "name": "대양전기공업",
+        "first_detected_at": {
+          "__datetime__": "2026-12-04T10:23:43.514116+09:00"
+        },
+        "first_threshold": 16590.0,
+        "first_price": 16600.0,
+        "first_atr": 747.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "유동성 미달(20일 4.8억 < 5억)",
+        "outcome_at": {
+          "__datetime__": "2026-12-04T10:24:09.730355+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "63c16b3244a247e8bac22f3d0ed56465",
+        "ticker": "108380",
+        "name": "대양전기공업",
+        "first_detected_at": {
+          "__datetime__": "2026-12-04T10:23:43.514116+09:00"
+        },
+        "first_threshold": 16590.0,
+        "first_price": 16600.0,
+        "first_atr": 747.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "유동성 미달(20일 4.8억 < 5억)",
+        "outcome_at": {
+          "__datetime__": "2026-12-04T10:24:09.730355+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "340722d3829645d4bc786c2ab39730cf",
   "deliver_cursor": "759afcc5555f4ef393c546581b1cdcbf",
   "excluded_events": [
     {
@@ -15943,6 +16023,27 @@
       },
       "reason": "held_without_active_track",
       "resolved_by": "47241258919:1"
+    },
+    {
+      "event": {
+        "id": "57ef6fed26644a99b2f69e2068488446",
+        "operation": "_set_outcome",
+        "args": [
+          "000660",
+          "미주문",
+          "KOSPI 지수 필터: 2026-12-03 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+          {
+            "__datetime__": "2026-12-04T10:24:05.382059+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "47243017576:1"
     }
   ]
 }
