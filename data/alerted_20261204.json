@@ -300,6 +300,51 @@
       "value_avg_5": 8154862640.0,
       "vol_active_days": 2,
       "status": "진입가능"
+    },
+    "011790": {
+      "time": "09:43",
+      "name": "SKC",
+      "sector": "화학",
+      "market": "KOSPI",
+      "price": 76900.0,
+      "high20": 76700.0,
+      "atr20": 5359.0,
+      "gap_atr": 0.037,
+      "unit_shares": 93,
+      "value_avg_20": 9952370790.0,
+      "value_avg_5": 8973307860.0,
+      "vol_active_days": 1,
+      "status": "진입가능"
+    },
+    "006360": {
+      "time": "09:43",
+      "name": "GS건설",
+      "sector": "건설",
+      "market": "KOSPI",
+      "price": 33000.0,
+      "high20": 32750.0,
+      "atr20": 2190.0,
+      "gap_atr": 0.114,
+      "unit_shares": 228,
+      "value_avg_20": 37151492648.0,
+      "value_avg_5": 45009006330.0,
+      "vol_active_days": 3,
+      "status": "진입가능"
+    },
+    "078160": {
+      "time": "09:43",
+      "name": "메디포스트",
+      "sector": "제약",
+      "market": "KOSDAQ",
+      "price": 10270.0,
+      "high20": 10030.0,
+      "atr20": 537.0,
+      "gap_atr": 0.447,
+      "unit_shares": 931,
+      "value_avg_20": 462896945.0,
+      "value_avg_5": 603782608.0,
+      "vol_active_days": 3,
+      "status": "진입가능"
     }
   }
 }
