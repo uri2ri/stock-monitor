@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "be861b06c4a44aaaa805c7628a9b67d2",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "460860",
-          "name": "동국제강",
-          "high20": 9150.0,
-          "price": 9160.0,
-          "atr20": 378.0
-        },
-        {
-          "__datetime__": "2026-12-04T09:03:57.550879+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "66a68deb67c74de29b1fcfd32dc51a1d",
       "operation": "record_breakout",
       "args": [
@@ -87,23 +70,6 @@
       }
     },
     {
-      "id": "e7c0db5966af4e36b8821f9737d9dce9",
-      "operation": "_set_outcome",
-      "args": [
-        "460860",
-        "미주문",
-        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        {
-          "__datetime__": "2026-12-04T09:04:20.830190+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "a655c5ed616b49c2a5d13b37d74093e4",
       "operation": "_set_outcome",
       "args": [
@@ -157,50 +123,6 @@
   ],
   "plans": [
     {
-      "id": "7ddf391f1c1244f0b805d5056a22dfd2",
-      "owner": "47232872617:1",
-      "events": [
-        "be861b06c4a44aaaa805c7628a9b67d2",
-        "e7c0db5966af4e36b8821f9737d9dce9"
-      ],
-      "record": {
-        "event_id": "be861b06c4a44aaaa805c7628a9b67d2",
-        "ticker": "460860",
-        "name": "동국제강",
-        "first_detected_at": {
-          "__datetime__": "2026-12-04T09:03:57.550879+09:00"
-        },
-        "first_threshold": 9150.0,
-        "first_price": 9160.0,
-        "first_atr": 378.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-04T09:04:20.830190+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "be861b06c4a44aaaa805c7628a9b67d2",
-        "ticker": "460860",
-        "name": "동국제강",
-        "first_detected_at": {
-          "__datetime__": "2026-12-04T09:03:57.550879+09:00"
-        },
-        "first_threshold": 9150.0,
-        "first_price": 9160.0,
-        "first_atr": 378.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-04T09:04:20.830190+09:00"
-        }
-      },
-      "state": "creating"
-    },
-    {
       "id": "32db3f78e4c440e6b8258c0715166618",
       "owner": "47232872617:1",
       "events": [
@@ -242,7 +164,7 @@
           "__datetime__": "2026-12-04T09:04:20.871802+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "1650da16916e40aab17250a1abc81a4c",
@@ -476,7 +398,7 @@
     }
   ],
   "prepare_cursor": "27e8fc04d57249bfaceb82a496712e5b",
-  "deliver_cursor": "7ddf391f1c1244f0b805d5056a22dfd2",
+  "deliver_cursor": "32db3f78e4c440e6b8258c0715166618",
   "excluded_events": [
     {
       "event": {
