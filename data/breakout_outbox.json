@@ -2,7 +2,7 @@
   "version": 1,
   "events": [],
   "plans": [],
-  "prepare_cursor": "72d9f93034dc4f3abf54b63bc0cf7e9b",
+  "prepare_cursor": "e7bf30c5c6c94a4e9d79f4c19c7d43ae",
   "deliver_cursor": "df12be401e834a75a098102bfade01f9",
   "excluded_events": [
     {
@@ -16615,6 +16615,27 @@
       },
       "reason": "held_without_active_track",
       "resolved_by": "47282195372:1"
+    },
+    {
+      "event": {
+        "id": "873541ca8c514c408d80e08035729e63",
+        "operation": "_set_outcome",
+        "args": [
+          "000660",
+          "미주문",
+          "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+          {
+            "__datetime__": "2026-12-04T15:43:50.167886+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "47283497135:1"
     }
   ]
 }
