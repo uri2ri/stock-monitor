@@ -438,6 +438,36 @@
       "value_avg_5": 19003307214.0,
       "vol_active_days": 5,
       "status": "진입가능"
+    },
+    "121600": {
+      "time": "10:53",
+      "name": "나노신소재",
+      "sector": "화학",
+      "market": "KOSDAQ",
+      "price": 80800.0,
+      "high20": 80400.0,
+      "atr20": 5863.0,
+      "gap_atr": 0.068,
+      "unit_shares": 85,
+      "value_avg_20": 14825376310.0,
+      "value_avg_5": 17350621700.0,
+      "vol_active_days": 3,
+      "status": "진입가능"
+    },
+    "000120": {
+      "time": "10:53",
+      "name": "CJ대한통운",
+      "sector": "운송·창고",
+      "market": "KOSPI",
+      "price": 72500.0,
+      "high20": 72400.0,
+      "atr20": 2155.0,
+      "gap_atr": 0.046,
+      "unit_shares": 232,
+      "value_avg_20": 3109497235.0,
+      "value_avg_5": 3368262680.0,
+      "vol_active_days": 3,
+      "status": "진입가능"
     }
   }
 }
