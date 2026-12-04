@@ -1,8 +1,88 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "49d6769152f84d2f9767f91d5148f07a",
+  "events": [
+    {
+      "id": "7759cd624e794676b575422e1048e980",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "204620",
+          "name": "글로벌텍스프리",
+          "high20": 6750.0,
+          "price": 6770.0,
+          "atr20": 369.0
+        },
+        {
+          "__datetime__": "2026-12-04T09:53:46.458014+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "8322cabe58064b05b9dee4ea82081668",
+      "operation": "_set_outcome",
+      "args": [
+        "204620",
+        "상태미확인",
+        "주문 전송 오류 - 접수 여부 확인 필요: 500 Server Error: Internal Server Error for url: https://openapivts.koreainvestment.com:29443/uapi/hashkey",
+        {
+          "__datetime__": "2026-12-04T09:54:22.565632+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "759afcc5555f4ef393c546581b1cdcbf",
+      "owner": "47239265696:1",
+      "events": [
+        "7759cd624e794676b575422e1048e980",
+        "8322cabe58064b05b9dee4ea82081668"
+      ],
+      "record": {
+        "event_id": "7759cd624e794676b575422e1048e980",
+        "ticker": "204620",
+        "name": "글로벌텍스프리",
+        "first_detected_at": {
+          "__datetime__": "2026-12-04T09:53:46.458014+09:00"
+        },
+        "first_threshold": 6750.0,
+        "first_price": 6770.0,
+        "first_atr": 369.0,
+        "status": "추적중",
+        "outcome": "상태미확인",
+        "outcome_reason": "주문 전송 오류 - 접수 여부 확인 필요: 500 Server Error: Internal Server Error for url: https://openapivts.koreainvestment.com:29443/uapi/hashkey",
+        "outcome_at": {
+          "__datetime__": "2026-12-04T09:54:22.565632+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "7759cd624e794676b575422e1048e980",
+        "ticker": "204620",
+        "name": "글로벌텍스프리",
+        "first_detected_at": {
+          "__datetime__": "2026-12-04T09:53:46.458014+09:00"
+        },
+        "first_threshold": 6750.0,
+        "first_price": 6770.0,
+        "first_atr": 369.0,
+        "status": "추적중",
+        "outcome": "상태미확인",
+        "outcome_reason": "주문 전송 오류 - 접수 여부 확인 필요: 500 Server Error: Internal Server Error for url: https://openapivts.koreainvestment.com:29443/uapi/hashkey",
+        "outcome_at": {
+          "__datetime__": "2026-12-04T09:54:22.565632+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "8322cabe58064b05b9dee4ea82081668",
   "deliver_cursor": "b2e55df32efd4a9fa2555a041fc3be11",
   "excluded_events": [
     {
@@ -15880,6 +15960,27 @@
       },
       "reason": "held_without_active_track",
       "resolved_by": "47238156055:1"
+    },
+    {
+      "event": {
+        "id": "8cef8dab56a044ce98196e6a8cad833d",
+        "operation": "_set_outcome",
+        "args": [
+          "000660",
+          "미주문",
+          "KOSPI 지수 필터: 2026-12-03 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+          {
+            "__datetime__": "2026-12-04T09:54:09.414452+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "47239265696:1"
     }
   ]
 }
