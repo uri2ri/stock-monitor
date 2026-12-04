@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "a98176176f3a462d98019feebd7d1187",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "020150",
-          "name": "롯데에너지머티리얼즈",
-          "high20": 46250.0,
-          "price": 46750.0,
-          "atr20": 3936.0
-        },
-        {
-          "__datetime__": "2026-12-04T09:03:57.550879+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "71216446233e49d291363079de3f1354",
       "operation": "record_breakout",
       "args": [
@@ -138,23 +121,6 @@
       }
     },
     {
-      "id": "5adba3c98ba940a28ae8b56d950e60ec",
-      "operation": "_set_outcome",
-      "args": [
-        "020150",
-        "미주문",
-        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        {
-          "__datetime__": "2026-12-04T09:04:20.775097+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "9fd77349905b4ef0a3bb51f26a05147c",
       "operation": "_set_outcome",
       "args": [
@@ -259,50 +225,6 @@
   ],
   "plans": [
     {
-      "id": "8c43dbd764434910b218cae538486f86",
-      "owner": "47232872617:1",
-      "events": [
-        "a98176176f3a462d98019feebd7d1187",
-        "5adba3c98ba940a28ae8b56d950e60ec"
-      ],
-      "record": {
-        "event_id": "a98176176f3a462d98019feebd7d1187",
-        "ticker": "020150",
-        "name": "롯데에너지머티리얼즈",
-        "first_detected_at": {
-          "__datetime__": "2026-12-04T09:03:57.550879+09:00"
-        },
-        "first_threshold": 46250.0,
-        "first_price": 46750.0,
-        "first_atr": 3936.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-04T09:04:20.775097+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "a98176176f3a462d98019feebd7d1187",
-        "ticker": "020150",
-        "name": "롯데에너지머티리얼즈",
-        "first_detected_at": {
-          "__datetime__": "2026-12-04T09:03:57.550879+09:00"
-        },
-        "first_threshold": 46250.0,
-        "first_price": 46750.0,
-        "first_atr": 3936.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-04T09:04:20.775097+09:00"
-        }
-      },
-      "state": "creating"
-    },
-    {
       "id": "033d527beae14c8399efdbcb351736a1",
       "owner": "47232872617:1",
       "events": [
@@ -344,7 +266,7 @@
           "__datetime__": "2026-12-04T09:04:20.791683+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "bda387ff98254eec869d6b271e4c2f77",
@@ -710,7 +632,7 @@
     }
   ],
   "prepare_cursor": "27e8fc04d57249bfaceb82a496712e5b",
-  "deliver_cursor": "8c43dbd764434910b218cae538486f86",
+  "deliver_cursor": "033d527beae14c8399efdbcb351736a1",
   "excluded_events": [
     {
       "event": {
