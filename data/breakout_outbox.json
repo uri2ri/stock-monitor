@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "71216446233e49d291363079de3f1354",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "402340",
-          "name": "SK스퀘어",
-          "high20": 868000.0,
-          "price": 871000.0,
-          "atr20": 69964.0
-        },
-        {
-          "__datetime__": "2026-12-04T09:03:57.550879+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "58b8b59b702a4578a3871260b70087b3",
       "operation": "record_breakout",
       "args": [
@@ -121,23 +104,6 @@
       }
     },
     {
-      "id": "9fd77349905b4ef0a3bb51f26a05147c",
-      "operation": "_set_outcome",
-      "args": [
-        "402340",
-        "미주문",
-        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        {
-          "__datetime__": "2026-12-04T09:04:20.791683+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "41666e3e9d25444593f624499a300a3e",
       "operation": "_set_outcome",
       "args": [
@@ -225,50 +191,6 @@
   ],
   "plans": [
     {
-      "id": "033d527beae14c8399efdbcb351736a1",
-      "owner": "47232872617:1",
-      "events": [
-        "71216446233e49d291363079de3f1354",
-        "9fd77349905b4ef0a3bb51f26a05147c"
-      ],
-      "record": {
-        "event_id": "71216446233e49d291363079de3f1354",
-        "ticker": "402340",
-        "name": "SK스퀘어",
-        "first_detected_at": {
-          "__datetime__": "2026-12-04T09:03:57.550879+09:00"
-        },
-        "first_threshold": 868000.0,
-        "first_price": 871000.0,
-        "first_atr": 69964.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-04T09:04:20.791683+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "71216446233e49d291363079de3f1354",
-        "ticker": "402340",
-        "name": "SK스퀘어",
-        "first_detected_at": {
-          "__datetime__": "2026-12-04T09:03:57.550879+09:00"
-        },
-        "first_threshold": 868000.0,
-        "first_price": 871000.0,
-        "first_atr": 69964.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-04T09:04:20.791683+09:00"
-        }
-      },
-      "state": "creating"
-    },
-    {
       "id": "bda387ff98254eec869d6b271e4c2f77",
       "owner": "47232872617:1",
       "events": [
@@ -310,7 +232,7 @@
           "__datetime__": "2026-12-04T09:04:20.810704+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "7ddf391f1c1244f0b805d5056a22dfd2",
@@ -632,7 +554,7 @@
     }
   ],
   "prepare_cursor": "27e8fc04d57249bfaceb82a496712e5b",
-  "deliver_cursor": "033d527beae14c8399efdbcb351736a1",
+  "deliver_cursor": "bda387ff98254eec869d6b271e4c2f77",
   "excluded_events": [
     {
       "event": {
