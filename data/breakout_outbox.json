@@ -2,7 +2,7 @@
   "version": 1,
   "events": [],
   "plans": [],
-  "prepare_cursor": "43aafc59015c4f23a5213a6b8761ee30",
+  "prepare_cursor": "8ee021d08f954be79417f44e688b0c51",
   "deliver_cursor": "2eb81a3e0ab0410ea88bd0e084eafca6",
   "excluded_events": [
     {
@@ -16300,6 +16300,27 @@
       },
       "reason": "held_without_active_track",
       "resolved_by": "47263646018:1"
+    },
+    {
+      "event": {
+        "id": "9d97b7420cfd4989968db1e19f1b8553",
+        "operation": "_set_outcome",
+        "args": [
+          "000660",
+          "미주문",
+          "KOSPI 지수 필터: 2026-12-03 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+          {
+            "__datetime__": "2026-12-04T13:13:51.484197+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "47264917524:1"
     }
   ]
 }
