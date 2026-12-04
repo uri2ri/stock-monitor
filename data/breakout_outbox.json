@@ -1,8 +1,166 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "9b4a47ce94214390a02c3d4ef34f9462",
+  "events": [
+    {
+      "id": "507f78cb029947a19f64195b8df2dbfe",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "049080",
+          "name": "기가레인",
+          "high20": 6280.0,
+          "price": 6290.0,
+          "atr20": 581.0
+        },
+        {
+          "__datetime__": "2026-12-04T11:03:39.152421+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "17e3682d3a8f425b836bcec81badac76",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "002710",
+          "name": "TCC스틸",
+          "high20": 10220.0,
+          "price": 10270.0,
+          "atr20": 739.0
+        },
+        {
+          "__datetime__": "2026-12-04T11:03:39.152421+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "613af8ad366247f7b0287e93d69d50c2",
+      "operation": "_set_outcome",
+      "args": [
+        "002710",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-03 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-04T11:03:58.214433+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "235f180597354e828505d7b9444981c4",
+      "operation": "_set_outcome",
+      "args": [
+        "049080",
+        "미주문",
+        "유동성 미달(20일 3.1억 < 5억)",
+        {
+          "__datetime__": "2026-12-04T11:04:05.557475+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "8622cfdb70ab4bc4a0f784891b424a27",
+      "owner": "47248548577:1",
+      "events": [
+        "507f78cb029947a19f64195b8df2dbfe",
+        "235f180597354e828505d7b9444981c4"
+      ],
+      "record": {
+        "event_id": "507f78cb029947a19f64195b8df2dbfe",
+        "ticker": "049080",
+        "name": "기가레인",
+        "first_detected_at": {
+          "__datetime__": "2026-12-04T11:03:39.152421+09:00"
+        },
+        "first_threshold": 6280.0,
+        "first_price": 6290.0,
+        "first_atr": 581.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "유동성 미달(20일 3.1억 < 5억)",
+        "outcome_at": {
+          "__datetime__": "2026-12-04T11:04:05.557475+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "507f78cb029947a19f64195b8df2dbfe",
+        "ticker": "049080",
+        "name": "기가레인",
+        "first_detected_at": {
+          "__datetime__": "2026-12-04T11:03:39.152421+09:00"
+        },
+        "first_threshold": 6280.0,
+        "first_price": 6290.0,
+        "first_atr": 581.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "유동성 미달(20일 3.1억 < 5억)",
+        "outcome_at": {
+          "__datetime__": "2026-12-04T11:04:05.557475+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "21ba8b5493d74059939de7663b639256",
+      "owner": "47248548577:1",
+      "events": [
+        "17e3682d3a8f425b836bcec81badac76",
+        "613af8ad366247f7b0287e93d69d50c2"
+      ],
+      "record": {
+        "event_id": "17e3682d3a8f425b836bcec81badac76",
+        "ticker": "002710",
+        "name": "TCC스틸",
+        "first_detected_at": {
+          "__datetime__": "2026-12-04T11:03:39.152421+09:00"
+        },
+        "first_threshold": 10220.0,
+        "first_price": 10270.0,
+        "first_atr": 739.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-03 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-04T11:03:58.214433+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "17e3682d3a8f425b836bcec81badac76",
+        "ticker": "002710",
+        "name": "TCC스틸",
+        "first_detected_at": {
+          "__datetime__": "2026-12-04T11:03:39.152421+09:00"
+        },
+        "first_threshold": 10220.0,
+        "first_price": 10270.0,
+        "first_atr": 739.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-03 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-04T11:03:58.214433+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "ab0e3e5e01d94aeea1327aff93286a56",
   "deliver_cursor": "b7930aabca524900b9b4bf30700ca775",
   "excluded_events": [
     {
@@ -16027,6 +16185,27 @@
       },
       "reason": "held_without_active_track",
       "resolved_by": "47247230595:1"
+    },
+    {
+      "event": {
+        "id": "9086ec40dd3d4338b581a3b5304337a5",
+        "operation": "_set_outcome",
+        "args": [
+          "000660",
+          "미주문",
+          "KOSPI 지수 필터: 2026-12-03 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+          {
+            "__datetime__": "2026-12-04T11:03:58.376425+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "47248548577:1"
     }
   ]
 }
