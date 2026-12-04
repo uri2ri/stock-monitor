@@ -1,8 +1,169 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "0824f85308034ecdadc61067033f9e50",
+  "events": [
+    {
+      "id": "ffe387122e164799878975da7fe1dffc",
+      "operation": "_set_outcome",
+      "args": [
+        "000120",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-03 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-04T10:53:56.688797+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "9b4a47ce94214390a02c3d4ef34f9462",
+      "operation": "_set_outcome",
+      "args": [
+        "121600",
+        "상태미확인",
+        "주문 전송 오류 - 접수 여부 확인 필요: 500 Server Error: Internal Server Error for url: https://openapivts.koreainvestment.com:29443/uapi/hashkey",
+        {
+          "__datetime__": "2026-12-04T10:54:10.230150+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "2807f71eb08c40c7b73e9774bcf15225",
+      "owner": "47247230595:1",
+      "events": [
+        "ffe387122e164799878975da7fe1dffc"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "94bdee35d427407dbbf13c41eb4d609b",
+        "order_no": "",
+        "order_day": null,
+        "key": "41c0fc3e-53fc-8110-952d-e4b1fd833899",
+        "page_id": "41c0fc3e-53fc-8110-952d-e4b1fd833899",
+        "name": "CJ대한통운",
+        "ticker": "000120",
+        "first_detected_at": {
+          "__datetime__": "2026-11-18T12:53:00+09:00"
+        },
+        "first_threshold": 69900.0,
+        "first_price": 70000.0,
+        "first_atr": 1927.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-03 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-04T10:53:56.688797+09:00"
+        },
+        "latest_close": 71600.0,
+        "latest_date": {
+          "__date__": "2026-12-03"
+        },
+        "latest_atr": 2155.0,
+        "latest_line": 72400.0,
+        "change_pct": 2.43,
+        "atr_mult": 0.88,
+        "dist_to_line": 800.0,
+        "dist_to_line_atr": 0.37,
+        "level_state": "최초선위",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "41c0fc3e-53fc-8110-952d-e4b1fd833899",
+      "fields": {
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-03 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-04T10:53:56.688797+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "b7930aabca524900b9b4bf30700ca775",
+      "owner": "47247230595:1",
+      "events": [
+        "9b4a47ce94214390a02c3d4ef34f9462"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "b6b5a5509dc14511b00a03e74640c91a",
+        "order_no": "",
+        "order_day": null,
+        "key": "3e90fc3e-53fc-817e-9657-c2a7a5879451",
+        "page_id": "3e90fc3e-53fc-817e-9657-c2a7a5879451",
+        "name": "나노신소재",
+        "ticker": "121600",
+        "first_detected_at": {
+          "__datetime__": "2026-09-28T09:33:00+09:00"
+        },
+        "first_threshold": 53500.0,
+        "first_price": 55000.0,
+        "first_atr": 2699.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "상태미확인",
+        "outcome_reason": "주문 전송 오류 - 접수 여부 확인 필요: 500 Server Error: Internal Server Error for url: https://openapivts.koreainvestment.com:29443/uapi/hashkey",
+        "outcome_at": {
+          "__datetime__": "2026-12-04T10:54:10.230150+09:00"
+        },
+        "latest_close": 78400.0,
+        "latest_date": {
+          "__date__": "2026-12-03"
+        },
+        "latest_atr": 5863.0,
+        "latest_line": 80400.0,
+        "change_pct": 46.54,
+        "atr_mult": 9.23,
+        "dist_to_line": 2000.0,
+        "dist_to_line_atr": 0.34,
+        "level_state": "최초선위",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "3e90fc3e-53fc-817e-9657-c2a7a5879451",
+      "fields": {
+        "outcome": "상태미확인",
+        "outcome_reason": "주문 전송 오류 - 접수 여부 확인 필요: 500 Server Error: Internal Server Error for url: https://openapivts.koreainvestment.com:29443/uapi/hashkey",
+        "outcome_at": {
+          "__datetime__": "2026-12-04T10:54:10.230150+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "9b4a47ce94214390a02c3d4ef34f9462",
   "deliver_cursor": "c6ca6af42f8c4f2494c8553032e88250",
   "excluded_events": [
     {
@@ -16006,6 +16167,27 @@
       },
       "reason": "held_without_active_track",
       "resolved_by": "47245825756:1"
+    },
+    {
+      "event": {
+        "id": "901f973cf3e542698f027d558c202b0f",
+        "operation": "_set_outcome",
+        "args": [
+          "000660",
+          "미주문",
+          "KOSPI 지수 필터: 2026-12-03 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+          {
+            "__datetime__": "2026-12-04T10:53:56.813905+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "47247230595:1"
     }
   ]
 }
