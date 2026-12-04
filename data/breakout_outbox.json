@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "66a68deb67c74de29b1fcfd32dc51a1d",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "108320",
-          "name": "LX세미콘",
-          "high20": 25000.0,
-          "price": 25050.0,
-          "atr20": 1275.0
-        },
-        {
-          "__datetime__": "2026-12-04T09:03:57.550879+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "e7a66476670e42d1a6504fdc46072147",
       "operation": "record_breakout",
       "args": [
@@ -70,23 +53,6 @@
       }
     },
     {
-      "id": "a655c5ed616b49c2a5d13b37d74093e4",
-      "operation": "_set_outcome",
-      "args": [
-        "108320",
-        "미주문",
-        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        {
-          "__datetime__": "2026-12-04T09:04:20.871802+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "3991b4c9910a4601b802ab2556c24af1",
       "operation": "_set_outcome",
       "args": [
@@ -122,50 +88,6 @@
     }
   ],
   "plans": [
-    {
-      "id": "32db3f78e4c440e6b8258c0715166618",
-      "owner": "47232872617:1",
-      "events": [
-        "66a68deb67c74de29b1fcfd32dc51a1d",
-        "a655c5ed616b49c2a5d13b37d74093e4"
-      ],
-      "record": {
-        "event_id": "66a68deb67c74de29b1fcfd32dc51a1d",
-        "ticker": "108320",
-        "name": "LX세미콘",
-        "first_detected_at": {
-          "__datetime__": "2026-12-04T09:03:57.550879+09:00"
-        },
-        "first_threshold": 25000.0,
-        "first_price": 25050.0,
-        "first_atr": 1275.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-04T09:04:20.871802+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "66a68deb67c74de29b1fcfd32dc51a1d",
-        "ticker": "108320",
-        "name": "LX세미콘",
-        "first_detected_at": {
-          "__datetime__": "2026-12-04T09:03:57.550879+09:00"
-        },
-        "first_threshold": 25000.0,
-        "first_price": 25050.0,
-        "first_atr": 1275.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-04T09:04:20.871802+09:00"
-        }
-      },
-      "state": "creating"
-    },
     {
       "id": "1650da16916e40aab17250a1abc81a4c",
       "owner": "47232872617:1",
@@ -208,7 +130,7 @@
           "__datetime__": "2026-12-04T09:04:20.899113+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "0d72adfd2f9445ea899ae924ea77d26b",
@@ -398,7 +320,7 @@
     }
   ],
   "prepare_cursor": "27e8fc04d57249bfaceb82a496712e5b",
-  "deliver_cursor": "32db3f78e4c440e6b8258c0715166618",
+  "deliver_cursor": "1650da16916e40aab17250a1abc81a4c",
   "excluded_events": [
     {
       "event": {
