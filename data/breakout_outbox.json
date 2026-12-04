@@ -1,8 +1,90 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "a29c0e2201ae42bdbd3f840d0b8bd6e8",
+  "events": [
+    {
+      "id": "5f73bfc804914d1896f3c6cdccc55256",
+      "operation": "_set_outcome",
+      "args": [
+        "03473K",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-03 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-04T09:23:51.345265+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "16dadbbd1a384b36a906e6ec39f9cafa",
+      "owner": "47235790206:1",
+      "events": [
+        "5f73bfc804914d1896f3c6cdccc55256"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "368fb80cec434db68c6668042e8cb1d0",
+        "order_no": "",
+        "order_day": null,
+        "key": "4080fc3e-53fc-8136-805a-c6785e496c4d",
+        "page_id": "4080fc3e-53fc-8136-805a-c6785e496c4d",
+        "name": "SK우",
+        "ticker": "03473K",
+        "first_detected_at": {
+          "__datetime__": "2026-10-29T09:13:00+09:00"
+        },
+        "first_threshold": 385500.0,
+        "first_price": 386000.0,
+        "first_atr": 18374.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-03 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-04T09:23:51.345265+09:00"
+        },
+        "latest_close": 392000.0,
+        "latest_date": {
+          "__date__": "2026-12-03"
+        },
+        "latest_atr": 20666.0,
+        "latest_line": 400500.0,
+        "change_pct": 1.69,
+        "atr_mult": 0.35,
+        "dist_to_line": 8500.0,
+        "dist_to_line_atr": 0.41,
+        "level_state": "최초선위",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4080fc3e-53fc-8136-805a-c6785e496c4d",
+      "fields": {
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-03 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-04T09:23:51.345265+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "22d5cf9ee2714ecfa6d8fe6b459a23bd",
   "deliver_cursor": "c5db7665a7f44cfc83784a92b26acba3",
   "excluded_events": [
     {
@@ -15817,6 +15899,27 @@
       },
       "reason": "held_without_active_track",
       "resolved_by": "47234357445:1"
+    },
+    {
+      "event": {
+        "id": "09c461eb7003427a91ce80bb01dbf425",
+        "operation": "_set_outcome",
+        "args": [
+          "000660",
+          "미주문",
+          "KOSPI 지수 필터: 2026-12-03 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+          {
+            "__datetime__": "2026-12-04T09:23:51.488263+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "47235790206:1"
     }
   ]
 }
