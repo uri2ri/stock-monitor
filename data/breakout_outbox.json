@@ -1,90 +1,9 @@
 {
   "version": 1,
-  "events": [
-    {
-      "id": "150b7f0a95e14fe0b40ff96b07c44554",
-      "operation": "_set_outcome",
-      "args": [
-        "079160",
-        "미주문",
-        "KOSPI 지수 필터: 2026-12-04 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
-        {
-          "__datetime__": "2026-12-07T10:43:55.792992+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    }
-  ],
-  "plans": [
-    {
-      "id": "a8870caca0ab431487d689e08548451d",
-      "owner": "47730823904:1",
-      "events": [
-        "150b7f0a95e14fe0b40ff96b07c44554"
-      ],
-      "record": {
-        "account_type": "",
-        "account_key": "",
-        "order_side": "",
-        "order_qty": null,
-        "filled_qty": null,
-        "unverified_qty": null,
-        "execution_price": null,
-        "execution_state": "",
-        "execution_checked_at": null,
-        "event_id": "3cafee1b51d64ebe937038daa8caf734",
-        "order_no": "",
-        "order_day": null,
-        "key": "40c0fc3e-53fc-81e2-8e5a-e7a367428c3d",
-        "page_id": "40c0fc3e-53fc-81e2-8e5a-e7a367428c3d",
-        "name": "CJ CGV",
-        "ticker": "079160",
-        "first_detected_at": {
-          "__datetime__": "2026-11-02T14:53:00+09:00"
-        },
-        "first_threshold": 5190.0,
-        "first_price": 5200.0,
-        "first_atr": 178.0,
-        "status": "추적중",
-        "closed_reason": "",
-        "closed_at": null,
-        "outcome": "미주문",
-        "outcome_reason": "KOSPI 지수 필터: 2026-12-04 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
-        "outcome_at": {
-          "__datetime__": "2026-12-07T10:43:55.792992+09:00"
-        },
-        "latest_close": 5420.0,
-        "latest_date": {
-          "__date__": "2026-12-04"
-        },
-        "latest_atr": 189.0,
-        "latest_line": 5540.0,
-        "change_pct": 4.43,
-        "atr_mult": 1.29,
-        "dist_to_line": 120.0,
-        "dist_to_line_atr": 0.63,
-        "level_state": "최초선위",
-        "new_breakout": "미해당",
-        "refresh_state": "갱신됨",
-        "refresh_note": "",
-        "user_memo": ""
-      },
-      "page_id": "40c0fc3e-53fc-81e2-8e5a-e7a367428c3d",
-      "fields": {
-        "outcome_reason": "KOSPI 지수 필터: 2026-12-04 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
-        "outcome_at": {
-          "__datetime__": "2026-12-07T10:43:55.792992+09:00"
-        }
-      },
-      "state": "queued"
-    }
-  ],
+  "events": [],
+  "plans": [],
   "prepare_cursor": "180dd55d6f384969919462259e14b70c",
-  "deliver_cursor": "a291078907214d34b9205e6745cb268b",
+  "deliver_cursor": "a8870caca0ab431487d689e08548451d",
   "excluded_events": [
     {
       "event": {
