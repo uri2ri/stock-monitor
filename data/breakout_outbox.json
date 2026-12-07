@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "84aa9d71864346c195c864bff8985c91",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "100220",
-          "name": "비상교육",
-          "high20": 5120.0,
-          "price": 5130.0,
-          "atr20": 154.0
-        },
-        {
-          "__datetime__": "2026-12-07T09:33:47.308860+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "094113ac2e2045c8800db8d52e21d0f2",
       "operation": "record_breakout",
       "args": [
@@ -34,23 +17,6 @@
         }
       ],
       "kwargs": {}
-    },
-    {
-      "id": "2390a83d7792453f922109e75b0759bc",
-      "operation": "_set_outcome",
-      "args": [
-        "100220",
-        "미주문",
-        "KOSPI 지수 필터: 2026-12-04 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
-        {
-          "__datetime__": "2026-12-07T09:34:06.426670+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
     },
     {
       "id": "d30283e8af5541039186d617fb724e7b",
@@ -88,50 +54,6 @@
     }
   ],
   "plans": [
-    {
-      "id": "19a91b4a8c4b42e5a9f853b66863652a",
-      "owner": "47723141617:1",
-      "events": [
-        "84aa9d71864346c195c864bff8985c91",
-        "2390a83d7792453f922109e75b0759bc"
-      ],
-      "record": {
-        "event_id": "84aa9d71864346c195c864bff8985c91",
-        "ticker": "100220",
-        "name": "비상교육",
-        "first_detected_at": {
-          "__datetime__": "2026-12-07T09:33:47.308860+09:00"
-        },
-        "first_threshold": 5120.0,
-        "first_price": 5130.0,
-        "first_atr": 154.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "KOSPI 지수 필터: 2026-12-04 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
-        "outcome_at": {
-          "__datetime__": "2026-12-07T09:34:06.426670+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "84aa9d71864346c195c864bff8985c91",
-        "ticker": "100220",
-        "name": "비상교육",
-        "first_detected_at": {
-          "__datetime__": "2026-12-07T09:33:47.308860+09:00"
-        },
-        "first_threshold": 5120.0,
-        "first_price": 5130.0,
-        "first_atr": 154.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "KOSPI 지수 필터: 2026-12-04 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
-        "outcome_at": {
-          "__datetime__": "2026-12-07T09:34:06.426670+09:00"
-        }
-      },
-      "state": "creating"
-    },
     {
       "id": "55d5e568964f4205a64d9fb260f28f2a",
       "owner": "47723141617:1",
@@ -174,7 +96,7 @@
           "__datetime__": "2026-12-07T09:34:06.442046+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "9c3f0fd4b95045439bdf9c1cf82f7433",
@@ -240,7 +162,7 @@
     }
   ],
   "prepare_cursor": "b67bef52a3f447d4816724917811d91c",
-  "deliver_cursor": "19a91b4a8c4b42e5a9f853b66863652a",
+  "deliver_cursor": "55d5e568964f4205a64d9fb260f28f2a",
   "excluded_events": [
     {
       "event": {
