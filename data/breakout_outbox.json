@@ -1,8 +1,90 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "40820a2ac39c457d9d1f182c16ec26a6",
+  "events": [
+    {
+      "id": "e76f22752d594bbfbab9c128bf37d8d4",
+      "operation": "_set_outcome",
+      "args": [
+        "002840",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-04 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-07T15:03:56.318799+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "6ac88d3bca334ce6bc3e803ed57544e2",
+      "owner": "47760774068:1",
+      "events": [
+        "e76f22752d594bbfbab9c128bf37d8d4"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "92c2ff9453444a499cdf56e38f134621",
+        "order_no": "",
+        "order_day": null,
+        "key": "3fe0fc3e-53fc-811f-8ca7-d681f6f20665",
+        "page_id": "3fe0fc3e-53fc-811f-8ca7-d681f6f20665",
+        "name": "미원상사",
+        "ticker": "002840",
+        "first_detected_at": {
+          "__datetime__": "2026-10-19T13:13:00+09:00"
+        },
+        "first_threshold": 142300.0,
+        "first_price": 142400.0,
+        "first_atr": 4884.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-04 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-07T15:03:56.318799+09:00"
+        },
+        "latest_close": 136100.0,
+        "latest_date": {
+          "__date__": "2026-12-04"
+        },
+        "latest_atr": 6157.0,
+        "latest_line": 140000.0,
+        "change_pct": -4.36,
+        "atr_mult": -1.27,
+        "dist_to_line": 3900.0,
+        "dist_to_line_atr": 0.63,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "3fe0fc3e-53fc-811f-8ca7-d681f6f20665",
+      "fields": {
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-04 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-07T15:03:56.318799+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "138c00322245464a9e9bd93b3d5f1bd4",
   "deliver_cursor": "f25d9bb1a61340aea44d4ee34ecb516e",
   "excluded_events": [
     {
