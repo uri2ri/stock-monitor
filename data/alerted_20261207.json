@@ -1,0 +1,65 @@
+{
+  "date": "20261207",
+  "alerted": {
+    "236200": {
+      "time": "09:03",
+      "name": "슈프리마",
+      "sector": "전기전자",
+      "market": "KOSDAQ",
+      "price": 62500.0,
+      "high20": 61200.0,
+      "atr20": 3744.0,
+      "gap_atr": 0.347,
+      "unit_shares": 133,
+      "value_avg_20": 2539360210.0,
+      "value_avg_5": 5208689660.0,
+      "vol_active_days": 2,
+      "status": "진입가능"
+    },
+    "011200": {
+      "time": "09:03",
+      "name": "HMM",
+      "sector": "운송·창고",
+      "market": "KOSPI",
+      "price": 23750.0,
+      "high20": 23650.0,
+      "atr20": 796.0,
+      "gap_atr": 0.126,
+      "unit_shares": 628,
+      "value_avg_20": 24981560688.0,
+      "value_avg_5": 25062766930.0,
+      "vol_active_days": 2,
+      "status": "진입가능"
+    },
+    "0126Z0": {
+      "time": "09:03",
+      "name": "삼성에피스홀딩스",
+      "sector": "금융",
+      "market": "KOSPI",
+      "price": 390500.0,
+      "high20": 384000.0,
+      "atr20": 20115.0,
+      "gap_atr": 0.323,
+      "unit_shares": 24,
+      "value_avg_20": 10737846975.0,
+      "value_avg_5": 10192635100.0,
+      "vol_active_days": 2,
+      "status": "진입가능"
+    },
+    "142280": {
+      "time": "09:03",
+      "name": "녹십자엠에스",
+      "sector": "제약",
+      "market": "KOSDAQ",
+      "price": 3100.0,
+      "high20": 3065.0,
+      "atr20": 194.0,
+      "gap_atr": 0.18,
+      "unit_shares": 2577,
+      "value_avg_20": 395635323.0,
+      "value_avg_5": 392384949.0,
+      "vol_active_days": 4,
+      "status": "진입가능"
+    }
+  }
+}
