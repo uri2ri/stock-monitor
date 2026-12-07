@@ -105,6 +105,36 @@
       "value_avg_5": 22771543440.0,
       "vol_active_days": 3,
       "status": "진입가능"
+    },
+    "100220": {
+      "time": "09:33",
+      "name": "비상교육",
+      "sector": "오락·문화",
+      "market": "KOSPI",
+      "price": 5130.0,
+      "high20": 5120.0,
+      "atr20": 154.0,
+      "gap_atr": 0.065,
+      "unit_shares": 3246,
+      "value_avg_20": 78644270.0,
+      "value_avg_5": 97550090.0,
+      "vol_active_days": 1,
+      "status": "진입가능"
+    },
+    "020560": {
+      "time": "09:33",
+      "name": "아시아나항공",
+      "sector": "운송·창고",
+      "market": "KOSPI",
+      "price": 8630.0,
+      "high20": 8590.0,
+      "atr20": 351.0,
+      "gap_atr": 0.114,
+      "unit_shares": 1424,
+      "value_avg_20": 610823517.0,
+      "value_avg_5": 334460084.0,
+      "vol_active_days": 0,
+      "status": "진입가능"
     }
   }
 }
