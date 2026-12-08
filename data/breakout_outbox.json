@@ -1,8 +1,89 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "3d7c41a37e5a41b091b275316a36864e",
+  "events": [
+    {
+      "id": "be43b4ee63b34b61a31605c5a9256ae5",
+      "operation": "_set_outcome",
+      "args": [
+        "002710",
+        "미주문",
+        "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
+        {
+          "__datetime__": "2026-12-08T15:33:39.617030+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "5abbafb08e6d452cafc6a1916de4b6ba",
+      "owner": "48003151004:1",
+      "events": [
+        "be43b4ee63b34b61a31605c5a9256ae5"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "17e3682d3a8f425b836bcec81badac76",
+        "order_no": "",
+        "order_day": null,
+        "key": "42c0fc3e-53fc-81a7-944c-f7aafc3917b5",
+        "page_id": "42c0fc3e-53fc-81a7-944c-f7aafc3917b5",
+        "name": "TCC스틸",
+        "ticker": "002710",
+        "first_detected_at": {
+          "__datetime__": "2026-12-04T11:03:00+09:00"
+        },
+        "first_threshold": 10220.0,
+        "first_price": 10270.0,
+        "first_atr": 739.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-08T15:33:39.617030+09:00"
+        },
+        "latest_close": 9590.0,
+        "latest_date": {
+          "__date__": "2026-12-04"
+        },
+        "latest_atr": 744.0,
+        "latest_line": 10315.0,
+        "change_pct": -6.16,
+        "atr_mult": -0.85,
+        "dist_to_line": 725.0,
+        "dist_to_line_atr": 0.97,
+        "level_state": "확인불가",
+        "new_breakout": "확인불가",
+        "refresh_state": "갱신실패",
+        "refresh_note": "확정 종가 기준일/시각 검증 실패",
+        "user_memo": ""
+      },
+      "page_id": "42c0fc3e-53fc-81a7-944c-f7aafc3917b5",
+      "fields": {
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-08T15:33:39.617030+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "9e29d7461ac94190af88a4399b930bb4",
   "deliver_cursor": "a77f06bf1ac2450bae9d5ea90b1eb94d",
   "excluded_events": [
     {
