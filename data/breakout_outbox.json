@@ -1,8 +1,324 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "c7595338cca146d2aa504577d27ef060",
+  "events": [
+    {
+      "id": "f2487cbcf72640c4a9453e873d83282c",
+      "operation": "_set_outcome",
+      "args": [
+        "460860",
+        "미주문",
+        "추격 구간(+0.61N) - 매수 대상 제외",
+        {
+          "__datetime__": "2026-12-08T09:13:32.575024+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "3667f4bcbe464ec993164c4fef7bb671",
+      "operation": "_set_outcome",
+      "args": [
+        "097950",
+        "미주문",
+        "야간 스캔 신선도 불량(scan_date=20261204) - 신규 진입 보류",
+        {
+          "__datetime__": "2026-12-08T09:13:32.575024+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "e62ab43ddffe454cb06a4d6c81145b53",
+      "operation": "_set_outcome",
+      "args": [
+        "298050",
+        "미주문",
+        "야간 스캔 신선도 불량(scan_date=20261204) - 신규 진입 보류",
+        {
+          "__datetime__": "2026-12-08T09:13:32.575024+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "2913c9ae492140da8393a3f06c4bc0ce",
+      "operation": "_set_outcome",
+      "args": [
+        "003850",
+        "미주문",
+        "야간 스캔 신선도 불량(scan_date=20261204) - 신규 진입 보류",
+        {
+          "__datetime__": "2026-12-08T09:13:32.575024+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "e42880e3d36049ec9ce6754f25eed496",
+      "owner": "47951703508:1",
+      "events": [
+        "f2487cbcf72640c4a9453e873d83282c"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "be861b06c4a44aaaa805c7628a9b67d2",
+        "order_no": "",
+        "order_day": null,
+        "key": "42c0fc3e-53fc-81d8-8887-cd31f30792df",
+        "page_id": "42c0fc3e-53fc-81d8-8887-cd31f30792df",
+        "name": "동국제강",
+        "ticker": "460860",
+        "first_detected_at": {
+          "__datetime__": "2026-12-04T09:03:00+09:00"
+        },
+        "first_threshold": 9150.0,
+        "first_price": 9160.0,
+        "first_atr": 378.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "추격 구간(+0.61N) - 매수 대상 제외",
+        "outcome_at": {
+          "__datetime__": "2026-12-08T09:13:32.575024+09:00"
+        },
+        "latest_close": 8870.0,
+        "latest_date": {
+          "__date__": "2026-12-04"
+        },
+        "latest_atr": 376.0,
+        "latest_line": 9200.0,
+        "change_pct": -3.06,
+        "atr_mult": -0.74,
+        "dist_to_line": 330.0,
+        "dist_to_line_atr": 0.88,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "42c0fc3e-53fc-81d8-8887-cd31f30792df",
+      "fields": {
+        "outcome_reason": "추격 구간(+0.61N) - 매수 대상 제외",
+        "outcome_at": {
+          "__datetime__": "2026-12-08T09:13:32.575024+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "3441f395562044b3b33209f04f2c5372",
+      "owner": "47951703508:1",
+      "events": [
+        "3667f4bcbe464ec993164c4fef7bb671"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "7962695647b049eb92593c3f5b385adb",
+        "order_no": "",
+        "order_day": null,
+        "key": "3f30fc3e-53fc-8168-8b90-d9477aa621d8",
+        "page_id": "3f30fc3e-53fc-8168-8b90-d9477aa621d8",
+        "name": "CJ제일제당",
+        "ticker": "097950",
+        "first_detected_at": {
+          "__datetime__": "2026-10-08T10:03:00+09:00"
+        },
+        "first_threshold": 184500.0,
+        "first_price": 184800.0,
+        "first_atr": 4024.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261204) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-08T09:13:32.575024+09:00"
+        },
+        "latest_close": 188500.0,
+        "latest_date": {
+          "__date__": "2026-12-04"
+        },
+        "latest_atr": 5192.0,
+        "latest_line": 192000.0,
+        "change_pct": 2.17,
+        "atr_mult": 0.99,
+        "dist_to_line": 3500.0,
+        "dist_to_line_atr": 0.67,
+        "level_state": "최초선위",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "3f30fc3e-53fc-8168-8b90-d9477aa621d8",
+      "fields": {
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261204) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-08T09:13:32.575024+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "a1687c7b077e49d7b15a8728a3ce0829",
+      "owner": "47951703508:1",
+      "events": [
+        "e62ab43ddffe454cb06a4d6c81145b53"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "32adf84ab1b8404a9ad3783de1469514",
+        "order_no": "",
+        "order_day": null,
+        "key": "4170fc3e-53fc-81ba-9910-eba69220be44",
+        "page_id": "4170fc3e-53fc-81ba-9910-eba69220be44",
+        "name": "HS효성첨단소재",
+        "ticker": "298050",
+        "first_detected_at": {
+          "__datetime__": "2026-11-13T11:13:00+09:00"
+        },
+        "first_threshold": 165300.0,
+        "first_price": 167500.0,
+        "first_atr": 7444.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261204) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-08T09:13:32.575024+09:00"
+        },
+        "latest_close": 173700.0,
+        "latest_date": {
+          "__date__": "2026-12-04"
+        },
+        "latest_atr": 7513.0,
+        "latest_line": 179500.0,
+        "change_pct": 5.08,
+        "atr_mult": 1.13,
+        "dist_to_line": 5800.0,
+        "dist_to_line_atr": 0.77,
+        "level_state": "최초선위",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4170fc3e-53fc-81ba-9910-eba69220be44",
+      "fields": {
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261204) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-08T09:13:32.575024+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "6155d83408e34d9ea74a9fc9426d0b61",
+      "owner": "47951703508:1",
+      "events": [
+        "2913c9ae492140da8393a3f06c4bc0ce"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "3bc8882203fc47c4ade438013e49c8f9",
+        "order_no": "",
+        "order_day": null,
+        "key": "42f0fc3e-53fc-81a6-8b53-e9ccd3fa7222",
+        "page_id": "42f0fc3e-53fc-81a6-8b53-e9ccd3fa7222",
+        "name": "보령",
+        "ticker": "003850",
+        "first_detected_at": {
+          "__datetime__": "2026-12-07T09:13:00+09:00"
+        },
+        "first_threshold": 9080.0,
+        "first_price": 9090.0,
+        "first_atr": 243.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261204) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-08T09:13:32.575024+09:00"
+        },
+        "latest_close": null,
+        "latest_date": null,
+        "latest_atr": null,
+        "latest_line": null,
+        "change_pct": null,
+        "atr_mult": null,
+        "dist_to_line": null,
+        "dist_to_line_atr": null,
+        "level_state": "",
+        "new_breakout": "",
+        "refresh_state": "",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "42f0fc3e-53fc-81a6-8b53-e9ccd3fa7222",
+      "fields": {
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261204) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-08T09:13:32.575024+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "39349a4a421643bda635af28cfba100c",
   "deliver_cursor": "de2dae1d8b8b45aea9c4760496e68c86",
   "excluded_events": [
     {
