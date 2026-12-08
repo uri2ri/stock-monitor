@@ -1,8 +1,323 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "af4c40b5f176481fb5eb6ca78def9f1e",
+  "events": [
+    {
+      "id": "d238f0f576c44b908e527dd9af9ccc47",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "001530",
+          "name": "DI동일",
+          "high20": 25400.0,
+          "price": 25500.0,
+          "atr20": 1208.0
+        },
+        {
+          "__datetime__": "2026-12-08T14:43:39.256006+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "387b07c5112e4fdb8454083e6b4f81e1",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "136540",
+          "name": "윈스테크넷",
+          "high20": 17550.0,
+          "price": 20500.0,
+          "atr20": 668.0
+        },
+        {
+          "__datetime__": "2026-12-08T14:43:39.256006+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "69e880ae9876474992c674b66b179bdb",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "297890",
+          "name": "HB솔루션",
+          "high20": 1650.0,
+          "price": 1653.0,
+          "atr20": 90.0
+        },
+        {
+          "__datetime__": "2026-12-08T14:43:39.256006+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "592fadd2063f4f17a2be29bde5a37023",
+      "operation": "_set_outcome",
+      "args": [
+        "136540",
+        "미주문",
+        "추격 구간(+4.42N) - 매수 대상 제외",
+        {
+          "__datetime__": "2026-12-08T14:43:39.256006+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "5367d2c8e76d43ffbc4bb20e9afd71c8",
+      "operation": "_set_outcome",
+      "args": [
+        "006260",
+        "미주문",
+        "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
+        {
+          "__datetime__": "2026-12-08T14:43:39.256006+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "55c48f43a7cd481d85fe167643c7b8df",
+      "operation": "_set_outcome",
+      "args": [
+        "001530",
+        "미주문",
+        "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
+        {
+          "__datetime__": "2026-12-08T14:43:39.256006+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "de8c29e148c04327a4621fc78fb9fcba",
+      "operation": "_set_outcome",
+      "args": [
+        "297890",
+        "미주문",
+        "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
+        {
+          "__datetime__": "2026-12-08T14:43:39.256006+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "1ff3cc0a341345c2a7b0084b06a54345",
+      "owner": "47996434295:1",
+      "events": [
+        "d238f0f576c44b908e527dd9af9ccc47",
+        "55c48f43a7cd481d85fe167643c7b8df"
+      ],
+      "record": {
+        "event_id": "d238f0f576c44b908e527dd9af9ccc47",
+        "ticker": "001530",
+        "name": "DI동일",
+        "first_detected_at": {
+          "__datetime__": "2026-12-08T14:43:39.256006+09:00"
+        },
+        "first_threshold": 25400.0,
+        "first_price": 25500.0,
+        "first_atr": 1208.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-08T14:43:39.256006+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "d238f0f576c44b908e527dd9af9ccc47",
+        "ticker": "001530",
+        "name": "DI동일",
+        "first_detected_at": {
+          "__datetime__": "2026-12-08T14:43:39.256006+09:00"
+        },
+        "first_threshold": 25400.0,
+        "first_price": 25500.0,
+        "first_atr": 1208.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-08T14:43:39.256006+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "43746b14051d4bae97246b846fe5f6fb",
+      "owner": "47996434295:1",
+      "events": [
+        "387b07c5112e4fdb8454083e6b4f81e1",
+        "592fadd2063f4f17a2be29bde5a37023"
+      ],
+      "record": {
+        "event_id": "387b07c5112e4fdb8454083e6b4f81e1",
+        "ticker": "136540",
+        "name": "윈스테크넷",
+        "first_detected_at": {
+          "__datetime__": "2026-12-08T14:43:39.256006+09:00"
+        },
+        "first_threshold": 17550.0,
+        "first_price": 20500.0,
+        "first_atr": 668.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "추격 구간(+4.42N) - 매수 대상 제외",
+        "outcome_at": {
+          "__datetime__": "2026-12-08T14:43:39.256006+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "387b07c5112e4fdb8454083e6b4f81e1",
+        "ticker": "136540",
+        "name": "윈스테크넷",
+        "first_detected_at": {
+          "__datetime__": "2026-12-08T14:43:39.256006+09:00"
+        },
+        "first_threshold": 17550.0,
+        "first_price": 20500.0,
+        "first_atr": 668.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "추격 구간(+4.42N) - 매수 대상 제외",
+        "outcome_at": {
+          "__datetime__": "2026-12-08T14:43:39.256006+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "abccb832ad454cbf88100371b7bc6045",
+      "owner": "47996434295:1",
+      "events": [
+        "69e880ae9876474992c674b66b179bdb",
+        "de8c29e148c04327a4621fc78fb9fcba"
+      ],
+      "record": {
+        "event_id": "69e880ae9876474992c674b66b179bdb",
+        "ticker": "297890",
+        "name": "HB솔루션",
+        "first_detected_at": {
+          "__datetime__": "2026-12-08T14:43:39.256006+09:00"
+        },
+        "first_threshold": 1650.0,
+        "first_price": 1653.0,
+        "first_atr": 90.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-08T14:43:39.256006+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "69e880ae9876474992c674b66b179bdb",
+        "ticker": "297890",
+        "name": "HB솔루션",
+        "first_detected_at": {
+          "__datetime__": "2026-12-08T14:43:39.256006+09:00"
+        },
+        "first_threshold": 1650.0,
+        "first_price": 1653.0,
+        "first_atr": 90.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-08T14:43:39.256006+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "1f183a45af934a17b8f1d61b81a3a2a8",
+      "owner": "47996434295:1",
+      "events": [
+        "5367d2c8e76d43ffbc4bb20e9afd71c8"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "a2802fe208eb48e8bac41e321d55e0fa",
+        "order_no": "",
+        "order_day": null,
+        "key": "42b0fc3e-53fc-81bc-98a0-d55c18299fca",
+        "page_id": "42b0fc3e-53fc-81bc-98a0-d55c18299fca",
+        "name": "LS",
+        "ticker": "006260",
+        "first_detected_at": {
+          "__datetime__": "2026-12-03T09:03:00+09:00"
+        },
+        "first_threshold": 217000.0,
+        "first_price": 220000.0,
+        "first_atr": 15226.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-08T14:43:39.256006+09:00"
+        },
+        "latest_close": 213500.0,
+        "latest_date": {
+          "__date__": "2026-12-04"
+        },
+        "latest_atr": 16229.0,
+        "latest_line": 236500.0,
+        "change_pct": -1.61,
+        "atr_mult": -0.23,
+        "dist_to_line": 23000.0,
+        "dist_to_line_atr": 1.42,
+        "level_state": "확인불가",
+        "new_breakout": "확인불가",
+        "refresh_state": "갱신실패",
+        "refresh_note": "확정 종가 기준일/시각 검증 실패",
+        "user_memo": ""
+      },
+      "page_id": "42b0fc3e-53fc-81bc-98a0-d55c18299fca",
+      "fields": {
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-08T14:43:39.256006+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "3e2aa1b675e2409ba360740c7f04c36d",
   "deliver_cursor": "aae751f9a7374aeeaf8882bf5921c389",
   "excluded_events": [
     {
