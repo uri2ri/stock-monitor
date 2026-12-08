@@ -225,6 +225,36 @@
       "value_avg_5": 544915838.0,
       "vol_active_days": 2,
       "status": "진입가능"
+    },
+    "035000": {
+      "time": "09:53",
+      "name": "HS애드",
+      "sector": "일반서비스",
+      "market": "KOSPI",
+      "price": 6590.0,
+      "high20": 6570.0,
+      "atr20": 155.0,
+      "gap_atr": 0.129,
+      "unit_shares": 3225,
+      "value_avg_20": 322845886.0,
+      "value_avg_5": 328261934.0,
+      "vol_active_days": 2,
+      "status": "진입가능"
+    },
+    "415640": {
+      "time": "09:53",
+      "name": "KB발해인프라",
+      "sector": "금융",
+      "market": "KOSPI",
+      "price": 10160.0,
+      "high20": 10150.0,
+      "atr20": 156.0,
+      "gap_atr": 0.064,
+      "unit_shares": 3205,
+      "value_avg_20": 455711936.0,
+      "value_avg_5": 213881442.0,
+      "vol_active_days": 0,
+      "status": "진입가능"
     }
   }
 }
