@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "467acf2847d54bd5a98a6ceeda6e61c8",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "095570",
-          "name": "AJ네트웍스",
-          "high20": 4260.0,
-          "price": 4265.0,
-          "atr20": 121.0
-        },
-        {
-          "__datetime__": "2026-12-08T11:13:45.922707+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "22c4fc50600e4660a5ecd5daf129727f",
       "operation": "record_breakout",
       "args": [
@@ -51,23 +34,6 @@
         }
       ],
       "kwargs": {}
-    },
-    {
-      "id": "385497eaab1544f4828ab579159ea7c7",
-      "operation": "_set_outcome",
-      "args": [
-        "095570",
-        "미주문",
-        "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
-        {
-          "__datetime__": "2026-12-08T11:13:45.922707+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
     },
     {
       "id": "81e070cdfeae4b3da24ad6b6bc28c829",
@@ -123,50 +89,6 @@
   ],
   "plans": [
     {
-      "id": "91cdc842ccdc41f0983a9727fb908692",
-      "owner": "47968992849:1",
-      "events": [
-        "467acf2847d54bd5a98a6ceeda6e61c8",
-        "385497eaab1544f4828ab579159ea7c7"
-      ],
-      "record": {
-        "event_id": "467acf2847d54bd5a98a6ceeda6e61c8",
-        "ticker": "095570",
-        "name": "AJ네트웍스",
-        "first_detected_at": {
-          "__datetime__": "2026-12-08T11:13:45.922707+09:00"
-        },
-        "first_threshold": 4260.0,
-        "first_price": 4265.0,
-        "first_atr": 121.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-08T11:13:45.922707+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "467acf2847d54bd5a98a6ceeda6e61c8",
-        "ticker": "095570",
-        "name": "AJ네트웍스",
-        "first_detected_at": {
-          "__datetime__": "2026-12-08T11:13:45.922707+09:00"
-        },
-        "first_threshold": 4260.0,
-        "first_price": 4265.0,
-        "first_atr": 121.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-08T11:13:45.922707+09:00"
-        }
-      },
-      "state": "creating"
-    },
-    {
       "id": "b8c302e9a3f5440ab3e4a13731ba0583",
       "owner": "47968992849:1",
       "events": [
@@ -208,7 +130,7 @@
           "__datetime__": "2026-12-08T11:13:45.922707+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "e289e90ff9384aa18c558786e6ac4574",
@@ -319,7 +241,7 @@
     }
   ],
   "prepare_cursor": "0356cb6249c94e79924e54f7b90c47ad",
-  "deliver_cursor": "91cdc842ccdc41f0983a9727fb908692",
+  "deliver_cursor": "b8c302e9a3f5440ab3e4a13731ba0583",
   "excluded_events": [
     {
       "event": {
