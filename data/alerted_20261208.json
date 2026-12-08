@@ -679,6 +679,51 @@
       "value_avg_5": 5425777060.0,
       "vol_active_days": 0,
       "status": "진입가능"
+    },
+    "009540": {
+      "time": "14:33",
+      "name": "HD한국조선해양",
+      "sector": "금융",
+      "market": "KOSPI",
+      "price": 260500.0,
+      "high20": 260000.0,
+      "atr20": 12396.0,
+      "gap_atr": 0.04,
+      "unit_shares": 40,
+      "value_avg_20": 35990726625.0,
+      "value_avg_5": 34049192400.0,
+      "vol_active_days": 3,
+      "status": "진입가능"
+    },
+    "043150": {
+      "time": "14:33",
+      "name": "바텍",
+      "sector": "의료·정밀기기",
+      "market": "KOSDAQ",
+      "price": 17520.0,
+      "high20": 17510.0,
+      "atr20": 516.0,
+      "gap_atr": 0.019,
+      "unit_shares": 968,
+      "value_avg_20": 513350114.0,
+      "value_avg_5": 278389502.0,
+      "vol_active_days": 0,
+      "status": "진입가능"
+    },
+    "001740": {
+      "time": "14:33",
+      "name": "SK네트웍스",
+      "sector": "유통",
+      "market": "KOSPI",
+      "price": 6080.0,
+      "high20": 6070.0,
+      "atr20": 297.0,
+      "gap_atr": 0.034,
+      "unit_shares": 1683,
+      "value_avg_20": 4044656401.0,
+      "value_avg_5": 3550455378.0,
+      "vol_active_days": 1,
+      "status": "진입가능"
     }
   }
 }
