@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "4b6e0e8ba6624cb99b67933d4c2d3a64",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "001230",
-          "name": "동국홀딩스",
-          "high20": 1992.0,
-          "price": 1995.0,
-          "atr20": 97.0
-        },
-        {
-          "__datetime__": "2026-12-08T11:03:43.215710+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "c5cf57471ea946e98b8e0999b11bc8d8",
       "operation": "record_breakout",
       "args": [
@@ -34,23 +17,6 @@
         }
       ],
       "kwargs": {}
-    },
-    {
-      "id": "b21ab8e27f8a4273b841e4ca0b8276ef",
-      "operation": "_set_outcome",
-      "args": [
-        "001230",
-        "미주문",
-        "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
-        {
-          "__datetime__": "2026-12-08T11:03:43.215710+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
     },
     {
       "id": "bef7dd529e6444eb8e50f7b351652795",
@@ -123,50 +89,6 @@
   ],
   "plans": [
     {
-      "id": "0951308991cf48eb841972686c50398f",
-      "owner": "47967630188:1",
-      "events": [
-        "4b6e0e8ba6624cb99b67933d4c2d3a64",
-        "b21ab8e27f8a4273b841e4ca0b8276ef"
-      ],
-      "record": {
-        "event_id": "4b6e0e8ba6624cb99b67933d4c2d3a64",
-        "ticker": "001230",
-        "name": "동국홀딩스",
-        "first_detected_at": {
-          "__datetime__": "2026-12-08T11:03:43.215710+09:00"
-        },
-        "first_threshold": 1992.0,
-        "first_price": 1995.0,
-        "first_atr": 97.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-08T11:03:43.215710+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "4b6e0e8ba6624cb99b67933d4c2d3a64",
-        "ticker": "001230",
-        "name": "동국홀딩스",
-        "first_detected_at": {
-          "__datetime__": "2026-12-08T11:03:43.215710+09:00"
-        },
-        "first_threshold": 1992.0,
-        "first_price": 1995.0,
-        "first_atr": 97.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-08T11:03:43.215710+09:00"
-        }
-      },
-      "state": "creating"
-    },
-    {
       "id": "a700f9c18cd844a08a5fdc92db2879bd",
       "owner": "47967630188:1",
       "events": [
@@ -208,7 +130,7 @@
           "__datetime__": "2026-12-08T11:03:43.215710+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "d760087765e94e1faf58efb8e04655e5",
@@ -398,7 +320,7 @@
     }
   ],
   "prepare_cursor": "f1be5afc81d345dd9dd79db9eafd1e7e",
-  "deliver_cursor": "0951308991cf48eb841972686c50398f",
+  "deliver_cursor": "a700f9c18cd844a08a5fdc92db2879bd",
   "excluded_events": [
     {
       "event": {
