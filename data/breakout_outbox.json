@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "69d1d978753f46c493f5977b34a2fece",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "009540",
-          "name": "HD한국조선해양",
-          "high20": 260000.0,
-          "price": 260500.0,
-          "atr20": 12396.0
-        },
-        {
-          "__datetime__": "2026-12-08T14:33:49.634134+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "6f3b61a905f640849a4a723c98bdeaf3",
       "operation": "record_breakout",
       "args": [
@@ -51,23 +34,6 @@
         }
       ],
       "kwargs": {}
-    },
-    {
-      "id": "8fc5c2dd3a7e4a7685c7069a917dae66",
-      "operation": "_set_outcome",
-      "args": [
-        "009540",
-        "미주문",
-        "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
-        {
-          "__datetime__": "2026-12-08T14:33:49.634134+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
     },
     {
       "id": "235bc684fd3e43c69928c686e982707e",
@@ -105,50 +71,6 @@
     }
   ],
   "plans": [
-    {
-      "id": "c1e41da9cc86478eb0718b2465951e10",
-      "owner": "47995138934:1",
-      "events": [
-        "69d1d978753f46c493f5977b34a2fece",
-        "8fc5c2dd3a7e4a7685c7069a917dae66"
-      ],
-      "record": {
-        "event_id": "69d1d978753f46c493f5977b34a2fece",
-        "ticker": "009540",
-        "name": "HD한국조선해양",
-        "first_detected_at": {
-          "__datetime__": "2026-12-08T14:33:49.634134+09:00"
-        },
-        "first_threshold": 260000.0,
-        "first_price": 260500.0,
-        "first_atr": 12396.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-08T14:33:49.634134+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "69d1d978753f46c493f5977b34a2fece",
-        "ticker": "009540",
-        "name": "HD한국조선해양",
-        "first_detected_at": {
-          "__datetime__": "2026-12-08T14:33:49.634134+09:00"
-        },
-        "first_threshold": 260000.0,
-        "first_price": 260500.0,
-        "first_atr": 12396.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-08T14:33:49.634134+09:00"
-        }
-      },
-      "state": "creating"
-    },
     {
       "id": "c024ba9907264a05860774e1ec9209c1",
       "owner": "47995138934:1",
@@ -191,7 +113,7 @@
           "__datetime__": "2026-12-08T14:33:49.634134+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "aae751f9a7374aeeaf8882bf5921c389",
@@ -239,7 +161,7 @@
     }
   ],
   "prepare_cursor": "af4c40b5f176481fb5eb6ca78def9f1e",
-  "deliver_cursor": "c1e41da9cc86478eb0718b2465951e10",
+  "deliver_cursor": "c024ba9907264a05860774e1ec9209c1",
   "excluded_events": [
     {
       "event": {
