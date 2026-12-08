@@ -1,8 +1,168 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "c02db35ce8a04854bae2f21fdedc47b9",
+  "events": [
+    {
+      "id": "45cbd7da80084e2ba6aa1677be47374c",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "158430",
+          "name": "아톤",
+          "high20": 9170.0,
+          "price": 9390.0,
+          "atr20": 679.0
+        },
+        {
+          "__datetime__": "2026-12-08T13:13:41.672706+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "274117e21ec74c6c984c22a667eccb5b",
+      "operation": "_set_outcome",
+      "args": [
+        "042500",
+        "미주문",
+        "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
+        {
+          "__datetime__": "2026-12-08T13:13:41.672706+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "6de400c77fed430db6cd96522f743d21",
+      "operation": "_set_outcome",
+      "args": [
+        "158430",
+        "미주문",
+        "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
+        {
+          "__datetime__": "2026-12-08T13:13:41.672706+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "d363b98fdbc84cd2a82c5032feaa76d0",
+      "owner": "47984830733:1",
+      "events": [
+        "45cbd7da80084e2ba6aa1677be47374c",
+        "6de400c77fed430db6cd96522f743d21"
+      ],
+      "record": {
+        "event_id": "45cbd7da80084e2ba6aa1677be47374c",
+        "ticker": "158430",
+        "name": "아톤",
+        "first_detected_at": {
+          "__datetime__": "2026-12-08T13:13:41.672706+09:00"
+        },
+        "first_threshold": 9170.0,
+        "first_price": 9390.0,
+        "first_atr": 679.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-08T13:13:41.672706+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "45cbd7da80084e2ba6aa1677be47374c",
+        "ticker": "158430",
+        "name": "아톤",
+        "first_detected_at": {
+          "__datetime__": "2026-12-08T13:13:41.672706+09:00"
+        },
+        "first_threshold": 9170.0,
+        "first_price": 9390.0,
+        "first_atr": 679.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-08T13:13:41.672706+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "62abb597aafa4671baf0f98794422158",
+      "owner": "47984830733:1",
+      "events": [
+        "274117e21ec74c6c984c22a667eccb5b"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "3196d1d494464da29a5514f787981909",
+        "order_no": "",
+        "order_day": null,
+        "key": "4170fc3e-53fc-813a-b671-fcf957010ceb",
+        "page_id": "4170fc3e-53fc-813a-b671-fcf957010ceb",
+        "name": "링네트",
+        "ticker": "042500",
+        "first_detected_at": {
+          "__datetime__": "2026-11-13T09:13:00+09:00"
+        },
+        "first_threshold": 4395.0,
+        "first_price": 4430.0,
+        "first_atr": 140.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-08T13:13:41.672706+09:00"
+        },
+        "latest_close": 4630.0,
+        "latest_date": {
+          "__date__": "2026-12-04"
+        },
+        "latest_atr": 172.0,
+        "latest_line": 4820.0,
+        "change_pct": 5.35,
+        "atr_mult": 1.68,
+        "dist_to_line": 190.0,
+        "dist_to_line_atr": 1.1,
+        "level_state": "확인불가",
+        "new_breakout": "확인불가",
+        "refresh_state": "갱신실패",
+        "refresh_note": "확정 종가 기준일/시각 검증 실패",
+        "user_memo": ""
+      },
+      "page_id": "4170fc3e-53fc-813a-b671-fcf957010ceb",
+      "fields": {
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-08T13:13:41.672706+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "eba281a56f234d6bac916e14ba286b49",
   "deliver_cursor": "403bf5610da04cdcb7682a5daefa96d2",
   "excluded_events": [
     {
