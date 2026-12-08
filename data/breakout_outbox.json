@@ -1,8 +1,244 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "25c92aae1589421c865d0a9f21db1a92",
+  "events": [
+    {
+      "id": "69d1d978753f46c493f5977b34a2fece",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "009540",
+          "name": "HD한국조선해양",
+          "high20": 260000.0,
+          "price": 260500.0,
+          "atr20": 12396.0
+        },
+        {
+          "__datetime__": "2026-12-08T14:33:49.634134+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "6f3b61a905f640849a4a723c98bdeaf3",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "043150",
+          "name": "바텍",
+          "high20": 17510.0,
+          "price": 17520.0,
+          "atr20": 516.0
+        },
+        {
+          "__datetime__": "2026-12-08T14:33:49.634134+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "d95c627a471941c8b44833c923674b35",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "001740",
+          "name": "SK네트웍스",
+          "high20": 6070.0,
+          "price": 6080.0,
+          "atr20": 297.0
+        },
+        {
+          "__datetime__": "2026-12-08T14:33:49.634134+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "8fc5c2dd3a7e4a7685c7069a917dae66",
+      "operation": "_set_outcome",
+      "args": [
+        "009540",
+        "미주문",
+        "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
+        {
+          "__datetime__": "2026-12-08T14:33:49.634134+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "235bc684fd3e43c69928c686e982707e",
+      "operation": "_set_outcome",
+      "args": [
+        "043150",
+        "미주문",
+        "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
+        {
+          "__datetime__": "2026-12-08T14:33:49.634134+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "ff8fe31d561e45c896d178de76fed92b",
+      "operation": "_set_outcome",
+      "args": [
+        "001740",
+        "미주문",
+        "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
+        {
+          "__datetime__": "2026-12-08T14:33:49.634134+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "c1e41da9cc86478eb0718b2465951e10",
+      "owner": "47995138934:1",
+      "events": [
+        "69d1d978753f46c493f5977b34a2fece",
+        "8fc5c2dd3a7e4a7685c7069a917dae66"
+      ],
+      "record": {
+        "event_id": "69d1d978753f46c493f5977b34a2fece",
+        "ticker": "009540",
+        "name": "HD한국조선해양",
+        "first_detected_at": {
+          "__datetime__": "2026-12-08T14:33:49.634134+09:00"
+        },
+        "first_threshold": 260000.0,
+        "first_price": 260500.0,
+        "first_atr": 12396.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-08T14:33:49.634134+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "69d1d978753f46c493f5977b34a2fece",
+        "ticker": "009540",
+        "name": "HD한국조선해양",
+        "first_detected_at": {
+          "__datetime__": "2026-12-08T14:33:49.634134+09:00"
+        },
+        "first_threshold": 260000.0,
+        "first_price": 260500.0,
+        "first_atr": 12396.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-08T14:33:49.634134+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "c024ba9907264a05860774e1ec9209c1",
+      "owner": "47995138934:1",
+      "events": [
+        "6f3b61a905f640849a4a723c98bdeaf3",
+        "235bc684fd3e43c69928c686e982707e"
+      ],
+      "record": {
+        "event_id": "6f3b61a905f640849a4a723c98bdeaf3",
+        "ticker": "043150",
+        "name": "바텍",
+        "first_detected_at": {
+          "__datetime__": "2026-12-08T14:33:49.634134+09:00"
+        },
+        "first_threshold": 17510.0,
+        "first_price": 17520.0,
+        "first_atr": 516.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-08T14:33:49.634134+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "6f3b61a905f640849a4a723c98bdeaf3",
+        "ticker": "043150",
+        "name": "바텍",
+        "first_detected_at": {
+          "__datetime__": "2026-12-08T14:33:49.634134+09:00"
+        },
+        "first_threshold": 17510.0,
+        "first_price": 17520.0,
+        "first_atr": 516.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-08T14:33:49.634134+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "aae751f9a7374aeeaf8882bf5921c389",
+      "owner": "47995138934:1",
+      "events": [
+        "d95c627a471941c8b44833c923674b35",
+        "ff8fe31d561e45c896d178de76fed92b"
+      ],
+      "record": {
+        "event_id": "d95c627a471941c8b44833c923674b35",
+        "ticker": "001740",
+        "name": "SK네트웍스",
+        "first_detected_at": {
+          "__datetime__": "2026-12-08T14:33:49.634134+09:00"
+        },
+        "first_threshold": 6070.0,
+        "first_price": 6080.0,
+        "first_atr": 297.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-08T14:33:49.634134+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "d95c627a471941c8b44833c923674b35",
+        "ticker": "001740",
+        "name": "SK네트웍스",
+        "first_detected_at": {
+          "__datetime__": "2026-12-08T14:33:49.634134+09:00"
+        },
+        "first_threshold": 6070.0,
+        "first_price": 6080.0,
+        "first_atr": 297.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-08T14:33:49.634134+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "af4c40b5f176481fb5eb6ca78def9f1e",
   "deliver_cursor": "10c469e50e9f42698ef1df58c0063b86",
   "excluded_events": [
     {
