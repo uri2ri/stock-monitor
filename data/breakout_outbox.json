@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "387b07c5112e4fdb8454083e6b4f81e1",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "136540",
-          "name": "윈스테크넷",
-          "high20": 17550.0,
-          "price": 20500.0,
-          "atr20": 668.0
-        },
-        {
-          "__datetime__": "2026-12-08T14:43:39.256006+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "69e880ae9876474992c674b66b179bdb",
       "operation": "record_breakout",
       "args": [
@@ -34,23 +17,6 @@
         }
       ],
       "kwargs": {}
-    },
-    {
-      "id": "592fadd2063f4f17a2be29bde5a37023",
-      "operation": "_set_outcome",
-      "args": [
-        "136540",
-        "미주문",
-        "추격 구간(+4.42N) - 매수 대상 제외",
-        {
-          "__datetime__": "2026-12-08T14:43:39.256006+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
     },
     {
       "id": "5367d2c8e76d43ffbc4bb20e9afd71c8",
@@ -88,50 +54,6 @@
     }
   ],
   "plans": [
-    {
-      "id": "43746b14051d4bae97246b846fe5f6fb",
-      "owner": "47996434295:1",
-      "events": [
-        "387b07c5112e4fdb8454083e6b4f81e1",
-        "592fadd2063f4f17a2be29bde5a37023"
-      ],
-      "record": {
-        "event_id": "387b07c5112e4fdb8454083e6b4f81e1",
-        "ticker": "136540",
-        "name": "윈스테크넷",
-        "first_detected_at": {
-          "__datetime__": "2026-12-08T14:43:39.256006+09:00"
-        },
-        "first_threshold": 17550.0,
-        "first_price": 20500.0,
-        "first_atr": 668.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "추격 구간(+4.42N) - 매수 대상 제외",
-        "outcome_at": {
-          "__datetime__": "2026-12-08T14:43:39.256006+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "387b07c5112e4fdb8454083e6b4f81e1",
-        "ticker": "136540",
-        "name": "윈스테크넷",
-        "first_detected_at": {
-          "__datetime__": "2026-12-08T14:43:39.256006+09:00"
-        },
-        "first_threshold": 17550.0,
-        "first_price": 20500.0,
-        "first_atr": 668.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "추격 구간(+4.42N) - 매수 대상 제외",
-        "outcome_at": {
-          "__datetime__": "2026-12-08T14:43:39.256006+09:00"
-        }
-      },
-      "state": "creating"
-    },
     {
       "id": "abccb832ad454cbf88100371b7bc6045",
       "owner": "47996434295:1",
@@ -174,7 +96,7 @@
           "__datetime__": "2026-12-08T14:43:39.256006+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "1f183a45af934a17b8f1d61b81a3a2a8",
@@ -240,7 +162,7 @@
     }
   ],
   "prepare_cursor": "3e2aa1b675e2409ba360740c7f04c36d",
-  "deliver_cursor": "43746b14051d4bae97246b846fe5f6fb",
+  "deliver_cursor": "abccb832ad454cbf88100371b7bc6045",
   "excluded_events": [
     {
       "event": {
