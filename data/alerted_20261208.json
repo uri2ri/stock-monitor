@@ -724,6 +724,66 @@
       "value_avg_5": 3550455378.0,
       "vol_active_days": 1,
       "status": "진입가능"
+    },
+    "006260": {
+      "time": "14:43",
+      "name": "LS",
+      "sector": "금융",
+      "market": "KOSPI",
+      "price": 236750.0,
+      "high20": 236500.0,
+      "atr20": 16714.0,
+      "gap_atr": 0.015,
+      "unit_shares": 29,
+      "value_avg_20": 29065163365.0,
+      "value_avg_5": 46084094100.0,
+      "vol_active_days": 4,
+      "status": "진입가능"
+    },
+    "001530": {
+      "time": "14:43",
+      "name": "DI동일",
+      "sector": "유통",
+      "market": "KOSPI",
+      "price": 25500.0,
+      "high20": 25400.0,
+      "atr20": 1208.0,
+      "gap_atr": 0.083,
+      "unit_shares": 413,
+      "value_avg_20": 414148120.0,
+      "value_avg_5": 240705320.0,
+      "vol_active_days": 1,
+      "status": "진입가능"
+    },
+    "136540": {
+      "time": "14:43",
+      "name": "윈스테크넷",
+      "sector": "IT 서비스",
+      "market": "KOSDAQ",
+      "price": 20500.0,
+      "high20": 17550.0,
+      "atr20": 668.0,
+      "gap_atr": 4.416,
+      "unit_shares": 748,
+      "value_avg_20": 4172760224.0,
+      "value_avg_5": 15957539334.0,
+      "vol_active_days": 3,
+      "status": "추격금지"
+    },
+    "297890": {
+      "time": "14:43",
+      "name": "HB솔루션",
+      "sector": "기계·장비",
+      "market": "KOSDAQ",
+      "price": 1653.0,
+      "high20": 1650.0,
+      "atr20": 90.0,
+      "gap_atr": 0.033,
+      "unit_shares": 5555,
+      "value_avg_20": 339384886.0,
+      "value_avg_5": 521788554.0,
+      "vol_active_days": 3,
+      "status": "진입가능"
     }
   }
 }
