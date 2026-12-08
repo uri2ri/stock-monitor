@@ -180,6 +180,36 @@
       "value_avg_5": 434492550.0,
       "vol_active_days": 0,
       "status": "진입가능"
+    },
+    "001540": {
+      "time": "09:33",
+      "name": "안국약품",
+      "sector": "제약",
+      "market": "KOSDAQ",
+      "price": 10570.0,
+      "high20": 10370.0,
+      "atr20": 342.0,
+      "gap_atr": 0.585,
+      "unit_shares": 1461,
+      "value_avg_20": 323197772.0,
+      "value_avg_5": 402311394.0,
+      "vol_active_days": 3,
+      "status": "추격금지"
+    },
+    "145720": {
+      "time": "09:33",
+      "name": "덴티움",
+      "sector": "의료·정밀기기",
+      "market": "KOSPI",
+      "price": 44050.0,
+      "high20": 43850.0,
+      "atr20": 1468.0,
+      "gap_atr": 0.136,
+      "unit_shares": 340,
+      "value_avg_20": 1072720985.0,
+      "value_avg_5": 845488960.0,
+      "vol_active_days": 0,
+      "status": "진입가능"
     }
   }
 }
