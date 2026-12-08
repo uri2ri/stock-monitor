@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "4907628f8afe4ca4941344eaed40bdb8",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "011170",
-          "name": "롯데케미칼",
-          "high20": 50000.0,
-          "price": 50100.0,
-          "atr20": 2497.0
-        },
-        {
-          "__datetime__": "2026-12-08T11:03:43.215710+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "4b6e0e8ba6624cb99b67933d4c2d3a64",
       "operation": "record_breakout",
       "args": [
@@ -51,23 +34,6 @@
         }
       ],
       "kwargs": {}
-    },
-    {
-      "id": "ddc245e5a394445d81e0876454a9eaba",
-      "operation": "_set_outcome",
-      "args": [
-        "011170",
-        "미주문",
-        "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
-        {
-          "__datetime__": "2026-12-08T11:03:43.215710+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
     },
     {
       "id": "b21ab8e27f8a4273b841e4ca0b8276ef",
@@ -157,50 +123,6 @@
   ],
   "plans": [
     {
-      "id": "1de96a5758b54c3781048bab0d9ba918",
-      "owner": "47967630188:1",
-      "events": [
-        "4907628f8afe4ca4941344eaed40bdb8",
-        "ddc245e5a394445d81e0876454a9eaba"
-      ],
-      "record": {
-        "event_id": "4907628f8afe4ca4941344eaed40bdb8",
-        "ticker": "011170",
-        "name": "롯데케미칼",
-        "first_detected_at": {
-          "__datetime__": "2026-12-08T11:03:43.215710+09:00"
-        },
-        "first_threshold": 50000.0,
-        "first_price": 50100.0,
-        "first_atr": 2497.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-08T11:03:43.215710+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "4907628f8afe4ca4941344eaed40bdb8",
-        "ticker": "011170",
-        "name": "롯데케미칼",
-        "first_detected_at": {
-          "__datetime__": "2026-12-08T11:03:43.215710+09:00"
-        },
-        "first_threshold": 50000.0,
-        "first_price": 50100.0,
-        "first_atr": 2497.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-08T11:03:43.215710+09:00"
-        }
-      },
-      "state": "creating"
-    },
-    {
       "id": "0951308991cf48eb841972686c50398f",
       "owner": "47967630188:1",
       "events": [
@@ -242,7 +164,7 @@
           "__datetime__": "2026-12-08T11:03:43.215710+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "a700f9c18cd844a08a5fdc92db2879bd",
@@ -476,7 +398,7 @@
     }
   ],
   "prepare_cursor": "f1be5afc81d345dd9dd79db9eafd1e7e",
-  "deliver_cursor": "1de96a5758b54c3781048bab0d9ba918",
+  "deliver_cursor": "0951308991cf48eb841972686c50398f",
   "excluded_events": [
     {
       "event": {
