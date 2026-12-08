@@ -1,8 +1,166 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "f5c2dd144f674b99b7307aee65486c28",
+  "events": [
+    {
+      "id": "291c8a70c2704a3e9cbe394910bde300",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "035000",
+          "name": "HS애드",
+          "high20": 6570.0,
+          "price": 6590.0,
+          "atr20": 155.0
+        },
+        {
+          "__datetime__": "2026-12-08T09:53:32.688602+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "f370661ea7c34e3baf14a1ae2ffd7187",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "415640",
+          "name": "KB발해인프라",
+          "high20": 10150.0,
+          "price": 10160.0,
+          "atr20": 156.0
+        },
+        {
+          "__datetime__": "2026-12-08T09:53:32.688602+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "205553cc29ed4bbfa745d46c8f8eaeae",
+      "operation": "_set_outcome",
+      "args": [
+        "035000",
+        "미주문",
+        "야간 스캔 신선도 불량(scan_date=20261204) - 신규 진입 보류",
+        {
+          "__datetime__": "2026-12-08T09:53:32.688602+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "e00bccf11af542579ba139c07b39e099",
+      "operation": "_set_outcome",
+      "args": [
+        "415640",
+        "미주문",
+        "야간 스캔 신선도 불량(scan_date=20261204) - 신규 진입 보류",
+        {
+          "__datetime__": "2026-12-08T09:53:32.688602+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "ebae5b87c93c48a8a957cd87b42a026a",
+      "owner": "47957751953:1",
+      "events": [
+        "291c8a70c2704a3e9cbe394910bde300",
+        "205553cc29ed4bbfa745d46c8f8eaeae"
+      ],
+      "record": {
+        "event_id": "291c8a70c2704a3e9cbe394910bde300",
+        "ticker": "035000",
+        "name": "HS애드",
+        "first_detected_at": {
+          "__datetime__": "2026-12-08T09:53:32.688602+09:00"
+        },
+        "first_threshold": 6570.0,
+        "first_price": 6590.0,
+        "first_atr": 155.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261204) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-08T09:53:32.688602+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "291c8a70c2704a3e9cbe394910bde300",
+        "ticker": "035000",
+        "name": "HS애드",
+        "first_detected_at": {
+          "__datetime__": "2026-12-08T09:53:32.688602+09:00"
+        },
+        "first_threshold": 6570.0,
+        "first_price": 6590.0,
+        "first_atr": 155.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261204) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-08T09:53:32.688602+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "ad91e6838fce496a82ff7b1495e8c6a3",
+      "owner": "47957751953:1",
+      "events": [
+        "f370661ea7c34e3baf14a1ae2ffd7187",
+        "e00bccf11af542579ba139c07b39e099"
+      ],
+      "record": {
+        "event_id": "f370661ea7c34e3baf14a1ae2ffd7187",
+        "ticker": "415640",
+        "name": "KB발해인프라",
+        "first_detected_at": {
+          "__datetime__": "2026-12-08T09:53:32.688602+09:00"
+        },
+        "first_threshold": 10150.0,
+        "first_price": 10160.0,
+        "first_atr": 156.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261204) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-08T09:53:32.688602+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "f370661ea7c34e3baf14a1ae2ffd7187",
+        "ticker": "415640",
+        "name": "KB발해인프라",
+        "first_detected_at": {
+          "__datetime__": "2026-12-08T09:53:32.688602+09:00"
+        },
+        "first_threshold": 10150.0,
+        "first_price": 10160.0,
+        "first_atr": 156.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261204) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-08T09:53:32.688602+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "32c09f6e3dd5458c91009d4f83244e51",
   "deliver_cursor": "ab23d176b0254a4e9be3738d550cc6d3",
   "excluded_events": [
     {
