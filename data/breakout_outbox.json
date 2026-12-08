@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "22c4fc50600e4660a5ecd5daf129727f",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "003540",
-          "name": "대신증권",
-          "high20": 22850.0,
-          "price": 22950.0,
-          "atr20": 900.0
-        },
-        {
-          "__datetime__": "2026-12-08T11:13:45.922707+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "401f81c2a1f148b2a2cbfdd127d2cab8",
       "operation": "record_breakout",
       "args": [
@@ -53,23 +36,6 @@
       }
     },
     {
-      "id": "6cbab38328d34dfb85af2199bc92f520",
-      "operation": "_set_outcome",
-      "args": [
-        "003540",
-        "미주문",
-        "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
-        {
-          "__datetime__": "2026-12-08T11:13:45.922707+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "c126e7517b8a4571a0af8a531d688b18",
       "operation": "_set_outcome",
       "args": [
@@ -88,50 +54,6 @@
     }
   ],
   "plans": [
-    {
-      "id": "b8c302e9a3f5440ab3e4a13731ba0583",
-      "owner": "47968992849:1",
-      "events": [
-        "22c4fc50600e4660a5ecd5daf129727f",
-        "6cbab38328d34dfb85af2199bc92f520"
-      ],
-      "record": {
-        "event_id": "22c4fc50600e4660a5ecd5daf129727f",
-        "ticker": "003540",
-        "name": "대신증권",
-        "first_detected_at": {
-          "__datetime__": "2026-12-08T11:13:45.922707+09:00"
-        },
-        "first_threshold": 22850.0,
-        "first_price": 22950.0,
-        "first_atr": 900.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-08T11:13:45.922707+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "22c4fc50600e4660a5ecd5daf129727f",
-        "ticker": "003540",
-        "name": "대신증권",
-        "first_detected_at": {
-          "__datetime__": "2026-12-08T11:13:45.922707+09:00"
-        },
-        "first_threshold": 22850.0,
-        "first_price": 22950.0,
-        "first_atr": 900.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-08T11:13:45.922707+09:00"
-        }
-      },
-      "state": "creating"
-    },
     {
       "id": "e289e90ff9384aa18c558786e6ac4574",
       "owner": "47968992849:1",
@@ -174,7 +96,7 @@
           "__datetime__": "2026-12-08T11:13:45.922707+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "da586c7767a54621a795088999fe8131",
@@ -241,7 +163,7 @@
     }
   ],
   "prepare_cursor": "0356cb6249c94e79924e54f7b90c47ad",
-  "deliver_cursor": "b8c302e9a3f5440ab3e4a13731ba0583",
+  "deliver_cursor": "e289e90ff9384aa18c558786e6ac4574",
   "excluded_events": [
     {
       "event": {
