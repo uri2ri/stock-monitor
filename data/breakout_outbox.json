@@ -1,8 +1,88 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "39349a4a421643bda635af28cfba100c",
+  "events": [
+    {
+      "id": "1d823f8574514b5e95994c21d3f7c15e",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "023410",
+          "name": "유진기업",
+          "high20": 3380.0,
+          "price": 3405.0,
+          "atr20": 90.0
+        },
+        {
+          "__datetime__": "2026-12-08T09:23:42.717615+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "867904d3e15d4981a43d29206ceb58b3",
+      "operation": "_set_outcome",
+      "args": [
+        "023410",
+        "미주문",
+        "야간 스캔 신선도 불량(scan_date=20261204) - 신규 진입 보류",
+        {
+          "__datetime__": "2026-12-08T09:23:42.717615+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "7a735d7ca9a046449e6290d93aa05b36",
+      "owner": "47953224686:1",
+      "events": [
+        "1d823f8574514b5e95994c21d3f7c15e",
+        "867904d3e15d4981a43d29206ceb58b3"
+      ],
+      "record": {
+        "event_id": "1d823f8574514b5e95994c21d3f7c15e",
+        "ticker": "023410",
+        "name": "유진기업",
+        "first_detected_at": {
+          "__datetime__": "2026-12-08T09:23:42.717615+09:00"
+        },
+        "first_threshold": 3380.0,
+        "first_price": 3405.0,
+        "first_atr": 90.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261204) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-08T09:23:42.717615+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "1d823f8574514b5e95994c21d3f7c15e",
+        "ticker": "023410",
+        "name": "유진기업",
+        "first_detected_at": {
+          "__datetime__": "2026-12-08T09:23:42.717615+09:00"
+        },
+        "first_threshold": 3380.0,
+        "first_price": 3405.0,
+        "first_atr": 90.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261204) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-08T09:23:42.717615+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "03f277874fdf400dba54c85d43e4e5f3",
   "deliver_cursor": "6155d83408e34d9ea74a9fc9426d0b61",
   "excluded_events": [
     {
