@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "d238f0f576c44b908e527dd9af9ccc47",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "001530",
-          "name": "DI동일",
-          "high20": 25400.0,
-          "price": 25500.0,
-          "atr20": 1208.0
-        },
-        {
-          "__datetime__": "2026-12-08T14:43:39.256006+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "387b07c5112e4fdb8454083e6b4f81e1",
       "operation": "record_breakout",
       "args": [
@@ -87,23 +70,6 @@
       }
     },
     {
-      "id": "55c48f43a7cd481d85fe167643c7b8df",
-      "operation": "_set_outcome",
-      "args": [
-        "001530",
-        "미주문",
-        "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
-        {
-          "__datetime__": "2026-12-08T14:43:39.256006+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "de8c29e148c04327a4621fc78fb9fcba",
       "operation": "_set_outcome",
       "args": [
@@ -122,50 +88,6 @@
     }
   ],
   "plans": [
-    {
-      "id": "1ff3cc0a341345c2a7b0084b06a54345",
-      "owner": "47996434295:1",
-      "events": [
-        "d238f0f576c44b908e527dd9af9ccc47",
-        "55c48f43a7cd481d85fe167643c7b8df"
-      ],
-      "record": {
-        "event_id": "d238f0f576c44b908e527dd9af9ccc47",
-        "ticker": "001530",
-        "name": "DI동일",
-        "first_detected_at": {
-          "__datetime__": "2026-12-08T14:43:39.256006+09:00"
-        },
-        "first_threshold": 25400.0,
-        "first_price": 25500.0,
-        "first_atr": 1208.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-08T14:43:39.256006+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "d238f0f576c44b908e527dd9af9ccc47",
-        "ticker": "001530",
-        "name": "DI동일",
-        "first_detected_at": {
-          "__datetime__": "2026-12-08T14:43:39.256006+09:00"
-        },
-        "first_threshold": 25400.0,
-        "first_price": 25500.0,
-        "first_atr": 1208.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-08T14:43:39.256006+09:00"
-        }
-      },
-      "state": "creating"
-    },
     {
       "id": "43746b14051d4bae97246b846fe5f6fb",
       "owner": "47996434295:1",
@@ -208,7 +130,7 @@
           "__datetime__": "2026-12-08T14:43:39.256006+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "abccb832ad454cbf88100371b7bc6045",
@@ -318,7 +240,7 @@
     }
   ],
   "prepare_cursor": "3e2aa1b675e2409ba360740c7f04c36d",
-  "deliver_cursor": "1ff3cc0a341345c2a7b0084b06a54345",
+  "deliver_cursor": "43746b14051d4bae97246b846fe5f6fb",
   "excluded_events": [
     {
       "event": {
