@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "2b215d3b38814a5f85e4c54a05c2fdec",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "054950",
-          "name": "제이브이엠",
-          "high20": 28000.0,
-          "price": 28200.0,
-          "atr20": 892.0
-        },
-        {
-          "__datetime__": "2026-12-09T09:13:37.473224+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "51ac34d844504cdeacf97cbfc94fc052",
       "operation": "record_breakout",
       "args": [
@@ -257,23 +240,6 @@
       }
     },
     {
-      "id": "e9d38fca08634732a090fe283f5d8a5f",
-      "operation": "_set_outcome",
-      "args": [
-        "054950",
-        "미주문",
-        "유동성 미달(20일 4.3억 < 5억)",
-        {
-          "__datetime__": "2026-12-09T09:14:09.264435+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "4f8acd8d7abe49219cc645aec275d09f",
       "operation": "_set_outcome",
       "args": [
@@ -327,50 +293,6 @@
   ],
   "plans": [
     {
-      "id": "0b0e171aa110439d8fd87ff0209b52a2",
-      "owner": "48193992206:1",
-      "events": [
-        "2b215d3b38814a5f85e4c54a05c2fdec",
-        "e9d38fca08634732a090fe283f5d8a5f"
-      ],
-      "record": {
-        "event_id": "2b215d3b38814a5f85e4c54a05c2fdec",
-        "ticker": "054950",
-        "name": "제이브이엠",
-        "first_detected_at": {
-          "__datetime__": "2026-12-09T09:13:37.473224+09:00"
-        },
-        "first_threshold": 28000.0,
-        "first_price": 28200.0,
-        "first_atr": 892.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "유동성 미달(20일 4.3억 < 5억)",
-        "outcome_at": {
-          "__datetime__": "2026-12-09T09:14:09.264435+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "2b215d3b38814a5f85e4c54a05c2fdec",
-        "ticker": "054950",
-        "name": "제이브이엠",
-        "first_detected_at": {
-          "__datetime__": "2026-12-09T09:13:37.473224+09:00"
-        },
-        "first_threshold": 28000.0,
-        "first_price": 28200.0,
-        "first_atr": 892.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "유동성 미달(20일 4.3억 < 5억)",
-        "outcome_at": {
-          "__datetime__": "2026-12-09T09:14:09.264435+09:00"
-        }
-      },
-      "state": "creating"
-    },
-    {
       "id": "38276aac52fa49198016b4a88eb6afdd",
       "owner": "48193992206:1",
       "events": [
@@ -412,7 +334,7 @@
           "__datetime__": "2026-12-09T09:14:00.497761+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "9ccecd4426d149ac8e0027e82a71084d",
@@ -1268,7 +1190,7 @@
     }
   ],
   "prepare_cursor": "65ee98944cb04e4d94598ff1bc5555f0",
-  "deliver_cursor": "0b0e171aa110439d8fd87ff0209b52a2",
+  "deliver_cursor": "38276aac52fa49198016b4a88eb6afdd",
   "excluded_events": [
     {
       "event": {
