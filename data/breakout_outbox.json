@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "cba5473d60774b2a9211b0d628cec345",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "006040",
-          "name": "동원산업",
-          "high20": 35250.0,
-          "price": 35350.0,
-          "atr20": 1108.0
-        },
-        {
-          "__datetime__": "2026-12-09T09:23:47.135919+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "316f43936be9496b9480a328dcf8490d",
       "operation": "record_breakout",
       "args": [
@@ -34,23 +17,6 @@
         }
       ],
       "kwargs": {}
-    },
-    {
-      "id": "87e01be89cb94c85acf6d33402e4f873",
-      "operation": "_set_outcome",
-      "args": [
-        "006040",
-        "미주문",
-        "KOSPI 지수 필터: 2026-12-08 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
-        {
-          "__datetime__": "2026-12-09T09:24:06.746101+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
     },
     {
       "id": "5a13215628e946d09767be2c2a29102c",
@@ -174,50 +140,6 @@
   ],
   "plans": [
     {
-      "id": "8ba061d225224ac792ff5c58343afffb",
-      "owner": "48195522515:1",
-      "events": [
-        "cba5473d60774b2a9211b0d628cec345",
-        "87e01be89cb94c85acf6d33402e4f873"
-      ],
-      "record": {
-        "event_id": "cba5473d60774b2a9211b0d628cec345",
-        "ticker": "006040",
-        "name": "동원산업",
-        "first_detected_at": {
-          "__datetime__": "2026-12-09T09:23:47.135919+09:00"
-        },
-        "first_threshold": 35250.0,
-        "first_price": 35350.0,
-        "first_atr": 1108.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "KOSPI 지수 필터: 2026-12-08 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
-        "outcome_at": {
-          "__datetime__": "2026-12-09T09:24:06.746101+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "cba5473d60774b2a9211b0d628cec345",
-        "ticker": "006040",
-        "name": "동원산업",
-        "first_detected_at": {
-          "__datetime__": "2026-12-09T09:23:47.135919+09:00"
-        },
-        "first_threshold": 35250.0,
-        "first_price": 35350.0,
-        "first_atr": 1108.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "KOSPI 지수 필터: 2026-12-08 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
-        "outcome_at": {
-          "__datetime__": "2026-12-09T09:24:06.746101+09:00"
-        }
-      },
-      "state": "creating"
-    },
-    {
       "id": "f6b550b2ad2b4022aa879dd45d3a8670",
       "owner": "48195522515:1",
       "events": [
@@ -259,7 +181,7 @@
           "__datetime__": "2026-12-09T09:24:07.805348+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "410a94fd80664eadb41024cc8ddba192",
@@ -638,7 +560,7 @@
     }
   ],
   "prepare_cursor": "89aa6716cc114303b0d1c3278798f798",
-  "deliver_cursor": "8ba061d225224ac792ff5c58343afffb",
+  "deliver_cursor": "f6b550b2ad2b4022aa879dd45d3a8670",
   "excluded_events": [
     {
       "event": {
