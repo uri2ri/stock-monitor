@@ -58,7 +58,8 @@ except ImportError:
 logger = logging.getLogger(__name__)
 
 # 모의투자 서버
-BASE_URL = "https://openapivts.koreainvestment.com:29443"
+PAPER_BASE_URL = "https://openapivts.koreainvestment.com:29443"
+BASE_URL = PAPER_BASE_URL
 
 # 모의투자 주식 현금 매수 주문 TR ID
 ORDER_BUY_TR_ID = "VTTC0802U"
@@ -1001,8 +1002,6 @@ def _send_market_buy(access_token: str, stock_code: str, qty: int) -> dict:
         "ORD_QTY": str(qty),
         "ORD_UNPR": "0",
     }
-    hashkey = _get_hashkey(app_key, app_secret, body)
-
     headers = {
         "content-type": "application/json; charset=utf-8",
         "authorization": f"Bearer {access_token}",
@@ -1010,8 +1009,11 @@ def _send_market_buy(access_token: str, stock_code: str, qty: int) -> dict:
         "appsecret": app_secret,
         "tr_id": ORDER_BUY_TR_ID,
         "custtype": "P",
-        "hashkey": hashkey,
     }
+    # KIS 공식 현금주문 예제에서는 선택 항목인 해시키를 생략한다.
+    # 모의 매수만 적용해 /uapi/hashkey 장애가 주문 전송을 막지 않게 한다.
+    if BASE_URL != PAPER_BASE_URL or ACCOUNT_TYPE != "모의":
+        headers["hashkey"] = _get_hashkey(app_key, app_secret, body)
     resp = requests.post(
         f"{BASE_URL}/uapi/domestic-stock/v1/trading/order-cash",
         headers=headers,
