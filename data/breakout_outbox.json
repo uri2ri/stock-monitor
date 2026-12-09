@@ -1,8 +1,89 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "89aa6716cc114303b0d1c3278798f798",
+  "events": [
+    {
+      "id": "cc03078f205445468d40e7bb8284349e",
+      "operation": "_set_outcome",
+      "args": [
+        "043150",
+        "미주문",
+        "주문 직전 재검증 - 돌파 유지 안 됨(최신가 17,510)",
+        {
+          "__datetime__": "2026-12-09T09:33:55.159385+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "c2c3b412a4b34260a6266149f9271b45",
+      "owner": "48197023563:1",
+      "events": [
+        "cc03078f205445468d40e7bb8284349e"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "6f3b61a905f640849a4a723c98bdeaf3",
+        "order_no": "",
+        "order_day": null,
+        "key": "4300fc3e-53fc-812e-a981-c5d79e3627b4",
+        "page_id": "4300fc3e-53fc-812e-a981-c5d79e3627b4",
+        "name": "바텍",
+        "ticker": "043150",
+        "first_detected_at": {
+          "__datetime__": "2026-12-08T14:33:00+09:00"
+        },
+        "first_threshold": 17510.0,
+        "first_price": 17520.0,
+        "first_atr": 516.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "주문 직전 재검증 - 돌파 유지 안 됨(최신가 17,510)",
+        "outcome_at": {
+          "__datetime__": "2026-12-09T09:33:55.159385+09:00"
+        },
+        "latest_close": 17280.0,
+        "latest_date": {
+          "__date__": "2026-12-08"
+        },
+        "latest_atr": 516.0,
+        "latest_line": 17510.0,
+        "change_pct": -1.31,
+        "atr_mult": -0.45,
+        "dist_to_line": 230.0,
+        "dist_to_line_atr": 0.45,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4300fc3e-53fc-812e-a981-c5d79e3627b4",
+      "fields": {
+        "outcome_reason": "주문 직전 재검증 - 돌파 유지 안 됨(최신가 17,510)",
+        "outcome_at": {
+          "__datetime__": "2026-12-09T09:33:55.159385+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "728b8906c68c4278b2d8de005ec8d1bd",
   "deliver_cursor": "3cf77ccfce114118a3b6bd4025eb076f",
   "excluded_events": [
     {
