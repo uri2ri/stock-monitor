@@ -1,8 +1,88 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "5f1e5fce9196457eb105e2e6e293f5f5",
+  "events": [
+    {
+      "id": "d02b11c822ea4dd8bd3cffa44ef4e9c0",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "321820",
+          "name": "아티스트컴퍼니",
+          "high20": 4310.0,
+          "price": 4315.0,
+          "atr20": 367.0
+        },
+        {
+          "__datetime__": "2026-12-09T11:33:42.341985+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "02f71ef4415a4f82a59506ce3eae4077",
+      "operation": "_set_outcome",
+      "args": [
+        "321820",
+        "미주문",
+        "유동성 미달(20일 4.8억 < 5억)",
+        {
+          "__datetime__": "2026-12-09T11:34:15.370080+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "240e82cc06e04a859533dc5dada56606",
+      "owner": "48213995942:1",
+      "events": [
+        "d02b11c822ea4dd8bd3cffa44ef4e9c0",
+        "02f71ef4415a4f82a59506ce3eae4077"
+      ],
+      "record": {
+        "event_id": "d02b11c822ea4dd8bd3cffa44ef4e9c0",
+        "ticker": "321820",
+        "name": "아티스트컴퍼니",
+        "first_detected_at": {
+          "__datetime__": "2026-12-09T11:33:42.341985+09:00"
+        },
+        "first_threshold": 4310.0,
+        "first_price": 4315.0,
+        "first_atr": 367.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "유동성 미달(20일 4.8억 < 5억)",
+        "outcome_at": {
+          "__datetime__": "2026-12-09T11:34:15.370080+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "d02b11c822ea4dd8bd3cffa44ef4e9c0",
+        "ticker": "321820",
+        "name": "아티스트컴퍼니",
+        "first_detected_at": {
+          "__datetime__": "2026-12-09T11:33:42.341985+09:00"
+        },
+        "first_threshold": 4310.0,
+        "first_price": 4315.0,
+        "first_atr": 367.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "유동성 미달(20일 4.8억 < 5억)",
+        "outcome_at": {
+          "__datetime__": "2026-12-09T11:34:15.370080+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "58493069720d4a979304fb1c932c6b67",
   "deliver_cursor": "55d6d1ae18a0446eacf28637e47e7ae8",
   "excluded_events": [
     {
