@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "7bad9de09a6841d9ad5cecf067ab306e",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "086280",
-          "name": "현대글로비스",
-          "high20": 215000.0,
-          "price": 217500.0,
-          "atr20": 9031.0
-        },
-        {
-          "__datetime__": "2026-12-09T09:03:46.770974+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "0162ab587ebc481787dbd102aa13ef80",
       "operation": "record_breakout",
       "args": [
@@ -197,23 +180,6 @@
         "추격 구간(+0.68N) - 매수 대상 제외",
         {
           "__datetime__": "2026-12-09T09:03:46.770974+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
-      "id": "7966bf02cbd84a00a481c572cd9125a5",
-      "operation": "_set_outcome",
-      "args": [
-        "086280",
-        "미주문",
-        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        {
-          "__datetime__": "2026-12-09T09:04:01.127344+09:00"
         }
       ],
       "kwargs": {
@@ -412,50 +378,6 @@
   ],
   "plans": [
     {
-      "id": "3650c9976d674907a1fa5e18ddb2587c",
-      "owner": "48192416763:1",
-      "events": [
-        "7bad9de09a6841d9ad5cecf067ab306e",
-        "7966bf02cbd84a00a481c572cd9125a5"
-      ],
-      "record": {
-        "event_id": "7bad9de09a6841d9ad5cecf067ab306e",
-        "ticker": "086280",
-        "name": "현대글로비스",
-        "first_detected_at": {
-          "__datetime__": "2026-12-09T09:03:46.770974+09:00"
-        },
-        "first_threshold": 215000.0,
-        "first_price": 217500.0,
-        "first_atr": 9031.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-09T09:04:01.127344+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "7bad9de09a6841d9ad5cecf067ab306e",
-        "ticker": "086280",
-        "name": "현대글로비스",
-        "first_detected_at": {
-          "__datetime__": "2026-12-09T09:03:46.770974+09:00"
-        },
-        "first_threshold": 215000.0,
-        "first_price": 217500.0,
-        "first_atr": 9031.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-09T09:04:01.127344+09:00"
-        }
-      },
-      "state": "creating"
-    },
-    {
       "id": "759245bd2f5148d1b79949e87d42e8a7",
       "owner": "48192416763:1",
       "events": [
@@ -497,7 +419,7 @@
           "__datetime__": "2026-12-09T09:04:01.154222+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "1527d03491ee45d7bf9632f3e461bac7",
@@ -1581,7 +1503,7 @@
     }
   ],
   "prepare_cursor": "3f9081784ded476c9fa80dfed76c08cd",
-  "deliver_cursor": "3650c9976d674907a1fa5e18ddb2587c",
+  "deliver_cursor": "759245bd2f5148d1b79949e87d42e8a7",
   "excluded_events": [
     {
       "event": {
