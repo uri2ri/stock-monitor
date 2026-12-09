@@ -2,40 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "9f7326fd9cdc4c1780886b2a7692adf7",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "024110",
-          "name": "기업은행",
-          "high20": 19530.0,
-          "price": 19570.0,
-          "atr20": 469.0
-        },
-        {
-          "__datetime__": "2026-12-09T15:33:35.465334+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
-      "id": "c01e7355a81d409a8c902a4e7c6ed153",
-      "operation": "_set_outcome",
-      "args": [
-        "024110",
-        "미주문",
-        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        {
-          "__datetime__": "2026-12-09T15:33:49.727619+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "ca2b982330834c94ac2273dbfdae8949",
       "operation": "_set_outcome",
       "args": [
@@ -104,52 +70,7 @@
       }
     }
   ],
-  "plans": [
-    {
-      "id": "d6ca56a1ae384fdcbf4c51f0528810bd",
-      "owner": "48244624896:1",
-      "events": [
-        "9f7326fd9cdc4c1780886b2a7692adf7",
-        "c01e7355a81d409a8c902a4e7c6ed153"
-      ],
-      "record": {
-        "event_id": "9f7326fd9cdc4c1780886b2a7692adf7",
-        "ticker": "024110",
-        "name": "기업은행",
-        "first_detected_at": {
-          "__datetime__": "2026-12-09T15:33:35.465334+09:00"
-        },
-        "first_threshold": 19530.0,
-        "first_price": 19570.0,
-        "first_atr": 469.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-09T15:33:49.727619+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "9f7326fd9cdc4c1780886b2a7692adf7",
-        "ticker": "024110",
-        "name": "기업은행",
-        "first_detected_at": {
-          "__datetime__": "2026-12-09T15:33:35.465334+09:00"
-        },
-        "first_threshold": 19530.0,
-        "first_price": 19570.0,
-        "first_atr": 469.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-09T15:33:49.727619+09:00"
-        }
-      },
-      "state": "creating"
-    }
-  ],
+  "plans": [],
   "prepare_cursor": "ae83075d74c94028bf1c96e0a159288c",
   "deliver_cursor": "d6ca56a1ae384fdcbf4c51f0528810bd",
   "excluded_events": [
