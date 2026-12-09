@@ -1,8 +1,89 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "3a939eac9c1a4d6184b862ccebe2b402",
+  "events": [
+    {
+      "id": "6ea8e6c391ad40fba3a10b643fcc3454",
+      "operation": "_set_outcome",
+      "args": [
+        "001080",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-08 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-09T14:04:09.265557+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "d3c2ee87629a4dda8eb5430fb09a2840",
+      "owner": "48233041839:1",
+      "events": [
+        "6ea8e6c391ad40fba3a10b643fcc3454"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "8d62722ac4eb41899c9bbbde67436a41",
+        "order_no": "",
+        "order_day": null,
+        "key": "42c0fc3e-53fc-81e3-b495-fa070b3b82fa",
+        "page_id": "42c0fc3e-53fc-81e3-b495-fa070b3b82fa",
+        "name": "MH머트리얼즈",
+        "ticker": "001080",
+        "first_detected_at": {
+          "__datetime__": "2026-12-04T11:23:00+09:00"
+        },
+        "first_threshold": 5350.0,
+        "first_price": 5390.0,
+        "first_atr": 278.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-08 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-09T14:04:09.265557+09:00"
+        },
+        "latest_close": 5340.0,
+        "latest_date": {
+          "__date__": "2026-12-08"
+        },
+        "latest_atr": 276.0,
+        "latest_line": 5490.0,
+        "change_pct": -0.19,
+        "atr_mult": -0.04,
+        "dist_to_line": 150.0,
+        "dist_to_line_atr": 0.54,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "42c0fc3e-53fc-81e3-b495-fa070b3b82fa",
+      "fields": {
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-08 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-09T14:04:09.265557+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "c1ce331378ae4012870adb4dcd131b21",
   "deliver_cursor": "d04ba310d61d47dfb55eaa41db326e2c",
   "excluded_events": [
     {
