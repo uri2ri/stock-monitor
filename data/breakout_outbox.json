@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "3db03223433741d18a07fc8fb38d7d2a",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "052460",
-          "name": "아이크래프트",
-          "high20": 7970.0,
-          "price": 7990.0,
-          "atr20": 655.0
-        },
-        {
-          "__datetime__": "2026-12-09T11:53:47.532334+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "97837cea06274468947504458417e4e7",
       "operation": "record_breakout",
       "args": [
@@ -51,70 +34,9 @@
         "order_day": null,
         "identity": null
       }
-    },
-    {
-      "id": "a2e8cce9a9bf4235b9d30aac856a8ef1",
-      "operation": "_set_outcome",
-      "args": [
-        "052460",
-        "미주문",
-        "투자경고종목 - 신규매수 제외",
-        {
-          "__datetime__": "2026-12-09T11:54:17.772352+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
     }
   ],
   "plans": [
-    {
-      "id": "9ebf487eee8e4410be913f982f862be9",
-      "owner": "48216592046:1",
-      "events": [
-        "3db03223433741d18a07fc8fb38d7d2a",
-        "a2e8cce9a9bf4235b9d30aac856a8ef1"
-      ],
-      "record": {
-        "event_id": "3db03223433741d18a07fc8fb38d7d2a",
-        "ticker": "052460",
-        "name": "아이크래프트",
-        "first_detected_at": {
-          "__datetime__": "2026-12-09T11:53:47.532334+09:00"
-        },
-        "first_threshold": 7970.0,
-        "first_price": 7990.0,
-        "first_atr": 655.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "투자경고종목 - 신규매수 제외",
-        "outcome_at": {
-          "__datetime__": "2026-12-09T11:54:17.772352+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "3db03223433741d18a07fc8fb38d7d2a",
-        "ticker": "052460",
-        "name": "아이크래프트",
-        "first_detected_at": {
-          "__datetime__": "2026-12-09T11:53:47.532334+09:00"
-        },
-        "first_threshold": 7970.0,
-        "first_price": 7990.0,
-        "first_atr": 655.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "투자경고종목 - 신규매수 제외",
-        "outcome_at": {
-          "__datetime__": "2026-12-09T11:54:17.772352+09:00"
-        }
-      },
-      "state": "creating"
-    },
     {
       "id": "d04ba310d61d47dfb55eaa41db326e2c",
       "owner": "48216592046:1",
@@ -157,11 +79,11 @@
           "__datetime__": "2026-12-09T11:54:07.275301+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     }
   ],
   "prepare_cursor": "55c8d9127ce54e6da04a47607176be2f",
-  "deliver_cursor": "9ebf487eee8e4410be913f982f862be9",
+  "deliver_cursor": "d04ba310d61d47dfb55eaa41db326e2c",
   "excluded_events": [
     {
       "event": {
