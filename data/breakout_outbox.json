@@ -1,90 +1,9 @@
 {
   "version": 1,
-  "events": [
-    {
-      "id": "d02257a6c7f346bdb3e9b78432508580",
-      "operation": "_set_outcome",
-      "args": [
-        "001230",
-        "미주문",
-        "KOSPI 지수 필터: 2026-12-08 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
-        {
-          "__datetime__": "2026-12-09T10:44:02.076360+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    }
-  ],
-  "plans": [
-    {
-      "id": "55d6d1ae18a0446eacf28637e47e7ae8",
-      "owner": "48207185921:1",
-      "events": [
-        "d02257a6c7f346bdb3e9b78432508580"
-      ],
-      "record": {
-        "account_type": "",
-        "account_key": "",
-        "order_side": "",
-        "order_qty": null,
-        "filled_qty": null,
-        "unverified_qty": null,
-        "execution_price": null,
-        "execution_state": "",
-        "execution_checked_at": null,
-        "event_id": "4b6e0e8ba6624cb99b67933d4c2d3a64",
-        "order_no": "",
-        "order_day": null,
-        "key": "4300fc3e-53fc-81a6-ba34-e2c293ce6300",
-        "page_id": "4300fc3e-53fc-81a6-ba34-e2c293ce6300",
-        "name": "동국홀딩스",
-        "ticker": "001230",
-        "first_detected_at": {
-          "__datetime__": "2026-12-08T11:03:00+09:00"
-        },
-        "first_threshold": 1992.0,
-        "first_price": 1995.0,
-        "first_atr": 97.0,
-        "status": "추적중",
-        "closed_reason": "",
-        "closed_at": null,
-        "outcome": "미주문",
-        "outcome_reason": "KOSPI 지수 필터: 2026-12-08 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
-        "outcome_at": {
-          "__datetime__": "2026-12-09T10:44:02.076360+09:00"
-        },
-        "latest_close": 1989.0,
-        "latest_date": {
-          "__date__": "2026-12-08"
-        },
-        "latest_atr": 97.0,
-        "latest_line": 1992.0,
-        "change_pct": -0.15,
-        "atr_mult": -0.03,
-        "dist_to_line": 3.0,
-        "dist_to_line_atr": 0.03,
-        "level_state": "최초선아래",
-        "new_breakout": "미해당",
-        "refresh_state": "갱신됨",
-        "refresh_note": "",
-        "user_memo": ""
-      },
-      "page_id": "4300fc3e-53fc-81a6-ba34-e2c293ce6300",
-      "fields": {
-        "outcome_reason": "KOSPI 지수 필터: 2026-12-08 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
-        "outcome_at": {
-          "__datetime__": "2026-12-09T10:44:02.076360+09:00"
-        }
-      },
-      "state": "queued"
-    }
-  ],
+  "events": [],
+  "plans": [],
   "prepare_cursor": "bcf227451b4b4099b32df612e799f250",
-  "deliver_cursor": "8ab7c89929354004923456bb55a06ee3",
+  "deliver_cursor": "55d6d1ae18a0446eacf28637e47e7ae8",
   "excluded_events": [
     {
       "event": {
