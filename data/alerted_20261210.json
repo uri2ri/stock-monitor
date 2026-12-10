@@ -1016,6 +1016,36 @@
       "value_avg_5": 575966992.0,
       "vol_active_days": 2,
       "status": "진입가능"
+    },
+    "000640": {
+      "time": "14:03",
+      "name": "동아제약",
+      "sector": "금융",
+      "market": "KOSPI",
+      "price": 106200.0,
+      "high20": 106000.0,
+      "atr20": 3821.0,
+      "gap_atr": 0.052,
+      "unit_shares": 130,
+      "value_avg_20": 1618981360.0,
+      "value_avg_5": 1647409820.0,
+      "vol_active_days": 2,
+      "status": "진입가능"
+    },
+    "115180": {
+      "time": "14:03",
+      "name": "큐리언트",
+      "sector": "일반서비스",
+      "market": "KOSDAQ",
+      "price": 23700.0,
+      "high20": 23350.0,
+      "atr20": 2016.0,
+      "gap_atr": 0.174,
+      "unit_shares": 248,
+      "value_avg_20": 4351468726.0,
+      "value_avg_5": 7775803376.0,
+      "vol_active_days": 4,
+      "status": "진입가능"
     }
   }
 }
