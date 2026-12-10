@@ -1,8 +1,88 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "9a1d92940b454a3cabf656dc82590da2",
+  "events": [
+    {
+      "id": "e2929fe63d8a4f65b3d7702a476bc282",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "069510",
+          "name": "에스텍",
+          "high20": 26350.0,
+          "price": 26450.0,
+          "atr20": 928.0
+        },
+        {
+          "__datetime__": "2026-12-10T11:33:40.079845+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "9b33b1c4eefa4a1db65f30dfff4b039f",
+      "operation": "_set_outcome",
+      "args": [
+        "069510",
+        "미주문",
+        "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
+        {
+          "__datetime__": "2026-12-10T11:33:40.079845+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "08015494af8c4759b5206a1c56a7f90d",
+      "owner": "48457377047:1",
+      "events": [
+        "e2929fe63d8a4f65b3d7702a476bc282",
+        "9b33b1c4eefa4a1db65f30dfff4b039f"
+      ],
+      "record": {
+        "event_id": "e2929fe63d8a4f65b3d7702a476bc282",
+        "ticker": "069510",
+        "name": "에스텍",
+        "first_detected_at": {
+          "__datetime__": "2026-12-10T11:33:40.079845+09:00"
+        },
+        "first_threshold": 26350.0,
+        "first_price": 26450.0,
+        "first_atr": 928.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-10T11:33:40.079845+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "e2929fe63d8a4f65b3d7702a476bc282",
+        "ticker": "069510",
+        "name": "에스텍",
+        "first_detected_at": {
+          "__datetime__": "2026-12-10T11:33:40.079845+09:00"
+        },
+        "first_threshold": 26350.0,
+        "first_price": 26450.0,
+        "first_atr": 928.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-10T11:33:40.079845+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "ef008fb25f48439191152fd199df54e6",
   "deliver_cursor": "3be6fd4f14d04c4db1bae33d91f48f21",
   "excluded_events": [
     {
