@@ -1,8 +1,168 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "fdd1d1ceb91d4bd68203a55001bb8b18",
+  "events": [
+    {
+      "id": "e23bc62fa74942e2a21c347aebb521b5",
+      "operation": "_set_outcome",
+      "args": [
+        "136540",
+        "미주문",
+        "추격 구간(+0.67N) - 매수 대상 제외",
+        {
+          "__datetime__": "2026-12-10T09:33:32.802012+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "0bbcba6fee6c4588896093b74983e8cb",
+      "operation": "_set_outcome",
+      "args": [
+        "001740",
+        "미주문",
+        "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
+        {
+          "__datetime__": "2026-12-10T09:33:32.802012+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "0869d228f6e24489a51ed07258b32edf",
+      "owner": "48440722303:1",
+      "events": [
+        "e23bc62fa74942e2a21c347aebb521b5"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "387b07c5112e4fdb8454083e6b4f81e1",
+        "order_no": "",
+        "order_day": null,
+        "key": "4300fc3e-53fc-817a-bfa9-f5ce507379fc",
+        "page_id": "4300fc3e-53fc-817a-bfa9-f5ce507379fc",
+        "name": "윈스테크넷",
+        "ticker": "136540",
+        "first_detected_at": {
+          "__datetime__": "2026-12-08T14:43:00+09:00"
+        },
+        "first_threshold": 17550.0,
+        "first_price": 20500.0,
+        "first_atr": 668.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "추격 구간(+0.67N) - 매수 대상 제외",
+        "outcome_at": {
+          "__datetime__": "2026-12-10T09:33:32.802012+09:00"
+        },
+        "latest_close": 17200.0,
+        "latest_date": {
+          "__date__": "2026-12-08"
+        },
+        "latest_atr": 668.0,
+        "latest_line": 17550.0,
+        "change_pct": -1.99,
+        "atr_mult": -0.52,
+        "dist_to_line": 350.0,
+        "dist_to_line_atr": 0.52,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4300fc3e-53fc-817a-bfa9-f5ce507379fc",
+      "fields": {
+        "outcome_reason": "추격 구간(+0.67N) - 매수 대상 제외",
+        "outcome_at": {
+          "__datetime__": "2026-12-10T09:33:32.802012+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "b9425bdd8b9f42c788fa6b98005aebc2",
+      "owner": "48440722303:1",
+      "events": [
+        "0bbcba6fee6c4588896093b74983e8cb"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "d95c627a471941c8b44833c923674b35",
+        "order_no": "",
+        "order_day": null,
+        "key": "4300fc3e-53fc-8106-a540-d6ff06fd5bec",
+        "page_id": "4300fc3e-53fc-8106-a540-d6ff06fd5bec",
+        "name": "SK네트웍스",
+        "ticker": "001740",
+        "first_detected_at": {
+          "__datetime__": "2026-12-08T14:33:00+09:00"
+        },
+        "first_threshold": 6070.0,
+        "first_price": 6080.0,
+        "first_atr": 297.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-10T09:33:32.802012+09:00"
+        },
+        "latest_close": 5890.0,
+        "latest_date": {
+          "__date__": "2026-12-08"
+        },
+        "latest_atr": 297.0,
+        "latest_line": 6070.0,
+        "change_pct": -2.97,
+        "atr_mult": -0.61,
+        "dist_to_line": 180.0,
+        "dist_to_line_atr": 0.61,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4300fc3e-53fc-8106-a540-d6ff06fd5bec",
+      "fields": {
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-10T09:33:32.802012+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "c3b91476cb26414a82e08b6c287993c3",
   "deliver_cursor": "d44f1f8eaff844f5a39d2fb0c238efc1",
   "excluded_events": [
     {
