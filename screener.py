@@ -36,6 +36,7 @@ from dataclasses import asdict, dataclass, field
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from typing import Callable, Optional
+from zoneinfo import ZoneInfo
 
 import pandas as pd
 # pykrx를 직접 import하지 않는다 - KRX 로그인 실패가 import 시점에
@@ -170,6 +171,19 @@ def _to_num(s: pd.Series) -> pd.Series:
 
 
 # ── 거래일 달력 ─────────────────────────────────────────────
+
+SCAN_KST = ZoneInfo("Asia/Seoul")
+SCAN_CLOSE_CONFIRMED_HOUR = 16
+
+
+def confirmed_scan_end(end: Optional[date] = None, *, now: Optional[datetime] = None) -> date:
+    """당일 미완성 일봉이 스캔과 공용 캐시에 들어가지 않게 한다."""
+    now = (now or datetime.now(SCAN_KST)).astimezone(SCAN_KST)
+    cutoff = now.date() - timedelta(days=int(now.hour < SCAN_CLOSE_CONFIRMED_HOUR))
+    if end is not None and end > cutoff:
+        raise KrxUnavailable(f"미확정 기준일 {end} 요청 — 조회 가능 기준일 상한 {cutoff} (KST)")
+    return cutoff if end is None else end
+
 
 def trading_days(end: date, count: int) -> list[str]:
     """`end` 이하의 최근 `count` 거래일 (YYYYMMDD 문자열, 오름차순).
@@ -950,7 +964,7 @@ def scan(
     """전종목 스캔. 결과 dict를 돌려주고 저장은 하지 않는다."""
     started = time.monotonic()
     deadline = started + TIME_BUDGET_SEC
-    end = end or date.today()
+    end = confirmed_scan_end(end)
     notes: list[str] = []
 
     auth_warning = check_krx_auth()
@@ -1270,7 +1284,7 @@ def main() -> int:
 
     parser = argparse.ArgumentParser(description="KOSPI·KOSDAQ 돌파 스크리너")
     parser.add_argument("--end", default=None,
-                        help="기준일 YYYY-MM-DD (기본 오늘)")
+                        help="기준일 YYYY-MM-DD (기본: 확정 일봉 기준)")
     parser.add_argument("--capital", type=float, default=None,
                         help="총자본 (기본 TOTAL_CAPITAL 환경변수 또는 1천만원)")
     parser.add_argument("--refresh-sectors", action="store_true",
