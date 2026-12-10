@@ -600,6 +600,51 @@
       "value_avg_5": 3550455378.0,
       "vol_active_days": 1,
       "status": "진입가능"
+    },
+    "006040": {
+      "time": "09:53",
+      "name": "동원산업",
+      "sector": "금융",
+      "market": "KOSPI",
+      "price": 35450.0,
+      "high20": 35250.0,
+      "atr20": 1108.0,
+      "gap_atr": 0.181,
+      "unit_shares": 451,
+      "value_avg_20": 1591550332.0,
+      "value_avg_5": 1456222310.0,
+      "vol_active_days": 3,
+      "status": "진입가능"
+    },
+    "024110": {
+      "time": "09:53",
+      "name": "기업은행",
+      "sector": "금융",
+      "market": "KOSPI",
+      "price": 19540.0,
+      "high20": 19530.0,
+      "atr20": 469.0,
+      "gap_atr": 0.021,
+      "unit_shares": 1066,
+      "value_avg_20": 14411879632.0,
+      "value_avg_5": 14065753416.0,
+      "vol_active_days": 2,
+      "status": "진입가능"
+    },
+    "009970": {
+      "time": "09:53",
+      "name": "영원무역홀딩스",
+      "sector": "금융",
+      "market": "KOSPI",
+      "price": 180600.0,
+      "high20": 180500.0,
+      "atr20": 8120.0,
+      "gap_atr": 0.012,
+      "unit_shares": 61,
+      "value_avg_20": 1993177510.0,
+      "value_avg_5": 1984953960.0,
+      "vol_active_days": 2,
+      "status": "진입가능"
     }
   }
 }
