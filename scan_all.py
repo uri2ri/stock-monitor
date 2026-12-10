@@ -88,11 +88,11 @@ def archive_path(day: str) -> Path:
 
 # ── 시세 확보 ───────────────────────────────────────────────
 
-def ensure_history(days: list[str]) -> tuple[pd.DataFrame, str]:
+def ensure_history(days: list[str], *, refresh_day: Optional[str] = None) -> tuple[pd.DataFrame, str]:
     """캐시를 읽고, 기준일이 비어 있으면 그 하루만 보충한다.
 
     screener.py가 16:30에 이미 당일 종가까지 채워두므로 보통은 그대로
-    쓴다. 스크리너가 실패한 날에만 전종목 일괄 조회를 돌린다.
+    쓴다. 캐시에 없는 날, 또는 명시적으로 재조회하는 날만 일괄 조회한다.
 
     Returns:
         (거래일이 days 안에 드는 시세, 실제 기준일)
@@ -101,16 +101,25 @@ def ensure_history(days: list[str]) -> tuple[pd.DataFrame, str]:
         KrxUnavailable: 캐시가 비었고 보충도 실패했을 때
     """
     cache = screener.load_cache()
+    if refresh_day is not None:
+        if refresh_day not in days:
+            raise KrxUnavailable(f"재조회 날짜 {refresh_day}가 스캔 거래일 범위에 없습니다.")
+        fresh = screener.fetch_day(refresh_day)
+        if (fresh.empty or not fresh["날짜"].eq(refresh_day).all()
+                or not fresh["종가"].gt(0).any()):
+            raise KrxUnavailable(f"{refresh_day} 재조회 시세가 비어 있거나 유효하지 않습니다.")
+        # 재조회에서 빠진 종목의 장중 값도 남기지 않는다.
+        cache = screener._merge(cache[cache["날짜"] != refresh_day], [fresh])
     have = set(cache["날짜"]) if not cache.empty else set()
     todo = [d for d in days if d not in have]
 
+    chunks: list[pd.DataFrame] = []
     if todo:
         deadline = time.monotonic() + BACKFILL_BUDGET_SEC
         logger.info(
             "캐시에 없는 거래일 %d일 – 보충합니다 (스크리너 실패 추정)",
             len(todo),
         )
-        chunks: list[pd.DataFrame] = []
         for i, day in enumerate(todo, start=1):
             if time.monotonic() > deadline:
                 logger.warning("보충 시간 초과 – %d/%d일에서 멈춥니다",
@@ -123,9 +132,10 @@ def ensure_history(days: list[str]) -> tuple[pd.DataFrame, str]:
                 break
             screener._sleep()
 
-        if chunks:
-            cache = screener._merge(cache, chunks)
-            screener.save_cache(cache)
+    if chunks:
+        cache = screener._merge(cache, chunks)
+    if chunks or refresh_day is not None:
+        screener.save_cache(cache)
 
     if cache.empty:
         raise KrxUnavailable(
@@ -242,6 +252,8 @@ def scan_row(
 def scan(
     end: Optional[date] = None,
     capital: float = core.DEFAULT_CAPITAL,
+    *,
+    refresh_day: Optional[date] = None,
 ) -> tuple[pd.DataFrame, str]:
     """전종목 스캔. 저장은 하지 않는다.
 
@@ -249,18 +261,17 @@ def scan(
         (전종목 수치 DataFrame, 기준일 YYYYMMDD)
     """
     started = time.monotonic()
-    end = end or date.today()
+    end = screener.confirmed_scan_end(end)
 
     warning = screener.check_krx_auth()
     if warning:
         logger.warning("%s", warning)
 
     days = screener.trading_days(end, screener.SCAN_DAYS)
-    hist_all, scan_day = ensure_history(days)
+    hist_all, scan_day = (ensure_history(days) if refresh_day is None else
+                         ensure_history(days, refresh_day=refresh_day.strftime("%Y%m%d")))
     if scan_day != days[-1]:
-        logger.warning("기준일을 %s → %s로 조정합니다", days[-1], scan_day)
-        days = [d for d in days if d <= scan_day]
-        hist_all = hist_all[hist_all["날짜"].isin(days)]
+        raise KrxUnavailable(f"기준일 {days[-1]} 시세가 없습니다 (최근 확보: {scan_day}).")
     logger.info("스캔 기준일 %s · 확보 거래일 %d일", scan_day, len(days))
 
     meta = screener.load_meta(scan_day)
@@ -370,7 +381,9 @@ def main() -> int:
 
     parser = argparse.ArgumentParser(description="KOSPI·KOSDAQ 전종목 스캔")
     parser.add_argument("--end", default=None,
-                        help="기준일 YYYY-MM-DD (기본 오늘)")
+                        help="기준일 YYYY-MM-DD (기본: 확정 일봉 기준)")
+    parser.add_argument("--refresh-day", default=None,
+                        help="기존 캐시를 확정 시세로 다시 받을 거래일 YYYY-MM-DD")
     parser.add_argument("--capital", type=float, default=None,
                         help="총자본 (기본 TOTAL_CAPITAL 환경변수 또는 1천만원)")
     args = parser.parse_args()
@@ -383,6 +396,7 @@ def main() -> int:
         frame, scan_day = scan(
             end=date.fromisoformat(args.end) if args.end else None,
             capital=capital,
+            refresh_day=date.fromisoformat(args.refresh_day) if args.refresh_day else None,
         )
     except KrxUnavailable as e:
         # 직전 scan_latest.csv를 그대로 둔다 – 덮어쓰지 않는다.
