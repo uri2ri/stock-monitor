@@ -1,8 +1,89 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "fb233c5e11704891846f75340c349202",
+  "events": [
+    {
+      "id": "ad2ef28ae90c4825b5d2b304fe66fcf9",
+      "operation": "_set_outcome",
+      "args": [
+        "397030",
+        "미주문",
+        "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
+        {
+          "__datetime__": "2026-12-10T12:53:41.592572+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "6af6dd2a48fb4d04a491ceed857b1958",
+      "owner": "48467736860:1",
+      "events": [
+        "ad2ef28ae90c4825b5d2b304fe66fcf9"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "18d67749bd5c43b882eba5ea8ac9bea2",
+        "order_no": "",
+        "order_day": null,
+        "key": "3eb0fc3e-53fc-8150-9a3c-e18b46231dfc",
+        "page_id": "3eb0fc3e-53fc-8150-9a3c-e18b46231dfc",
+        "name": "에이프릴바이오",
+        "ticker": "397030",
+        "first_detected_at": {
+          "__datetime__": "2026-09-30T09:43:00+09:00"
+        },
+        "first_threshold": 19540.0,
+        "first_price": 19590.0,
+        "first_atr": 1520.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-10T12:53:41.592572+09:00"
+        },
+        "latest_close": 15030.0,
+        "latest_date": {
+          "__date__": "2026-12-08"
+        },
+        "latest_atr": 1373.0,
+        "latest_line": 17700.0,
+        "change_pct": -23.08,
+        "atr_mult": -2.97,
+        "dist_to_line": 2670.0,
+        "dist_to_line_atr": 1.94,
+        "level_state": "확인불가",
+        "new_breakout": "확인불가",
+        "refresh_state": "갱신실패",
+        "refresh_note": "확정 종가 기준일/시각 검증 실패",
+        "user_memo": ""
+      },
+      "page_id": "3eb0fc3e-53fc-8150-9a3c-e18b46231dfc",
+      "fields": {
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-10T12:53:41.592572+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "16b26e0728694a92ab17caeb66c923c0",
   "deliver_cursor": "86d2705c40c243c38ec3e70514b3eadf",
   "excluded_events": [
     {
