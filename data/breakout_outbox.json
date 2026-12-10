@@ -1,8 +1,88 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "2285a9e0992a4e3084ff7e9ae614ad80",
+  "events": [
+    {
+      "id": "2783e688421040118a78fcff66088d9f",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "0015N0",
+          "name": "아로마티카",
+          "high20": 10410.0,
+          "price": 10420.0,
+          "atr20": 825.0
+        },
+        {
+          "__datetime__": "2026-12-10T13:23:48.412952+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "20cf1a30363242c5b3503eb4677dc5c9",
+      "operation": "_set_outcome",
+      "args": [
+        "0015N0",
+        "미주문",
+        "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
+        {
+          "__datetime__": "2026-12-10T13:23:48.412952+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "9b7effd78b6a49d982c2718ef6132d23",
+      "owner": "48471536039:1",
+      "events": [
+        "2783e688421040118a78fcff66088d9f",
+        "20cf1a30363242c5b3503eb4677dc5c9"
+      ],
+      "record": {
+        "event_id": "2783e688421040118a78fcff66088d9f",
+        "ticker": "0015N0",
+        "name": "아로마티카",
+        "first_detected_at": {
+          "__datetime__": "2026-12-10T13:23:48.412952+09:00"
+        },
+        "first_threshold": 10410.0,
+        "first_price": 10420.0,
+        "first_atr": 825.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-10T13:23:48.412952+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "2783e688421040118a78fcff66088d9f",
+        "ticker": "0015N0",
+        "name": "아로마티카",
+        "first_detected_at": {
+          "__datetime__": "2026-12-10T13:23:48.412952+09:00"
+        },
+        "first_threshold": 10410.0,
+        "first_price": 10420.0,
+        "first_atr": 825.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-10T13:23:48.412952+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "694fffd8e2bd4d39a6ae4a058f2bb8f1",
   "deliver_cursor": "471de810923f4b4cb602f98fc658e40c",
   "excluded_events": [
     {
