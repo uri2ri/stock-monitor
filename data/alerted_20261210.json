@@ -956,6 +956,36 @@
       "value_avg_5": 2928938762.0,
       "vol_active_days": 3,
       "status": "진입가능"
+    },
+    "317450": {
+      "time": "13:03",
+      "name": "명인제약",
+      "sector": "제약",
+      "market": "KOSPI",
+      "price": 43200.0,
+      "high20": 43150.0,
+      "atr20": 1174.0,
+      "gap_atr": 0.043,
+      "unit_shares": 425,
+      "value_avg_20": 445615988.0,
+      "value_avg_5": 322257730.0,
+      "vol_active_days": 2,
+      "status": "진입가능"
+    },
+    "340450": {
+      "time": "13:03",
+      "name": "지씨지놈",
+      "sector": "일반서비스",
+      "market": "KOSDAQ",
+      "price": 11050.0,
+      "high20": 11000.0,
+      "atr20": 832.0,
+      "gap_atr": 0.06,
+      "unit_shares": 600,
+      "value_avg_20": 7628847166.0,
+      "value_avg_5": 6110543616.0,
+      "vol_active_days": 2,
+      "status": "진입가능"
     }
   }
 }
