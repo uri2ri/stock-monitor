@@ -1,90 +1,9 @@
 {
   "version": 1,
-  "events": [
-    {
-      "id": "831a42c8fb884b278590e69231b3a27d",
-      "operation": "_set_outcome",
-      "args": [
-        "016610",
-        "미주문",
-        "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
-        {
-          "__datetime__": "2026-12-10T10:13:35.084662+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    }
-  ],
-  "plans": [
-    {
-      "id": "762cdc594986400eb283ca5bc3666e1b",
-      "owner": "48446503157:1",
-      "events": [
-        "831a42c8fb884b278590e69231b3a27d"
-      ],
-      "record": {
-        "account_type": "",
-        "account_key": "",
-        "order_side": "",
-        "order_qty": null,
-        "filled_qty": null,
-        "unverified_qty": null,
-        "execution_price": null,
-        "execution_state": "",
-        "execution_checked_at": null,
-        "event_id": "3cb923f855fc40c284ab9c1638db00dd",
-        "order_no": "",
-        "order_day": null,
-        "key": "3ed0fc3e-53fc-811b-92a1-c3282ab50c6e",
-        "page_id": "3ed0fc3e-53fc-811b-92a1-c3282ab50c6e",
-        "name": "DB증권",
-        "ticker": "016610",
-        "first_detected_at": {
-          "__datetime__": "2026-10-02T14:53:00+09:00"
-        },
-        "first_threshold": 10500.0,
-        "first_price": 10510.0,
-        "first_atr": 298.0,
-        "status": "추적중",
-        "closed_reason": "",
-        "closed_at": null,
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-10T10:13:35.084662+09:00"
-        },
-        "latest_close": 8960.0,
-        "latest_date": {
-          "__date__": "2026-12-08"
-        },
-        "latest_atr": 361.0,
-        "latest_line": 9190.0,
-        "change_pct": -14.67,
-        "atr_mult": -5.17,
-        "dist_to_line": 230.0,
-        "dist_to_line_atr": 0.64,
-        "level_state": "최초선아래",
-        "new_breakout": "미해당",
-        "refresh_state": "갱신됨",
-        "refresh_note": "",
-        "user_memo": ""
-      },
-      "page_id": "3ed0fc3e-53fc-811b-92a1-c3282ab50c6e",
-      "fields": {
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-10T10:13:35.084662+09:00"
-        }
-      },
-      "state": "queued"
-    }
-  ],
+  "events": [],
+  "plans": [],
   "prepare_cursor": "6b7ef844c2c34089ba061f46200767af",
-  "deliver_cursor": "719e3202dce64268a8872a3f6f2b6bf6",
+  "deliver_cursor": "762cdc594986400eb283ca5bc3666e1b",
   "excluded_events": [
     {
       "event": {
