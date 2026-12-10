@@ -96,7 +96,7 @@
           "__datetime__": "2026-12-10T14:03:40.204220+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "806d11a6d7674397a1b8303ad0f5708c",
@@ -162,7 +162,7 @@
     }
   ],
   "prepare_cursor": "12237c78b19f4751ba33cc9f3575c1a5",
-  "deliver_cursor": "2aa224b2fd1f49a1af85db7599f6d5b5",
+  "deliver_cursor": "e1019f969a024abea4d2b1fbb42a1cc1",
   "excluded_events": [
     {
       "event": {
