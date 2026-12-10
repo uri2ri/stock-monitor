@@ -1,88 +1,9 @@
 {
   "version": 1,
-  "events": [
-    {
-      "id": "f75ec46c45e0495f8cfe2ecfb421489a",
-      "operation": "_set_outcome",
-      "args": [
-        "090430",
-        "미주문",
-        "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
-        {
-          "__datetime__": "2026-12-10T09:23:38.503027+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    }
-  ],
-  "plans": [
-    {
-      "id": "d44f1f8eaff844f5a39d2fb0c238efc1",
-      "owner": "48439238266:1",
-      "events": [
-        "f75ec46c45e0495f8cfe2ecfb421489a"
-      ],
-      "record": {
-        "account_type": "",
-        "account_key": "",
-        "order_side": "",
-        "order_qty": null,
-        "filled_qty": null,
-        "unverified_qty": null,
-        "execution_price": null,
-        "execution_state": "",
-        "execution_checked_at": null,
-        "event_id": "4cf03fabb0e843e19cd26152fe91a8fe",
-        "order_no": "",
-        "order_day": null,
-        "key": "4310fc3e-53fc-81cb-9722-e6e82e962c57",
-        "page_id": "4310fc3e-53fc-81cb-9722-e6e82e962c57",
-        "name": "아모레퍼시픽",
-        "ticker": "090430",
-        "first_detected_at": {
-          "__datetime__": "2026-12-09T10:03:00+09:00"
-        },
-        "first_threshold": 144600.0,
-        "first_price": 144900.0,
-        "first_atr": 6090.0,
-        "status": "추적중",
-        "closed_reason": "",
-        "closed_at": null,
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-10T09:23:38.503027+09:00"
-        },
-        "latest_close": null,
-        "latest_date": null,
-        "latest_atr": null,
-        "latest_line": null,
-        "change_pct": null,
-        "atr_mult": null,
-        "dist_to_line": null,
-        "dist_to_line_atr": null,
-        "level_state": "",
-        "new_breakout": "",
-        "refresh_state": "",
-        "refresh_note": "",
-        "user_memo": ""
-      },
-      "page_id": "4310fc3e-53fc-81cb-9722-e6e82e962c57",
-      "fields": {
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261208) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-10T09:23:38.503027+09:00"
-        }
-      },
-      "state": "queued"
-    }
-  ],
+  "events": [],
+  "plans": [],
   "prepare_cursor": "fdd1d1ceb91d4bd68203a55001bb8b18",
-  "deliver_cursor": "9d844565b29141458555f3c5298a8657",
+  "deliver_cursor": "d44f1f8eaff844f5a39d2fb0c238efc1",
   "excluded_events": [
     {
       "event": {
