@@ -806,6 +806,51 @@
       "value_avg_5": 936179260.0,
       "vol_active_days": 1,
       "status": "진입가능"
+    },
+    "173130": {
+      "time": "12:03",
+      "name": "오파스넷",
+      "sector": "IT 서비스",
+      "market": "KOSDAQ",
+      "price": 8260.0,
+      "high20": 8080.0,
+      "atr20": 369.0,
+      "gap_atr": 0.488,
+      "unit_shares": 1355,
+      "value_avg_20": 564170055.0,
+      "value_avg_5": 736520768.0,
+      "vol_active_days": 4,
+      "status": "진입가능"
+    },
+    "004100": {
+      "time": "12:03",
+      "name": "태양금속",
+      "sector": "운송장비·부품",
+      "market": "KOSPI",
+      "price": 3515.0,
+      "high20": 3500.0,
+      "atr20": 171.0,
+      "gap_atr": 0.088,
+      "unit_shares": 2923,
+      "value_avg_20": 1066708222.0,
+      "value_avg_5": 1164281128.0,
+      "vol_active_days": 3,
+      "status": "진입가능"
+    },
+    "025770": {
+      "time": "12:03",
+      "name": "한국정보통신",
+      "sector": "통신",
+      "market": "KOSDAQ",
+      "price": 11820.0,
+      "high20": 11640.0,
+      "atr20": 550.0,
+      "gap_atr": 0.327,
+      "unit_shares": 909,
+      "value_avg_20": 10716018319.0,
+      "value_avg_5": 42444612976.0,
+      "vol_active_days": 3,
+      "status": "진입가능"
     }
   }
 }
