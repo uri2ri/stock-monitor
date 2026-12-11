@@ -1,8 +1,202 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "c98385ab892c44988e06501c46f50da1",
+  "events": [
+    {
+      "id": "e468e8f441bb476a9faff2fce4debfaf",
+      "operation": "_set_outcome",
+      "args": [
+        "348340",
+        "주문접수",
+        "주문 접수(주문번호 0000007551)",
+        {
+          "__datetime__": "2026-12-11T09:14:12.185410+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "0000007551",
+        "order_day": {
+          "__date__": "2026-12-11"
+        },
+        "identity": {
+          "order_qty": 35,
+          "account_type": "모의",
+          "account_key": "6d7d913214d02dff419ffa80010651151472b3e69b46ae2c7db5d2d9507e3ed7",
+          "order_side": "매수"
+        }
+      }
+    },
+    {
+      "id": "6ebd0160132f46e5a6ab5f3a854aee78",
+      "operation": "_set_outcome",
+      "args": [
+        "123410",
+        "주문접수",
+        "주문 접수(주문번호 0000007578)",
+        {
+          "__datetime__": "2026-12-11T09:14:18.306909+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "0000007578",
+        "order_day": {
+          "__date__": "2026-12-11"
+        },
+        "identity": {
+          "order_qty": 234,
+          "account_type": "모의",
+          "account_key": "6d7d913214d02dff419ffa80010651151472b3e69b46ae2c7db5d2d9507e3ed7",
+          "order_side": "매수"
+        }
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "ad9cabd7465544febf27ce3da8507c2e",
+      "owner": "48679577871:1",
+      "events": [
+        "e468e8f441bb476a9faff2fce4debfaf"
+      ],
+      "record": {
+        "account_type": "모의",
+        "account_key": "6d7d913214d02dff419ffa80010651151472b3e69b46ae2c7db5d2d9507e3ed7",
+        "order_side": "매수",
+        "order_qty": 35,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "544ac0866d13498ba40dde23d395b8a1",
+        "order_no": "0000007551",
+        "order_day": {
+          "__date__": "2026-12-11"
+        },
+        "key": "3e30fc3e-53fc-8128-8c18-f275f88e0937",
+        "page_id": "3e30fc3e-53fc-8128-8c18-f275f88e0937",
+        "name": "뉴로메카",
+        "ticker": "348340",
+        "first_detected_at": {
+          "__datetime__": "2026-09-22T09:03:00+09:00"
+        },
+        "first_threshold": 19990.0,
+        "first_price": 20250.0,
+        "first_atr": 1920.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "주문접수",
+        "outcome_reason": "주문 접수(주문번호 0000007551)",
+        "outcome_at": {
+          "__datetime__": "2026-12-11T09:14:12.185410+09:00"
+        },
+        "latest_close": 19120.0,
+        "latest_date": {
+          "__date__": "2026-12-10"
+        },
+        "latest_atr": 1404.0,
+        "latest_line": 19560.0,
+        "change_pct": -4.35,
+        "atr_mult": -0.45,
+        "dist_to_line": 440.0,
+        "dist_to_line_atr": 0.31,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "3e30fc3e-53fc-8128-8c18-f275f88e0937",
+      "fields": {
+        "account_type": "모의",
+        "account_key": "6d7d913214d02dff419ffa80010651151472b3e69b46ae2c7db5d2d9507e3ed7",
+        "order_side": "매수",
+        "order_qty": 35,
+        "order_no": "0000007551",
+        "order_day": {
+          "__date__": "2026-12-11"
+        },
+        "outcome": "주문접수",
+        "outcome_reason": "주문 접수(주문번호 0000007551)",
+        "outcome_at": {
+          "__datetime__": "2026-12-11T09:14:12.185410+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "0448919b67cd49ff87e33af896dc4cd7",
+      "owner": "48679577871:1",
+      "events": [
+        "6ebd0160132f46e5a6ab5f3a854aee78"
+      ],
+      "record": {
+        "account_type": "모의",
+        "account_key": "6d7d913214d02dff419ffa80010651151472b3e69b46ae2c7db5d2d9507e3ed7",
+        "order_side": "매수",
+        "order_qty": 234,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "44c4afd3fc8c4a4dba02630c9c3c3530",
+        "order_no": "0000007578",
+        "order_day": {
+          "__date__": "2026-12-11"
+        },
+        "key": "4330fc3e-53fc-81c9-986a-fcec07866e2a",
+        "page_id": "4330fc3e-53fc-81c9-986a-fcec07866e2a",
+        "name": "코리아에프티",
+        "ticker": "123410",
+        "first_detected_at": {
+          "__datetime__": "2026-12-11T09:03:00+09:00"
+        },
+        "first_threshold": 5720.0,
+        "first_price": 5820.0,
+        "first_atr": 213.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "주문접수",
+        "outcome_reason": "주문 접수(주문번호 0000007578)",
+        "outcome_at": {
+          "__datetime__": "2026-12-11T09:14:18.306909+09:00"
+        },
+        "latest_close": null,
+        "latest_date": null,
+        "latest_atr": null,
+        "latest_line": null,
+        "change_pct": null,
+        "atr_mult": null,
+        "dist_to_line": null,
+        "dist_to_line_atr": null,
+        "level_state": "",
+        "new_breakout": "",
+        "refresh_state": "",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4330fc3e-53fc-81c9-986a-fcec07866e2a",
+      "fields": {
+        "account_type": "모의",
+        "account_key": "6d7d913214d02dff419ffa80010651151472b3e69b46ae2c7db5d2d9507e3ed7",
+        "order_side": "매수",
+        "order_qty": 234,
+        "order_no": "0000007578",
+        "order_day": {
+          "__date__": "2026-12-11"
+        },
+        "outcome": "주문접수",
+        "outcome_reason": "주문 접수(주문번호 0000007578)",
+        "outcome_at": {
+          "__datetime__": "2026-12-11T09:14:18.306909+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "6ebd0160132f46e5a6ab5f3a854aee78",
   "deliver_cursor": "49b0b3027e9747fd9844a0fd19ad0778",
   "excluded_events": [
     {
