@@ -1,8 +1,88 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "8082dee3119c4589962b561c2e68aa22",
+  "events": [
+    {
+      "id": "b47d634c5bb04bd38b5c258813159b22",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "209640",
+          "name": "와이제이링크",
+          "high20": 4085.0,
+          "price": 4215.0,
+          "atr20": 288.0
+        },
+        {
+          "__datetime__": "2026-12-11T13:33:41.063325+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "e6ae31b73a214f8ab5af90251ffbf993",
+      "operation": "_set_outcome",
+      "args": [
+        "209640",
+        "상한제한",
+        "우선순위 밀림(오늘 남은 신규매수 자리 0건 소진)",
+        {
+          "__datetime__": "2026-12-11T13:34:15.525804+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "bdad6dc56c32489fa3676511a1db1a58",
+      "owner": "48714078236:1",
+      "events": [
+        "b47d634c5bb04bd38b5c258813159b22",
+        "e6ae31b73a214f8ab5af90251ffbf993"
+      ],
+      "record": {
+        "event_id": "b47d634c5bb04bd38b5c258813159b22",
+        "ticker": "209640",
+        "name": "와이제이링크",
+        "first_detected_at": {
+          "__datetime__": "2026-12-11T13:33:41.063325+09:00"
+        },
+        "first_threshold": 4085.0,
+        "first_price": 4215.0,
+        "first_atr": 288.0,
+        "status": "추적중",
+        "outcome": "상한제한",
+        "outcome_reason": "우선순위 밀림(오늘 남은 신규매수 자리 0건 소진)",
+        "outcome_at": {
+          "__datetime__": "2026-12-11T13:34:15.525804+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "b47d634c5bb04bd38b5c258813159b22",
+        "ticker": "209640",
+        "name": "와이제이링크",
+        "first_detected_at": {
+          "__datetime__": "2026-12-11T13:33:41.063325+09:00"
+        },
+        "first_threshold": 4085.0,
+        "first_price": 4215.0,
+        "first_atr": 288.0,
+        "status": "추적중",
+        "outcome": "상한제한",
+        "outcome_reason": "우선순위 밀림(오늘 남은 신규매수 자리 0건 소진)",
+        "outcome_at": {
+          "__datetime__": "2026-12-11T13:34:15.525804+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "e6ae31b73a214f8ab5af90251ffbf993",
   "deliver_cursor": "a661fcdccd994b3a9c8cceca35297f29",
   "excluded_events": [
     {
