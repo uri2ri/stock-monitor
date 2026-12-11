@@ -1,8 +1,166 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "51ea6d2297a1454186c53d8c4af61fb4",
+  "events": [
+    {
+      "id": "34d3b13120ba44cea84d4f48a57c3aa4",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "010100",
+          "name": "한국무브넥스",
+          "high20": 3485.0,
+          "price": 3500.0,
+          "atr20": 123.0
+        },
+        {
+          "__datetime__": "2026-12-11T09:43:35.626978+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "4174664174844f3d9116b459af05b558",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "460940",
+          "name": "피앤에스로보틱스",
+          "high20": 6450.0,
+          "price": 6480.0,
+          "atr20": 470.0
+        },
+        {
+          "__datetime__": "2026-12-11T09:43:35.626978+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "d498863c1a594e2988c8bd90d4351355",
+      "operation": "_set_outcome",
+      "args": [
+        "010100",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-10 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-11T09:44:00.589152+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "6f9e859d74874d6b9449fd51ba169bed",
+      "operation": "_set_outcome",
+      "args": [
+        "460940",
+        "상한제한",
+        "우선순위 밀림(오늘 남은 신규매수 자리 0건 소진)",
+        {
+          "__datetime__": "2026-12-11T09:44:04.305333+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "65d2b1c4d17246f895dcb65a44d802e3",
+      "owner": "48684019362:1",
+      "events": [
+        "34d3b13120ba44cea84d4f48a57c3aa4",
+        "d498863c1a594e2988c8bd90d4351355"
+      ],
+      "record": {
+        "event_id": "34d3b13120ba44cea84d4f48a57c3aa4",
+        "ticker": "010100",
+        "name": "한국무브넥스",
+        "first_detected_at": {
+          "__datetime__": "2026-12-11T09:43:35.626978+09:00"
+        },
+        "first_threshold": 3485.0,
+        "first_price": 3500.0,
+        "first_atr": 123.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-10 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-11T09:44:00.589152+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "34d3b13120ba44cea84d4f48a57c3aa4",
+        "ticker": "010100",
+        "name": "한국무브넥스",
+        "first_detected_at": {
+          "__datetime__": "2026-12-11T09:43:35.626978+09:00"
+        },
+        "first_threshold": 3485.0,
+        "first_price": 3500.0,
+        "first_atr": 123.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-10 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-11T09:44:00.589152+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "853f3083b8eb4923a2c73ce6c6053db9",
+      "owner": "48684019362:1",
+      "events": [
+        "4174664174844f3d9116b459af05b558",
+        "6f9e859d74874d6b9449fd51ba169bed"
+      ],
+      "record": {
+        "event_id": "4174664174844f3d9116b459af05b558",
+        "ticker": "460940",
+        "name": "피앤에스로보틱스",
+        "first_detected_at": {
+          "__datetime__": "2026-12-11T09:43:35.626978+09:00"
+        },
+        "first_threshold": 6450.0,
+        "first_price": 6480.0,
+        "first_atr": 470.0,
+        "status": "추적중",
+        "outcome": "상한제한",
+        "outcome_reason": "우선순위 밀림(오늘 남은 신규매수 자리 0건 소진)",
+        "outcome_at": {
+          "__datetime__": "2026-12-11T09:44:04.305333+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "4174664174844f3d9116b459af05b558",
+        "ticker": "460940",
+        "name": "피앤에스로보틱스",
+        "first_detected_at": {
+          "__datetime__": "2026-12-11T09:43:35.626978+09:00"
+        },
+        "first_threshold": 6450.0,
+        "first_price": 6480.0,
+        "first_atr": 470.0,
+        "status": "추적중",
+        "outcome": "상한제한",
+        "outcome_reason": "우선순위 밀림(오늘 남은 신규매수 자리 0건 소진)",
+        "outcome_at": {
+          "__datetime__": "2026-12-11T09:44:04.305333+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "6f9e859d74874d6b9449fd51ba169bed",
   "deliver_cursor": "b46fc7f9464041b685e5e3bbe6cf698a",
   "excluded_events": [
     {
