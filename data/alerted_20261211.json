@@ -14,7 +14,9 @@
       "value_avg_20": 639680528.0,
       "value_avg_5": 1975127682.0,
       "vol_active_days": 2,
-      "status": "진입가능"
+      "status": "진입가능",
+      "price_10am": 5820.0,
+      "time_10am": "10:03"
     },
     "455900": {
       "time": "09:03",
@@ -29,7 +31,9 @@
       "value_avg_20": 688359788.0,
       "value_avg_5": 988164396.0,
       "vol_active_days": 3,
-      "status": "추격금지"
+      "status": "추격금지",
+      "price_10am": 22450.0,
+      "time_10am": "10:03"
     },
     "348340": {
       "time": "09:13",
@@ -44,7 +48,9 @@
       "value_avg_20": 5860342972.0,
       "value_avg_5": 7368539698.0,
       "vol_active_days": 3,
-      "status": "진입가능"
+      "status": "진입가능",
+      "price_10am": 20550.0,
+      "time_10am": "10:03"
     },
     "092730": {
       "time": "09:33",
@@ -59,7 +65,9 @@
       "value_avg_20": 749243788.0,
       "value_avg_5": 281444490.0,
       "vol_active_days": 0,
-      "status": "진입가능"
+      "status": "진입가능",
+      "price_10am": 23900.0,
+      "time_10am": "10:03"
     },
     "093050": {
       "time": "09:33",
@@ -74,7 +82,9 @@
       "value_avg_20": 694130190.0,
       "value_avg_5": 544258000.0,
       "vol_active_days": 1,
-      "status": "진입가능"
+      "status": "진입가능",
+      "price_10am": 25350.0,
+      "time_10am": "10:03"
     },
     "010100": {
       "time": "09:43",
@@ -89,7 +99,9 @@
       "value_avg_20": 207884061.0,
       "value_avg_5": 304718132.0,
       "vol_active_days": 4,
-      "status": "진입가능"
+      "status": "진입가능",
+      "price_10am": 3535.0,
+      "time_10am": "10:03"
     },
     "460940": {
       "time": "09:43",
@@ -104,7 +116,9 @@
       "value_avg_20": 1854730531.0,
       "value_avg_5": 3934085058.0,
       "vol_active_days": 4,
-      "status": "진입가능"
+      "status": "진입가능",
+      "price_10am": 6450.0,
+      "time_10am": "10:03"
     },
     "012330": {
       "time": "09:53",
@@ -119,6 +133,38 @@
       "value_avg_20": 101411141000.0,
       "value_avg_5": 138929948400.0,
       "vol_active_days": 3,
+      "status": "진입가능",
+      "price_10am": 396500.0,
+      "time_10am": "10:03"
+    },
+    "494120": {
+      "time": "10:03",
+      "name": "큐리오시스",
+      "sector": "의료·정밀기기",
+      "market": "KOSDAQ",
+      "price": 15800.0,
+      "high20": 15450.0,
+      "atr20": 1200.0,
+      "gap_atr": 0.292,
+      "unit_shares": 416,
+      "value_avg_20": 987961637.0,
+      "value_avg_5": 1886207718.0,
+      "vol_active_days": 4,
+      "status": "진입가능"
+    },
+    "199430": {
+      "time": "10:03",
+      "name": "케이엔알시스템",
+      "sector": "의료·정밀기기",
+      "market": "KOSDAQ",
+      "price": 18100.0,
+      "high20": 18070.0,
+      "atr20": 1304.0,
+      "gap_atr": 0.023,
+      "unit_shares": 383,
+      "value_avg_20": 781709582.0,
+      "value_avg_5": 1332325840.0,
+      "vol_active_days": 4,
       "status": "진입가능"
     }
   }
