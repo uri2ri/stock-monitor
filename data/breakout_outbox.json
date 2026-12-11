@@ -1,8 +1,88 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "6f9e859d74874d6b9449fd51ba169bed",
+  "events": [
+    {
+      "id": "a35ab0e0961e438cb22dc9fa2cc2b258",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "012330",
+          "name": "현대모비스",
+          "high20": 390000.0,
+          "price": 391000.0,
+          "atr20": 19975.0
+        },
+        {
+          "__datetime__": "2026-12-11T09:53:28.115333+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "fbb60b3a5c4a4334a962ae465f77e8ba",
+      "operation": "_set_outcome",
+      "args": [
+        "012330",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-10 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-11T09:54:00.283394+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "1dbb64633fa54ec99fbcc1a8e081714b",
+      "owner": "48685465166:1",
+      "events": [
+        "a35ab0e0961e438cb22dc9fa2cc2b258",
+        "fbb60b3a5c4a4334a962ae465f77e8ba"
+      ],
+      "record": {
+        "event_id": "a35ab0e0961e438cb22dc9fa2cc2b258",
+        "ticker": "012330",
+        "name": "현대모비스",
+        "first_detected_at": {
+          "__datetime__": "2026-12-11T09:53:28.115333+09:00"
+        },
+        "first_threshold": 390000.0,
+        "first_price": 391000.0,
+        "first_atr": 19975.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-10 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-11T09:54:00.283394+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "a35ab0e0961e438cb22dc9fa2cc2b258",
+        "ticker": "012330",
+        "name": "현대모비스",
+        "first_detected_at": {
+          "__datetime__": "2026-12-11T09:53:28.115333+09:00"
+        },
+        "first_threshold": 390000.0,
+        "first_price": 391000.0,
+        "first_atr": 19975.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-10 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-11T09:54:00.283394+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "1b158e77d4f64c409804e8fa8addf748",
   "deliver_cursor": "853f3083b8eb4923a2c73ce6c6053db9",
   "excluded_events": [
     {
