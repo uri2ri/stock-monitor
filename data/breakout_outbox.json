@@ -1,90 +1,9 @@
 {
   "version": 1,
-  "events": [
-    {
-      "id": "d739dd2bccdd4eeeadd718e7826a09a5",
-      "operation": "_set_outcome",
-      "args": [
-        "069510",
-        "미주문",
-        "추격 구간(+0.50N) - 매수 대상 제외",
-        {
-          "__datetime__": "2026-12-11T14:13:49.589237+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    }
-  ],
-  "plans": [
-    {
-      "id": "49d627239444431080a81b2227fb434e",
-      "owner": "48718992325:1",
-      "events": [
-        "d739dd2bccdd4eeeadd718e7826a09a5"
-      ],
-      "record": {
-        "account_type": "",
-        "account_key": "",
-        "order_side": "",
-        "order_qty": null,
-        "filled_qty": null,
-        "unverified_qty": null,
-        "execution_price": null,
-        "execution_state": "",
-        "execution_checked_at": null,
-        "event_id": "e2929fe63d8a4f65b3d7702a476bc282",
-        "order_no": "",
-        "order_day": null,
-        "key": "4320fc3e-53fc-8168-aa94-f68a965613ee",
-        "page_id": "4320fc3e-53fc-8168-aa94-f68a965613ee",
-        "name": "에스텍",
-        "ticker": "069510",
-        "first_detected_at": {
-          "__datetime__": "2026-12-10T11:33:00+09:00"
-        },
-        "first_threshold": 26350.0,
-        "first_price": 26450.0,
-        "first_atr": 928.0,
-        "status": "추적중",
-        "closed_reason": "",
-        "closed_at": null,
-        "outcome": "미주문",
-        "outcome_reason": "추격 구간(+0.50N) - 매수 대상 제외",
-        "outcome_at": {
-          "__datetime__": "2026-12-11T14:13:49.589237+09:00"
-        },
-        "latest_close": 26100.0,
-        "latest_date": {
-          "__date__": "2026-12-10"
-        },
-        "latest_atr": 893.0,
-        "latest_line": 26550.0,
-        "change_pct": -0.95,
-        "atr_mult": -0.27,
-        "dist_to_line": 450.0,
-        "dist_to_line_atr": 0.5,
-        "level_state": "최초선아래",
-        "new_breakout": "미해당",
-        "refresh_state": "갱신됨",
-        "refresh_note": "",
-        "user_memo": ""
-      },
-      "page_id": "4320fc3e-53fc-8168-aa94-f68a965613ee",
-      "fields": {
-        "outcome_reason": "추격 구간(+0.50N) - 매수 대상 제외",
-        "outcome_at": {
-          "__datetime__": "2026-12-11T14:13:49.589237+09:00"
-        }
-      },
-      "state": "queued"
-    }
-  ],
+  "events": [],
+  "plans": [],
   "prepare_cursor": "0aaa6bde86fa4353a2fd570b705713f2",
-  "deliver_cursor": "bdad6dc56c32489fa3676511a1db1a58",
+  "deliver_cursor": "49d627239444431080a81b2227fb434e",
   "excluded_events": [
     {
       "event": {
