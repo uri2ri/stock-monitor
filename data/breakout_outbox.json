@@ -1,8 +1,166 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "c9dcacca48074b9295c9824719daa4e2",
+  "events": [
+    {
+      "id": "44c4afd3fc8c4a4dba02630c9c3c3530",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "123410",
+          "name": "코리아에프티",
+          "high20": 5720.0,
+          "price": 5820.0,
+          "atr20": 213.0
+        },
+        {
+          "__datetime__": "2026-12-11T09:03:37.125739+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "d3372f06690247b1aaa05790fd0def1a",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "455900",
+          "name": "엔젤로보틱스",
+          "high20": 21900.0,
+          "price": 23150.0,
+          "atr20": 1318.0
+        },
+        {
+          "__datetime__": "2026-12-11T09:03:37.125739+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "1c6d7dd1a1e640b4815a1929d2d2c379",
+      "operation": "_set_outcome",
+      "args": [
+        "455900",
+        "미주문",
+        "추격 구간(+0.95N) - 매수 대상 제외",
+        {
+          "__datetime__": "2026-12-11T09:03:37.125739+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "c98385ab892c44988e06501c46f50da1",
+      "operation": "_set_outcome",
+      "args": [
+        "123410",
+        "미주문",
+        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        {
+          "__datetime__": "2026-12-11T09:03:46.724206+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "8b913cc43ea74a3db906595d8ab34b39",
+      "owner": "48678029210:1",
+      "events": [
+        "44c4afd3fc8c4a4dba02630c9c3c3530",
+        "c98385ab892c44988e06501c46f50da1"
+      ],
+      "record": {
+        "event_id": "44c4afd3fc8c4a4dba02630c9c3c3530",
+        "ticker": "123410",
+        "name": "코리아에프티",
+        "first_detected_at": {
+          "__datetime__": "2026-12-11T09:03:37.125739+09:00"
+        },
+        "first_threshold": 5720.0,
+        "first_price": 5820.0,
+        "first_atr": 213.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        "outcome_at": {
+          "__datetime__": "2026-12-11T09:03:46.724206+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "44c4afd3fc8c4a4dba02630c9c3c3530",
+        "ticker": "123410",
+        "name": "코리아에프티",
+        "first_detected_at": {
+          "__datetime__": "2026-12-11T09:03:37.125739+09:00"
+        },
+        "first_threshold": 5720.0,
+        "first_price": 5820.0,
+        "first_atr": 213.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        "outcome_at": {
+          "__datetime__": "2026-12-11T09:03:46.724206+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "49b0b3027e9747fd9844a0fd19ad0778",
+      "owner": "48678029210:1",
+      "events": [
+        "d3372f06690247b1aaa05790fd0def1a",
+        "1c6d7dd1a1e640b4815a1929d2d2c379"
+      ],
+      "record": {
+        "event_id": "d3372f06690247b1aaa05790fd0def1a",
+        "ticker": "455900",
+        "name": "엔젤로보틱스",
+        "first_detected_at": {
+          "__datetime__": "2026-12-11T09:03:37.125739+09:00"
+        },
+        "first_threshold": 21900.0,
+        "first_price": 23150.0,
+        "first_atr": 1318.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "추격 구간(+0.95N) - 매수 대상 제외",
+        "outcome_at": {
+          "__datetime__": "2026-12-11T09:03:37.125739+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "d3372f06690247b1aaa05790fd0def1a",
+        "ticker": "455900",
+        "name": "엔젤로보틱스",
+        "first_detected_at": {
+          "__datetime__": "2026-12-11T09:03:37.125739+09:00"
+        },
+        "first_threshold": 21900.0,
+        "first_price": 23150.0,
+        "first_atr": 1318.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "추격 구간(+0.95N) - 매수 대상 제외",
+        "outcome_at": {
+          "__datetime__": "2026-12-11T09:03:37.125739+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "c98385ab892c44988e06501c46f50da1",
   "deliver_cursor": "9548a10987924c77b3eecda068cfdf92",
   "excluded_events": [
     {
