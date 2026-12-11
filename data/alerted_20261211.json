@@ -1,0 +1,35 @@
+{
+  "date": "20261211",
+  "alerted": {
+    "123410": {
+      "time": "09:03",
+      "name": "코리아에프티",
+      "sector": "운송장비·부품",
+      "market": "KOSDAQ",
+      "price": 5820.0,
+      "high20": 5720.0,
+      "atr20": 213.0,
+      "gap_atr": 0.469,
+      "unit_shares": 2347,
+      "value_avg_20": 639680528.0,
+      "value_avg_5": 1975127682.0,
+      "vol_active_days": 2,
+      "status": "진입가능"
+    },
+    "455900": {
+      "time": "09:03",
+      "name": "엔젤로보틱스",
+      "sector": "기계·장비",
+      "market": "KOSDAQ",
+      "price": 23150.0,
+      "high20": 21900.0,
+      "atr20": 1318.0,
+      "gap_atr": 0.948,
+      "unit_shares": 379,
+      "value_avg_20": 688359788.0,
+      "value_avg_5": 988164396.0,
+      "vol_active_days": 3,
+      "status": "추격금지"
+    }
+  }
+}
