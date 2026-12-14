@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "112f8699b8b140c6bdd6e3ff4b60bcba",
-      "operation": "_set_outcome",
-      "args": [
-        "488280",
-        "상한제한",
-        "우선순위 밀림(오늘 남은 신규매수 자리 0건 소진)",
-        {
-          "__datetime__": "2026-12-14T14:14:32.684012+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "8211e5d846ad436193dab742399f9017",
       "operation": "_set_outcome",
       "args": [
@@ -36,70 +19,9 @@
       }
     }
   ],
-  "plans": [
-    {
-      "id": "6d8d60b2c24e4294b3892e5156e22d72",
-      "owner": "49218983820:1",
-      "events": [
-        "112f8699b8b140c6bdd6e3ff4b60bcba"
-      ],
-      "record": {
-        "account_type": "",
-        "account_key": "",
-        "order_side": "",
-        "order_qty": null,
-        "filled_qty": null,
-        "unverified_qty": null,
-        "execution_price": null,
-        "execution_state": "",
-        "execution_checked_at": null,
-        "event_id": "2c04d22c66de45979d4fb5d235d627b2",
-        "order_no": "",
-        "order_day": null,
-        "key": "4360fc3e-53fc-812f-b8c8-d9ab80adc6b4",
-        "page_id": "4360fc3e-53fc-812f-b8c8-d9ab80adc6b4",
-        "name": "에스투더블유",
-        "ticker": "488280",
-        "first_detected_at": {
-          "__datetime__": "2026-12-14T13:53:00+09:00"
-        },
-        "first_threshold": 17870.0,
-        "first_price": 18600.0,
-        "first_atr": 1489.0,
-        "status": "추적중",
-        "closed_reason": "",
-        "closed_at": null,
-        "outcome": "상한제한",
-        "outcome_reason": "우선순위 밀림(오늘 남은 신규매수 자리 0건 소진)",
-        "outcome_at": {
-          "__datetime__": "2026-12-14T14:14:32.684012+09:00"
-        },
-        "latest_close": null,
-        "latest_date": null,
-        "latest_atr": null,
-        "latest_line": null,
-        "change_pct": null,
-        "atr_mult": null,
-        "dist_to_line": null,
-        "dist_to_line_atr": null,
-        "level_state": "",
-        "new_breakout": "",
-        "refresh_state": "",
-        "refresh_note": "",
-        "user_memo": ""
-      },
-      "page_id": "4360fc3e-53fc-812f-b8c8-d9ab80adc6b4",
-      "fields": {
-        "outcome_reason": "우선순위 밀림(오늘 남은 신규매수 자리 0건 소진)",
-        "outcome_at": {
-          "__datetime__": "2026-12-14T14:14:32.684012+09:00"
-        }
-      },
-      "state": "queued"
-    }
-  ],
+  "plans": [],
   "prepare_cursor": "112f8699b8b140c6bdd6e3ff4b60bcba",
-  "deliver_cursor": "1e97645b0cc74aa0a6a5eebf1208848b",
+  "deliver_cursor": "6d8d60b2c24e4294b3892e5156e22d72",
   "excluded_events": [
     {
       "event": {
