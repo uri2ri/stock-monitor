@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "6ca47596f39f418faddfede0dbb3a6a9",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "010660",
-          "name": "화천기계",
-          "high20": 4080.0,
-          "price": 4085.0,
-          "atr20": 171.0
-        },
-        {
-          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "c457423e17fc4fd89caad97b55100b6b",
       "operation": "record_breakout",
       "args": [
@@ -53,23 +36,6 @@
       }
     },
     {
-      "id": "1d358263a31f4eb2a8d502df8d425ca7",
-      "operation": "_set_outcome",
-      "args": [
-        "010660",
-        "미주문",
-        "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
-        {
-          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "a0fcd96153b34e37b117ef3e5633b4da",
       "operation": "_set_outcome",
       "args": [
@@ -88,50 +54,6 @@
     }
   ],
   "plans": [
-    {
-      "id": "f2e5981083694f859981728a0b352760",
-      "owner": "49186857911:1",
-      "events": [
-        "6ca47596f39f418faddfede0dbb3a6a9",
-        "1d358263a31f4eb2a8d502df8d425ca7"
-      ],
-      "record": {
-        "event_id": "6ca47596f39f418faddfede0dbb3a6a9",
-        "ticker": "010660",
-        "name": "화천기계",
-        "first_detected_at": {
-          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
-        },
-        "first_threshold": 4080.0,
-        "first_price": 4085.0,
-        "first_atr": 171.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "6ca47596f39f418faddfede0dbb3a6a9",
-        "ticker": "010660",
-        "name": "화천기계",
-        "first_detected_at": {
-          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
-        },
-        "first_threshold": 4080.0,
-        "first_price": 4085.0,
-        "first_atr": 171.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
-        }
-      },
-      "state": "creating"
-    },
     {
       "id": "6f458b4cc5844c1f8344b65bafc26dea",
       "owner": "49186857911:1",
@@ -174,7 +96,7 @@
           "__datetime__": "2026-12-14T09:43:43.565288+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "a839c3e5851842fd8b47eb80318ceab8",
@@ -240,7 +162,7 @@
     }
   ],
   "prepare_cursor": "f3826476ccc0460abed80c9be61877ce",
-  "deliver_cursor": "f2e5981083694f859981728a0b352760",
+  "deliver_cursor": "6f458b4cc5844c1f8344b65bafc26dea",
   "excluded_events": [
     {
       "event": {
