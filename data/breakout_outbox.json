@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "45d5c8ff8276430fbfeccd89cb8b513a",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "358570",
-          "name": "지아이이노베이션",
-          "high20": 10600.0,
-          "price": 10980.0,
-          "atr20": 834.0
-        },
-        {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "9bed0258c84d4d52b9aca21480a08eca",
       "operation": "record_breakout",
       "args": [
@@ -344,41 +327,6 @@
   ],
   "plans": [
     {
-      "id": "a43076cd3e664be8b3ed9cd555333aa6",
-      "owner": "49215376038:1",
-      "events": [
-        "45d5c8ff8276430fbfeccd89cb8b513a"
-      ],
-      "record": {
-        "event_id": "45d5c8ff8276430fbfeccd89cb8b513a",
-        "ticker": "358570",
-        "name": "지아이이노베이션",
-        "first_detected_at": {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        },
-        "first_threshold": 10600.0,
-        "first_price": 10980.0,
-        "first_atr": 834.0,
-        "status": "추적중",
-        "outcome": ""
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "45d5c8ff8276430fbfeccd89cb8b513a",
-        "ticker": "358570",
-        "name": "지아이이노베이션",
-        "first_detected_at": {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        },
-        "first_threshold": 10600.0,
-        "first_price": 10980.0,
-        "first_atr": 834.0,
-        "status": "추적중",
-        "outcome": ""
-      },
-      "state": "creating"
-    },
-    {
       "id": "11058d1d99cf40a992b349788986cef2",
       "owner": "49215376038:1",
       "events": [
@@ -411,7 +359,7 @@
         "status": "추적중",
         "outcome": ""
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "eaec906e6c184fc1b08f162a839c2afa",
@@ -1416,7 +1364,7 @@
     }
   ],
   "prepare_cursor": "851fbebe877e45c7af61099899399500",
-  "deliver_cursor": "a43076cd3e664be8b3ed9cd555333aa6",
+  "deliver_cursor": "11058d1d99cf40a992b349788986cef2",
   "excluded_events": [
     {
       "event": {
