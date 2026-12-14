@@ -1,90 +1,9 @@
 {
   "version": 1,
-  "events": [
-    {
-      "id": "3539a57285a14b2daed85716710f0ce7",
-      "operation": "_set_outcome",
-      "args": [
-        "092200",
-        "미주문",
-        "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
-        {
-          "__datetime__": "2026-12-14T11:53:45.704202+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    }
-  ],
-  "plans": [
-    {
-      "id": "57700680b962476b8be4c888c36a53b6",
-      "owner": "49201443657:1",
-      "events": [
-        "3539a57285a14b2daed85716710f0ce7"
-      ],
-      "record": {
-        "account_type": "",
-        "account_key": "",
-        "order_side": "",
-        "order_qty": null,
-        "filled_qty": null,
-        "unverified_qty": null,
-        "execution_price": null,
-        "execution_state": "",
-        "execution_checked_at": null,
-        "event_id": "909014e7b2be4ae7a0806a0ef2f450ce",
-        "order_no": "",
-        "order_day": null,
-        "key": "42a0fc3e-53fc-817e-82c0-df336a041503",
-        "page_id": "42a0fc3e-53fc-817e-82c0-df336a041503",
-        "name": "디아이씨",
-        "ticker": "092200",
-        "first_detected_at": {
-          "__datetime__": "2026-12-02T09:03:00+09:00"
-        },
-        "first_threshold": 4785.0,
-        "first_price": 4835.0,
-        "first_atr": 300.0,
-        "status": "추적중",
-        "closed_reason": "",
-        "closed_at": null,
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-14T11:53:45.704202+09:00"
-        },
-        "latest_close": 6110.0,
-        "latest_date": {
-          "__date__": "2026-12-10"
-        },
-        "latest_atr": 382.0,
-        "latest_line": 6210.0,
-        "change_pct": 27.69,
-        "atr_mult": 4.42,
-        "dist_to_line": 100.0,
-        "dist_to_line_atr": 0.26,
-        "level_state": "최초선위",
-        "new_breakout": "미해당",
-        "refresh_state": "갱신됨",
-        "refresh_note": "",
-        "user_memo": ""
-      },
-      "page_id": "42a0fc3e-53fc-817e-82c0-df336a041503",
-      "fields": {
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-14T11:53:45.704202+09:00"
-        }
-      },
-      "state": "queued"
-    }
-  ],
+  "events": [],
+  "plans": [],
   "prepare_cursor": "ad7daeed60304e609127f72226a576f9",
-  "deliver_cursor": "69dcf0a976064a17992ffa5b1ae831e2",
+  "deliver_cursor": "57700680b962476b8be4c888c36a53b6",
   "excluded_events": [
     {
       "event": {
