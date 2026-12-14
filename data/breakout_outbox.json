@@ -1,8 +1,401 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "b74261147d3443a09e9f6194c278b75b",
+  "events": [
+    {
+      "id": "e19f69cf07c041d9ab61065009e80753",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "058850",
+          "name": "KTcs",
+          "high20": 2520.0,
+          "price": 2525.0,
+          "atr20": 69.0
+        },
+        {
+          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "c9412632d2cd4784a8a21b14d0ccb860",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "145020",
+          "name": "휴젤",
+          "high20": 217000.0,
+          "price": 218000.0,
+          "atr20": 9178.0
+        },
+        {
+          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "6ca47596f39f418faddfede0dbb3a6a9",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "010660",
+          "name": "화천기계",
+          "high20": 4080.0,
+          "price": 4085.0,
+          "atr20": 171.0
+        },
+        {
+          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "c457423e17fc4fd89caad97b55100b6b",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "052020",
+          "name": "에스티큐브",
+          "high20": 7870.0,
+          "price": 7890.0,
+          "atr20": 488.0
+        },
+        {
+          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "8b086f5a9a724c08b94a294e730213f3",
+      "operation": "_set_outcome",
+      "args": [
+        "058850",
+        "미주문",
+        "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
+        {
+          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "40a4d31fed734ee2848b2d565e0d7742",
+      "operation": "_set_outcome",
+      "args": [
+        "068270",
+        "미주문",
+        "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
+        {
+          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "56429bd3bdf14f6fb874dfdc0b7ab9a7",
+      "operation": "_set_outcome",
+      "args": [
+        "145020",
+        "미주문",
+        "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
+        {
+          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "1d358263a31f4eb2a8d502df8d425ca7",
+      "operation": "_set_outcome",
+      "args": [
+        "010660",
+        "미주문",
+        "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
+        {
+          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "a0fcd96153b34e37b117ef3e5633b4da",
+      "operation": "_set_outcome",
+      "args": [
+        "052020",
+        "미주문",
+        "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
+        {
+          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "3f78544ed10e4b76b84d7dbde942b6d6",
+      "owner": "49186857911:1",
+      "events": [
+        "e19f69cf07c041d9ab61065009e80753",
+        "8b086f5a9a724c08b94a294e730213f3"
+      ],
+      "record": {
+        "event_id": "e19f69cf07c041d9ab61065009e80753",
+        "ticker": "058850",
+        "name": "KTcs",
+        "first_detected_at": {
+          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
+        },
+        "first_threshold": 2520.0,
+        "first_price": 2525.0,
+        "first_atr": 69.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "e19f69cf07c041d9ab61065009e80753",
+        "ticker": "058850",
+        "name": "KTcs",
+        "first_detected_at": {
+          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
+        },
+        "first_threshold": 2520.0,
+        "first_price": 2525.0,
+        "first_atr": 69.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "41edd95f753d491db360272b3fe04fe9",
+      "owner": "49186857911:1",
+      "events": [
+        "c9412632d2cd4784a8a21b14d0ccb860",
+        "56429bd3bdf14f6fb874dfdc0b7ab9a7"
+      ],
+      "record": {
+        "event_id": "c9412632d2cd4784a8a21b14d0ccb860",
+        "ticker": "145020",
+        "name": "휴젤",
+        "first_detected_at": {
+          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
+        },
+        "first_threshold": 217000.0,
+        "first_price": 218000.0,
+        "first_atr": 9178.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "c9412632d2cd4784a8a21b14d0ccb860",
+        "ticker": "145020",
+        "name": "휴젤",
+        "first_detected_at": {
+          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
+        },
+        "first_threshold": 217000.0,
+        "first_price": 218000.0,
+        "first_atr": 9178.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "f2e5981083694f859981728a0b352760",
+      "owner": "49186857911:1",
+      "events": [
+        "6ca47596f39f418faddfede0dbb3a6a9",
+        "1d358263a31f4eb2a8d502df8d425ca7"
+      ],
+      "record": {
+        "event_id": "6ca47596f39f418faddfede0dbb3a6a9",
+        "ticker": "010660",
+        "name": "화천기계",
+        "first_detected_at": {
+          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
+        },
+        "first_threshold": 4080.0,
+        "first_price": 4085.0,
+        "first_atr": 171.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "6ca47596f39f418faddfede0dbb3a6a9",
+        "ticker": "010660",
+        "name": "화천기계",
+        "first_detected_at": {
+          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
+        },
+        "first_threshold": 4080.0,
+        "first_price": 4085.0,
+        "first_atr": 171.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "6f458b4cc5844c1f8344b65bafc26dea",
+      "owner": "49186857911:1",
+      "events": [
+        "c457423e17fc4fd89caad97b55100b6b",
+        "a0fcd96153b34e37b117ef3e5633b4da"
+      ],
+      "record": {
+        "event_id": "c457423e17fc4fd89caad97b55100b6b",
+        "ticker": "052020",
+        "name": "에스티큐브",
+        "first_detected_at": {
+          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
+        },
+        "first_threshold": 7870.0,
+        "first_price": 7890.0,
+        "first_atr": 488.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "c457423e17fc4fd89caad97b55100b6b",
+        "ticker": "052020",
+        "name": "에스티큐브",
+        "first_detected_at": {
+          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
+        },
+        "first_threshold": 7870.0,
+        "first_price": 7890.0,
+        "first_atr": 488.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "a839c3e5851842fd8b47eb80318ceab8",
+      "owner": "49186857911:1",
+      "events": [
+        "40a4d31fed734ee2848b2d565e0d7742"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "01a5813a8f8948fbafd5d96440984e83",
+        "order_no": "",
+        "order_day": null,
+        "key": "3fb0fc3e-53fc-8190-8250-c85b34f6b29c",
+        "page_id": "3fb0fc3e-53fc-8190-8250-c85b34f6b29c",
+        "name": "셀트리온",
+        "ticker": "068270",
+        "first_detected_at": {
+          "__datetime__": "2026-10-16T09:03:00+09:00"
+        },
+        "first_threshold": 186800.0,
+        "first_price": 188200.0,
+        "first_atr": 5161.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
+        },
+        "latest_close": 220500.0,
+        "latest_date": {
+          "__date__": "2026-12-10"
+        },
+        "latest_atr": 6803.0,
+        "latest_line": 223000.0,
+        "change_pct": 18.04,
+        "atr_mult": 6.53,
+        "dist_to_line": 2500.0,
+        "dist_to_line_atr": 0.37,
+        "level_state": "최초선위",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "3fb0fc3e-53fc-8190-8250-c85b34f6b29c",
+      "fields": {
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "f3826476ccc0460abed80c9be61877ce",
   "deliver_cursor": "796212f036014962a72293eafa339ea8",
   "excluded_events": [
     {
@@ -16762,6 +17155,27 @@
       },
       "reason": "held_without_active_track",
       "resolved_by": "49185746178:1"
+    },
+    {
+      "event": {
+        "id": "14b461572f894ca7b6f48947f89eab52",
+        "operation": "_set_outcome",
+        "args": [
+          "348340",
+          "미주문",
+          "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
+          {
+            "__datetime__": "2026-12-14T09:43:43.565288+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "49186857911:1"
     }
   ]
 }
