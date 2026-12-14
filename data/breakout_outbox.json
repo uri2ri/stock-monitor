@@ -1,90 +1,9 @@
 {
   "version": 1,
-  "events": [
-    {
-      "id": "ee7359fed34f486bb299804159739b73",
-      "operation": "_set_outcome",
-      "args": [
-        "310210",
-        "미주문",
-        "추격 구간(+0.53N) - 매수 대상 제외",
-        {
-          "__datetime__": "2026-12-14T09:23:42.808200+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    }
-  ],
-  "plans": [
-    {
-      "id": "5bf86e1ba1f4471496f77e422b14e907",
-      "owner": "49184640382:1",
-      "events": [
-        "ee7359fed34f486bb299804159739b73"
-      ],
-      "record": {
-        "account_type": "",
-        "account_key": "",
-        "order_side": "",
-        "order_qty": null,
-        "filled_qty": null,
-        "unverified_qty": null,
-        "execution_price": null,
-        "execution_state": "",
-        "execution_checked_at": null,
-        "event_id": "704b9b3a76874530b3508f43bc5a21ab",
-        "order_no": "",
-        "order_day": null,
-        "key": "4300fc3e-53fc-8136-8c71-fd5dbd1a1e92",
-        "page_id": "4300fc3e-53fc-8136-8c71-fd5dbd1a1e92",
-        "name": "보로노이",
-        "ticker": "310210",
-        "first_detected_at": {
-          "__datetime__": "2026-12-08T12:43:00+09:00"
-        },
-        "first_threshold": 165300.0,
-        "first_price": 166500.0,
-        "first_atr": 13791.0,
-        "status": "추적중",
-        "closed_reason": "",
-        "closed_at": null,
-        "outcome": "미주문",
-        "outcome_reason": "추격 구간(+0.53N) - 매수 대상 제외",
-        "outcome_at": {
-          "__datetime__": "2026-12-14T09:23:42.808200+09:00"
-        },
-        "latest_close": 174200.0,
-        "latest_date": {
-          "__date__": "2026-12-10"
-        },
-        "latest_atr": 13943.0,
-        "latest_line": 179000.0,
-        "change_pct": 5.38,
-        "atr_mult": 0.65,
-        "dist_to_line": 4800.0,
-        "dist_to_line_atr": 0.34,
-        "level_state": "최초선위",
-        "new_breakout": "미해당",
-        "refresh_state": "갱신됨",
-        "refresh_note": "",
-        "user_memo": ""
-      },
-      "page_id": "4300fc3e-53fc-8136-8c71-fd5dbd1a1e92",
-      "fields": {
-        "outcome_reason": "추격 구간(+0.53N) - 매수 대상 제외",
-        "outcome_at": {
-          "__datetime__": "2026-12-14T09:23:42.808200+09:00"
-        }
-      },
-      "state": "queued"
-    }
-  ],
+  "events": [],
+  "plans": [],
   "prepare_cursor": "6dffb8d379b8405f8ded43abf01525f3",
-  "deliver_cursor": "932957d53ef348868db3002bcdd895bf",
+  "deliver_cursor": "5bf86e1ba1f4471496f77e422b14e907",
   "excluded_events": [
     {
       "event": {
