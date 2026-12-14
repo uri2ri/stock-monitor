@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "2c04d22c66de45979d4fb5d235d627b2",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "488280",
-          "name": "에스투더블유",
-          "high20": 17870.0,
-          "price": 18600.0,
-          "atr20": 1489.0
-        },
-        {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "45b9adfc77184b14a9a58c543f3a6f0e",
       "operation": "record_breakout",
       "args": [
@@ -565,41 +548,6 @@
   ],
   "plans": [
     {
-      "id": "6d69ae2ba3644c4fa1813e615264a672",
-      "owner": "49215376038:1",
-      "events": [
-        "2c04d22c66de45979d4fb5d235d627b2"
-      ],
-      "record": {
-        "event_id": "2c04d22c66de45979d4fb5d235d627b2",
-        "ticker": "488280",
-        "name": "에스투더블유",
-        "first_detected_at": {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        },
-        "first_threshold": 17870.0,
-        "first_price": 18600.0,
-        "first_atr": 1489.0,
-        "status": "추적중",
-        "outcome": ""
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "2c04d22c66de45979d4fb5d235d627b2",
-        "ticker": "488280",
-        "name": "에스투더블유",
-        "first_detected_at": {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        },
-        "first_threshold": 17870.0,
-        "first_price": 18600.0,
-        "first_atr": 1489.0,
-        "status": "추적중",
-        "outcome": ""
-      },
-      "state": "creating"
-    },
-    {
       "id": "6ae4e8dbb6b741aab3c5ff9f871494a6",
       "owner": "49215376038:1",
       "events": [
@@ -632,7 +580,7 @@
         "status": "추적중",
         "outcome": ""
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "204ab0cceb584189b727459af8418dad",
@@ -1962,7 +1910,7 @@
     }
   ],
   "prepare_cursor": "851fbebe877e45c7af61099899399500",
-  "deliver_cursor": "6d69ae2ba3644c4fa1813e615264a672",
+  "deliver_cursor": "6ae4e8dbb6b741aab3c5ff9f871494a6",
   "excluded_events": [
     {
       "event": {
