@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "45b9adfc77184b14a9a58c543f3a6f0e",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "295310",
-          "name": "에이치브이엠",
-          "high20": 69900.0,
-          "price": 72200.0,
-          "atr20": 5795.0
-        },
-        {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "bcf338cf465f43399215742d51725349",
       "operation": "record_breakout",
       "args": [
@@ -548,41 +531,6 @@
   ],
   "plans": [
     {
-      "id": "6ae4e8dbb6b741aab3c5ff9f871494a6",
-      "owner": "49215376038:1",
-      "events": [
-        "45b9adfc77184b14a9a58c543f3a6f0e"
-      ],
-      "record": {
-        "event_id": "45b9adfc77184b14a9a58c543f3a6f0e",
-        "ticker": "295310",
-        "name": "에이치브이엠",
-        "first_detected_at": {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        },
-        "first_threshold": 69900.0,
-        "first_price": 72200.0,
-        "first_atr": 5795.0,
-        "status": "추적중",
-        "outcome": ""
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "45b9adfc77184b14a9a58c543f3a6f0e",
-        "ticker": "295310",
-        "name": "에이치브이엠",
-        "first_detected_at": {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        },
-        "first_threshold": 69900.0,
-        "first_price": 72200.0,
-        "first_atr": 5795.0,
-        "status": "추적중",
-        "outcome": ""
-      },
-      "state": "creating"
-    },
-    {
       "id": "204ab0cceb584189b727459af8418dad",
       "owner": "49215376038:1",
       "events": [
@@ -624,7 +572,7 @@
           "__datetime__": "2026-12-14T13:53:40.251168+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "e02ebfd555b44104a1148beb4a946313",
@@ -1910,7 +1858,7 @@
     }
   ],
   "prepare_cursor": "851fbebe877e45c7af61099899399500",
-  "deliver_cursor": "6ae4e8dbb6b741aab3c5ff9f871494a6",
+  "deliver_cursor": "204ab0cceb584189b727459af8418dad",
   "excluded_events": [
     {
       "event": {
