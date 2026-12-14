@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "bcf338cf465f43399215742d51725349",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "483650",
-          "name": "달바글로벌",
-          "high20": 146200.0,
-          "price": 150700.0,
-          "atr20": 8843.0
-        },
-        {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "5ffa8d4aa17f46428caaade554497244",
       "operation": "record_breakout",
       "args": [
@@ -195,23 +178,6 @@
         "039830",
         "미주문",
         "추격 구간(+3.66N) - 매수 대상 제외",
-        {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
-      "id": "23556203b9704b47bd1043e777824e02",
-      "operation": "_set_outcome",
-      "args": [
-        "483650",
-        "미주문",
-        "추격 구간(+0.51N) - 매수 대상 제외",
         {
           "__datetime__": "2026-12-14T13:53:40.251168+09:00"
         }
@@ -531,50 +497,6 @@
   ],
   "plans": [
     {
-      "id": "204ab0cceb584189b727459af8418dad",
-      "owner": "49215376038:1",
-      "events": [
-        "bcf338cf465f43399215742d51725349",
-        "23556203b9704b47bd1043e777824e02"
-      ],
-      "record": {
-        "event_id": "bcf338cf465f43399215742d51725349",
-        "ticker": "483650",
-        "name": "달바글로벌",
-        "first_detected_at": {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        },
-        "first_threshold": 146200.0,
-        "first_price": 150700.0,
-        "first_atr": 8843.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "추격 구간(+0.51N) - 매수 대상 제외",
-        "outcome_at": {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "bcf338cf465f43399215742d51725349",
-        "ticker": "483650",
-        "name": "달바글로벌",
-        "first_detected_at": {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        },
-        "first_threshold": 146200.0,
-        "first_price": 150700.0,
-        "first_atr": 8843.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "추격 구간(+0.51N) - 매수 대상 제외",
-        "outcome_at": {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        }
-      },
-      "state": "creating"
-    },
-    {
       "id": "e02ebfd555b44104a1148beb4a946313",
       "owner": "49215376038:1",
       "events": [
@@ -616,7 +538,7 @@
           "__datetime__": "2026-12-14T13:53:40.251168+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "b7649f018ea64f84bca17bf0e0e6f12f",
@@ -1858,7 +1780,7 @@
     }
   ],
   "prepare_cursor": "851fbebe877e45c7af61099899399500",
-  "deliver_cursor": "204ab0cceb584189b727459af8418dad",
+  "deliver_cursor": "e02ebfd555b44104a1148beb4a946313",
   "excluded_events": [
     {
       "event": {
