@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "a528dd08d619436189724c37147e4b0d",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "044820",
-          "name": "코스맥스비티아이",
-          "high20": 28800.0,
-          "price": 29000.0,
-          "atr20": 1519.0
-        },
-        {
-          "__datetime__": "2026-12-14T09:03:43.573393+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "db7f49e5b3494e04851c1bc67f2f69d4",
       "operation": "record_breakout",
       "args": [
@@ -172,23 +155,6 @@
       }
     },
     {
-      "id": "3a38054aac6c48f8a2e2bf9e899df41a",
-      "operation": "_set_outcome",
-      "args": [
-        "044820",
-        "미주문",
-        "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
-        {
-          "__datetime__": "2026-12-14T09:03:43.573393+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "0f3c5e42eec54a8a8810904735d820c3",
       "operation": "_set_outcome",
       "args": [
@@ -224,50 +190,6 @@
     }
   ],
   "plans": [
-    {
-      "id": "56068d3733644dbfb64a5c1950dd0bf7",
-      "owner": "49182423932:1",
-      "events": [
-        "a528dd08d619436189724c37147e4b0d",
-        "3a38054aac6c48f8a2e2bf9e899df41a"
-      ],
-      "record": {
-        "event_id": "a528dd08d619436189724c37147e4b0d",
-        "ticker": "044820",
-        "name": "코스맥스비티아이",
-        "first_detected_at": {
-          "__datetime__": "2026-12-14T09:03:43.573393+09:00"
-        },
-        "first_threshold": 28800.0,
-        "first_price": 29000.0,
-        "first_atr": 1519.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-14T09:03:43.573393+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "a528dd08d619436189724c37147e4b0d",
-        "ticker": "044820",
-        "name": "코스맥스비티아이",
-        "first_detected_at": {
-          "__datetime__": "2026-12-14T09:03:43.573393+09:00"
-        },
-        "first_threshold": 28800.0,
-        "first_price": 29000.0,
-        "first_atr": 1519.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-14T09:03:43.573393+09:00"
-        }
-      },
-      "state": "creating"
-    },
     {
       "id": "bb25eb1ffa42432b89afc8d26c999b44",
       "owner": "49182423932:1",
@@ -310,7 +232,7 @@
           "__datetime__": "2026-12-14T09:03:43.573393+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "78f2dcd39f24495fa61b5429ddc6d909",
@@ -862,7 +784,7 @@
     }
   ],
   "prepare_cursor": "a48e972959f146b395aea60aa4da5496",
-  "deliver_cursor": "56068d3733644dbfb64a5c1950dd0bf7",
+  "deliver_cursor": "bb25eb1ffa42432b89afc8d26c999b44",
   "excluded_events": [
     {
       "event": {
