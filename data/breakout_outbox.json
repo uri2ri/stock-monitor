@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "f88acb59362d469589fc8b304c820924",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "259960",
-          "name": "크래프톤",
-          "high20": 203500.0,
-          "price": 204000.0,
-          "atr20": 7269.0
-        },
-        {
-          "__datetime__": "2026-12-14T09:03:43.573393+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "8b894f375be549848fafc4035703341d",
       "operation": "record_breakout",
       "args": [
@@ -189,23 +172,6 @@
       }
     },
     {
-      "id": "da4de6dd5c3249dc91a8d5a25c8ae0c2",
-      "operation": "_set_outcome",
-      "args": [
-        "259960",
-        "미주문",
-        "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
-        {
-          "__datetime__": "2026-12-14T09:03:43.573393+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "2a32f3b0e0124f8d8cc71cadfdd8141d",
       "operation": "_set_outcome",
       "args": [
@@ -327,50 +293,6 @@
   ],
   "plans": [
     {
-      "id": "c9a14818610546f78ab1b08d7bfa3b9d",
-      "owner": "49182423932:1",
-      "events": [
-        "f88acb59362d469589fc8b304c820924",
-        "da4de6dd5c3249dc91a8d5a25c8ae0c2"
-      ],
-      "record": {
-        "event_id": "f88acb59362d469589fc8b304c820924",
-        "ticker": "259960",
-        "name": "크래프톤",
-        "first_detected_at": {
-          "__datetime__": "2026-12-14T09:03:43.573393+09:00"
-        },
-        "first_threshold": 203500.0,
-        "first_price": 204000.0,
-        "first_atr": 7269.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-14T09:03:43.573393+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "f88acb59362d469589fc8b304c820924",
-        "ticker": "259960",
-        "name": "크래프톤",
-        "first_detected_at": {
-          "__datetime__": "2026-12-14T09:03:43.573393+09:00"
-        },
-        "first_threshold": 203500.0,
-        "first_price": 204000.0,
-        "first_atr": 7269.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-14T09:03:43.573393+09:00"
-        }
-      },
-      "state": "creating"
-    },
-    {
       "id": "d8268125d09a40f59b2c5bc72ba5a967",
       "owner": "49182423932:1",
       "events": [
@@ -412,7 +334,7 @@
           "__datetime__": "2026-12-14T09:03:43.573393+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "59e4dbd4f21d40bab5a50546fa87667c",
@@ -1096,7 +1018,7 @@
     }
   ],
   "prepare_cursor": "a48e972959f146b395aea60aa4da5496",
-  "deliver_cursor": "c9a14818610546f78ab1b08d7bfa3b9d",
+  "deliver_cursor": "d8268125d09a40f59b2c5bc72ba5a967",
   "excluded_events": [
     {
       "event": {
