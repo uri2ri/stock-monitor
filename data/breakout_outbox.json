@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "5ffa8d4aa17f46428caaade554497244",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "170790",
-          "name": "파이오링크",
-          "high20": 21000.0,
-          "price": 24700.0,
-          "atr20": 1189.0
-        },
-        {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "c89f2f545f5940bb9bd101ee94692136",
       "operation": "record_breakout",
       "args": [
@@ -178,23 +161,6 @@
         "039830",
         "미주문",
         "추격 구간(+3.66N) - 매수 대상 제외",
-        {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
-      "id": "5594d9cea3924d9089b688844cefa653",
-      "operation": "_set_outcome",
-      "args": [
-        "170790",
-        "미주문",
-        "추격 구간(+3.11N) - 매수 대상 제외",
         {
           "__datetime__": "2026-12-14T13:53:40.251168+09:00"
         }
@@ -497,50 +463,6 @@
   ],
   "plans": [
     {
-      "id": "e02ebfd555b44104a1148beb4a946313",
-      "owner": "49215376038:1",
-      "events": [
-        "5ffa8d4aa17f46428caaade554497244",
-        "5594d9cea3924d9089b688844cefa653"
-      ],
-      "record": {
-        "event_id": "5ffa8d4aa17f46428caaade554497244",
-        "ticker": "170790",
-        "name": "파이오링크",
-        "first_detected_at": {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        },
-        "first_threshold": 21000.0,
-        "first_price": 24700.0,
-        "first_atr": 1189.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "추격 구간(+3.11N) - 매수 대상 제외",
-        "outcome_at": {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "5ffa8d4aa17f46428caaade554497244",
-        "ticker": "170790",
-        "name": "파이오링크",
-        "first_detected_at": {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        },
-        "first_threshold": 21000.0,
-        "first_price": 24700.0,
-        "first_atr": 1189.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "추격 구간(+3.11N) - 매수 대상 제외",
-        "outcome_at": {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        }
-      },
-      "state": "creating"
-    },
-    {
       "id": "b7649f018ea64f84bca17bf0e0e6f12f",
       "owner": "49215376038:1",
       "events": [
@@ -582,7 +504,7 @@
           "__datetime__": "2026-12-14T13:53:40.251168+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "096d7ee954e447f7a05acaa0fafab3d6",
@@ -1780,7 +1702,7 @@
     }
   ],
   "prepare_cursor": "851fbebe877e45c7af61099899399500",
-  "deliver_cursor": "e02ebfd555b44104a1148beb4a946313",
+  "deliver_cursor": "b7649f018ea64f84bca17bf0e0e6f12f",
   "excluded_events": [
     {
       "event": {
