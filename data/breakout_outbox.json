@@ -1,8 +1,89 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "d5d578b4a15c4c4e921b8cb7396e866e",
+  "events": [
+    {
+      "id": "2972f17f9e524513b3010fc2f33318ff",
+      "operation": "_set_outcome",
+      "args": [
+        "321820",
+        "미주문",
+        "유동성 미달(20일 4.2억 < 5억)",
+        {
+          "__datetime__": "2026-12-14T14:44:32.930786+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "f8cd4d5246b54a7f8a08878f973a9e5b",
+      "owner": "49221512156:1",
+      "events": [
+        "2972f17f9e524513b3010fc2f33318ff"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "d02b11c822ea4dd8bd3cffa44ef4e9c0",
+        "order_no": "",
+        "order_day": null,
+        "key": "4310fc3e-53fc-8130-9404-d0e3a720815e",
+        "page_id": "4310fc3e-53fc-8130-9404-d0e3a720815e",
+        "name": "아티스트컴퍼니",
+        "ticker": "321820",
+        "first_detected_at": {
+          "__datetime__": "2026-12-09T11:33:00+09:00"
+        },
+        "first_threshold": 4310.0,
+        "first_price": 4315.0,
+        "first_atr": 367.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "유동성 미달(20일 4.2억 < 5억)",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:44:32.930786+09:00"
+        },
+        "latest_close": 4200.0,
+        "latest_date": {
+          "__date__": "2026-12-11"
+        },
+        "latest_atr": 348.0,
+        "latest_line": 4425.0,
+        "change_pct": -2.55,
+        "atr_mult": -0.3,
+        "dist_to_line": 225.0,
+        "dist_to_line_atr": 0.65,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4310fc3e-53fc-8130-9404-d0e3a720815e",
+      "fields": {
+        "outcome_reason": "유동성 미달(20일 4.2억 < 5억)",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:44:32.930786+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "0cf87dce475b49988d2904bdeb6d8beb",
   "deliver_cursor": "52296ad2136f484dab7fe342249adc86",
   "excluded_events": [
     {
@@ -17350,6 +17431,27 @@
       },
       "reason": "held_without_active_track",
       "resolved_by": "49220249335:1"
+    },
+    {
+      "event": {
+        "id": "dad2b14772a14f8fa0deac0ff03daf83",
+        "operation": "_set_outcome",
+        "args": [
+          "348340",
+          "미주문",
+          "이미 자동 보유 중 - 신규매수 대상 아님",
+          {
+            "__datetime__": "2026-12-14T14:44:34.448264+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "49221512156:1"
     }
   ]
 }
