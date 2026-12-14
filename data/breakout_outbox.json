@@ -1,8 +1,89 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "f3826476ccc0460abed80c9be61877ce",
+  "events": [
+    {
+      "id": "41c50d4465984fba900dcb66ee58046c",
+      "operation": "_set_outcome",
+      "args": [
+        "099320",
+        "미주문",
+        "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
+        {
+          "__datetime__": "2026-12-14T09:53:41.700694+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "64aa4b40fb6341208fea1e93dea8d988",
+      "owner": "49187946025:1",
+      "events": [
+        "41c50d4465984fba900dcb66ee58046c"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "1436070634954d3b87dc5aa9c123cdf1",
+        "order_no": "",
+        "order_day": null,
+        "key": "3e90fc3e-53fc-814f-bea5-d2f35dcc2ca1",
+        "page_id": "3e90fc3e-53fc-814f-bea5-d2f35dcc2ca1",
+        "name": "쎄트렉아이",
+        "ticker": "099320",
+        "first_detected_at": {
+          "__datetime__": "2026-09-28T09:23:00+09:00"
+        },
+        "first_threshold": 80000.0,
+        "first_price": 80400.0,
+        "first_atr": 4724.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T09:53:41.700694+09:00"
+        },
+        "latest_close": 86300.0,
+        "latest_date": {
+          "__date__": "2026-12-10"
+        },
+        "latest_atr": 6063.0,
+        "latest_line": 89500.0,
+        "change_pct": 7.88,
+        "atr_mult": 1.33,
+        "dist_to_line": 3200.0,
+        "dist_to_line_atr": 0.53,
+        "level_state": "최초선위",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "3e90fc3e-53fc-814f-bea5-d2f35dcc2ca1",
+      "fields": {
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T09:53:41.700694+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "e3df3ae1b7014cf0ae3c5c8f72fdb0ac",
   "deliver_cursor": "a839c3e5851842fd8b47eb80318ceab8",
   "excluded_events": [
     {
@@ -16783,6 +16864,27 @@
       },
       "reason": "held_without_active_track",
       "resolved_by": "49186857911:1"
+    },
+    {
+      "event": {
+        "id": "9487ddfb0bda46be92481c9458937e66",
+        "operation": "_set_outcome",
+        "args": [
+          "348340",
+          "미주문",
+          "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
+          {
+            "__datetime__": "2026-12-14T09:53:41.700694+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "49187946025:1"
     }
   ]
 }
