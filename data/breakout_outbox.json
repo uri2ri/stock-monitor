@@ -136,6 +136,435 @@
         "order_day": null,
         "identity": null
       }
+    },
+    {
+      "id": "3db52fafd0dc41829ba01fd8a7e90b3a",
+      "operation": "_set_outcome",
+      "args": [
+        "307950",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-11 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-14T14:04:07.701816+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "f28c5f25140c487e81963c270a262f31",
+      "operation": "_set_outcome",
+      "args": [
+        "093050",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-11 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-14T14:04:07.716359+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "8253b0540a97470fbc254efed65cc75e",
+      "operation": "_set_outcome",
+      "args": [
+        "000640",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-11 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-14T14:04:07.731119+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "89a25c5eaf9b42758af557b2edc7be9a",
+      "operation": "_set_outcome",
+      "args": [
+        "068270",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-11 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-14T14:04:07.746090+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "d4636d53d9f64e5e83d46d4d64b21c49",
+      "operation": "_set_outcome",
+      "args": [
+        "207940",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-11 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-14T14:04:07.761822+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "1ba386e7308c454996ec5295b18c6b93",
+      "operation": "_set_outcome",
+      "args": [
+        "001060",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-11 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-14T14:04:07.776885+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "4e9dec05278842a5aea1492f08007cac",
+      "operation": "_set_outcome",
+      "args": [
+        "092200",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-11 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-14T14:04:07.791902+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "ec8b72cac39648428870806d228c0d76",
+      "operation": "_set_outcome",
+      "args": [
+        "192080",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-11 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-14T14:04:07.807042+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "01c7de41728948278e912cc68ce82a06",
+      "operation": "_set_outcome",
+      "args": [
+        "052020",
+        "미주문",
+        "주문 직전 재검증 - 추격범위 초과(+0.53N)",
+        {
+          "__datetime__": "2026-12-14T14:04:19.271238+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "8343be75256d420a9428ca03bb960c8b",
+      "operation": "_set_outcome",
+      "args": [
+        "145020",
+        "미주문",
+        "가격 상한 초과(상한 150,000원)",
+        {
+          "__datetime__": "2026-12-14T14:04:25.375961+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "be4ee9a5947e44d5921bfc7b7fe688e6",
+      "operation": "_set_outcome",
+      "args": [
+        "455900",
+        "미주문",
+        "주문 직전 재검증 - 돌파 유지 안 됨(최신가 21,650)",
+        {
+          "__datetime__": "2026-12-14T14:04:27.606669+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "64442ca2b8ef452397e0a40206a4d299",
+      "operation": "_set_outcome",
+      "args": [
+        "099320",
+        "미주문",
+        "주문 직전 재검증 - 추격범위 초과(+0.94N)",
+        {
+          "__datetime__": "2026-12-14T14:04:30.447773+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "db7b0298d8714419a9ade21c5031ff3b",
+      "operation": "_set_outcome",
+      "args": [
+        "093520",
+        "상한제한",
+        "우선순위 밀림(오늘 남은 신규매수 자리 3건 소진)",
+        {
+          "__datetime__": "2026-12-14T14:04:32.573104+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "ac36a89ee8334ba6aa1cb1f02c882b50",
+      "operation": "_set_outcome",
+      "args": [
+        "340570",
+        "상한제한",
+        "우선순위 밀림(오늘 남은 신규매수 자리 3건 소진)",
+        {
+          "__datetime__": "2026-12-14T14:04:32.837986+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "d52b484ff06a4e2aa727ea5e85a2b223",
+      "operation": "_set_outcome",
+      "args": [
+        "042510",
+        "상한제한",
+        "우선순위 밀림(오늘 남은 신규매수 자리 3건 소진)",
+        {
+          "__datetime__": "2026-12-14T14:04:33.086197+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "3d78341baea2444b8fb9fd5ac62323fb",
+      "operation": "_set_outcome",
+      "args": [
+        "092730",
+        "상한제한",
+        "우선순위 밀림(오늘 남은 신규매수 자리 3건 소진)",
+        {
+          "__datetime__": "2026-12-14T14:04:33.360462+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "8bf214b750e44ab5a39d20615fcc8fbd",
+      "operation": "_set_outcome",
+      "args": [
+        "298830",
+        "상한제한",
+        "우선순위 밀림(오늘 남은 신규매수 자리 3건 소진)",
+        {
+          "__datetime__": "2026-12-14T14:04:33.591915+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "7b58e23cdb554e1796f20aa94a000904",
+      "operation": "_set_outcome",
+      "args": [
+        "295310",
+        "상한제한",
+        "우선순위 밀림(오늘 남은 신규매수 자리 3건 소진)",
+        {
+          "__datetime__": "2026-12-14T14:04:33.878119+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "3492d16261c847d7b3967c59ef3215a3",
+      "operation": "_set_outcome",
+      "args": [
+        "494120",
+        "상한제한",
+        "우선순위 밀림(오늘 남은 신규매수 자리 3건 소진)",
+        {
+          "__datetime__": "2026-12-14T14:04:34.389875+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "40face5369d34c0690f3bdaf7f8a1b33",
+      "operation": "_set_outcome",
+      "args": [
+        "358570",
+        "상한제한",
+        "우선순위 밀림(오늘 남은 신규매수 자리 3건 소진)",
+        {
+          "__datetime__": "2026-12-14T14:04:34.626275+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "235e3a5bc6e2482fb8638735d04f1444",
+      "operation": "_set_outcome",
+      "args": [
+        "488280",
+        "상한제한",
+        "우선순위 밀림(오늘 남은 신규매수 자리 3건 소진)",
+        {
+          "__datetime__": "2026-12-14T14:04:34.860461+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "efb12d4800544cda8fff0ce3ae51db46",
+      "operation": "_set_outcome",
+      "args": [
+        "068760",
+        "주문접수",
+        "주문 접수(주문번호 0000031046)",
+        {
+          "__datetime__": "2026-12-14T14:04:42.478269+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "0000031046",
+        "order_day": {
+          "__date__": "2026-12-14"
+        },
+        "identity": {
+          "order_qty": 32,
+          "account_type": "모의",
+          "account_key": "6d7d913214d02dff419ffa80010651151472b3e69b46ae2c7db5d2d9507e3ed7",
+          "order_side": "매수"
+        }
+      }
+    },
+    {
+      "id": "8ad1471949884b2ba9a71bf61ecbd352",
+      "operation": "_set_outcome",
+      "args": [
+        "078160",
+        "주문접수",
+        "주문 접수(주문번호 0000031053)",
+        {
+          "__datetime__": "2026-12-14T14:04:48.500105+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "0000031053",
+        "order_day": {
+          "__date__": "2026-12-14"
+        },
+        "identity": {
+          "order_qty": 88,
+          "account_type": "모의",
+          "account_key": "6d7d913214d02dff419ffa80010651151472b3e69b46ae2c7db5d2d9507e3ed7",
+          "order_side": "매수"
+        }
+      }
+    },
+    {
+      "id": "fca0fc3d3975499fa4f0d5e46e1e66a2",
+      "operation": "_set_outcome",
+      "args": [
+        "123010",
+        "주문접수",
+        "주문 접수(주문번호 0000031057)",
+        {
+          "__datetime__": "2026-12-14T14:04:55.358302+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "0000031057",
+        "order_day": {
+          "__date__": "2026-12-14"
+        },
+        "identity": {
+          "order_qty": 112,
+          "account_type": "모의",
+          "account_key": "6d7d913214d02dff419ffa80010651151472b3e69b46ae2c7db5d2d9507e3ed7",
+          "order_side": "매수"
+        }
+      }
     }
   ],
   "plans": [
@@ -628,9 +1057,1029 @@
         }
       },
       "state": "queued"
+    },
+    {
+      "id": "0d7746147c434e5c98cab5b1fbdb73b3",
+      "owner": "49216536987:1",
+      "events": [
+        "01c7de41728948278e912cc68ce82a06"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "c457423e17fc4fd89caad97b55100b6b",
+        "order_no": "",
+        "order_day": null,
+        "key": "4360fc3e-53fc-815c-81ca-f377c7946b94",
+        "page_id": "4360fc3e-53fc-815c-81ca-f377c7946b94",
+        "name": "에스티큐브",
+        "ticker": "052020",
+        "first_detected_at": {
+          "__datetime__": "2026-12-14T09:43:00+09:00"
+        },
+        "first_threshold": 7870.0,
+        "first_price": 7890.0,
+        "first_atr": 488.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "주문 직전 재검증 - 추격범위 초과(+0.53N)",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:04:19.271238+09:00"
+        },
+        "latest_close": null,
+        "latest_date": null,
+        "latest_atr": null,
+        "latest_line": null,
+        "change_pct": null,
+        "atr_mult": null,
+        "dist_to_line": null,
+        "dist_to_line_atr": null,
+        "level_state": "확인불가",
+        "new_breakout": "확인불가",
+        "refresh_state": "갱신실패",
+        "refresh_note": "확정 종가 기준일/시각 검증 실패",
+        "user_memo": ""
+      },
+      "page_id": "4360fc3e-53fc-815c-81ca-f377c7946b94",
+      "fields": {
+        "outcome_reason": "주문 직전 재검증 - 추격범위 초과(+0.53N)",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:04:19.271238+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "b691d90baca048b3bcc19e23f1a11d19",
+      "owner": "49216536987:1",
+      "events": [
+        "8343be75256d420a9428ca03bb960c8b"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "c9412632d2cd4784a8a21b14d0ccb860",
+        "order_no": "",
+        "order_day": null,
+        "key": "4360fc3e-53fc-8151-bffd-eee9b799110a",
+        "page_id": "4360fc3e-53fc-8151-bffd-eee9b799110a",
+        "name": "휴젤",
+        "ticker": "145020",
+        "first_detected_at": {
+          "__datetime__": "2026-12-14T09:43:00+09:00"
+        },
+        "first_threshold": 217000.0,
+        "first_price": 218000.0,
+        "first_atr": 9178.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "가격 상한 초과(상한 150,000원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:04:25.375961+09:00"
+        },
+        "latest_close": null,
+        "latest_date": null,
+        "latest_atr": null,
+        "latest_line": null,
+        "change_pct": null,
+        "atr_mult": null,
+        "dist_to_line": null,
+        "dist_to_line_atr": null,
+        "level_state": "확인불가",
+        "new_breakout": "확인불가",
+        "refresh_state": "갱신실패",
+        "refresh_note": "확정 종가 기준일/시각 검증 실패",
+        "user_memo": ""
+      },
+      "page_id": "4360fc3e-53fc-8151-bffd-eee9b799110a",
+      "fields": {
+        "outcome_reason": "가격 상한 초과(상한 150,000원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:04:25.375961+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "c67c0334a9f246b8a96ee7f3a3386e27",
+      "owner": "49216536987:1",
+      "events": [
+        "be4ee9a5947e44d5921bfc7b7fe688e6"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "d3372f06690247b1aaa05790fd0def1a",
+        "order_no": "",
+        "order_day": null,
+        "key": "4330fc3e-53fc-81ad-8c3d-e96e2f993d66",
+        "page_id": "4330fc3e-53fc-81ad-8c3d-e96e2f993d66",
+        "name": "엔젤로보틱스",
+        "ticker": "455900",
+        "first_detected_at": {
+          "__datetime__": "2026-12-11T09:03:00+09:00"
+        },
+        "first_threshold": 21900.0,
+        "first_price": 23150.0,
+        "first_atr": 1318.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "주문 직전 재검증 - 돌파 유지 안 됨(최신가 21,650)",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:04:27.606669+09:00"
+        },
+        "latest_close": 21950.0,
+        "latest_date": {
+          "__date__": "2026-12-11"
+        },
+        "latest_atr": 1355.0,
+        "latest_line": 23400.0,
+        "change_pct": 0.23,
+        "atr_mult": 0.04,
+        "dist_to_line": 1450.0,
+        "dist_to_line_atr": 1.07,
+        "level_state": "최초선위",
+        "new_breakout": "해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4330fc3e-53fc-81ad-8c3d-e96e2f993d66",
+      "fields": {
+        "outcome_reason": "주문 직전 재검증 - 돌파 유지 안 됨(최신가 21,650)",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:04:27.606669+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "59f96d8a428c4f1a9c81c42a2a2afa3b",
+      "owner": "49216536987:1",
+      "events": [
+        "64442ca2b8ef452397e0a40206a4d299"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "1436070634954d3b87dc5aa9c123cdf1",
+        "order_no": "",
+        "order_day": null,
+        "key": "3e90fc3e-53fc-814f-bea5-d2f35dcc2ca1",
+        "page_id": "3e90fc3e-53fc-814f-bea5-d2f35dcc2ca1",
+        "name": "쎄트렉아이",
+        "ticker": "099320",
+        "first_detected_at": {
+          "__datetime__": "2026-09-28T09:23:00+09:00"
+        },
+        "first_threshold": 80000.0,
+        "first_price": 80400.0,
+        "first_atr": 4724.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "주문 직전 재검증 - 추격범위 초과(+0.94N)",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:04:30.447773+09:00"
+        },
+        "latest_close": 86300.0,
+        "latest_date": {
+          "__date__": "2026-12-10"
+        },
+        "latest_atr": 6063.0,
+        "latest_line": 89500.0,
+        "change_pct": 7.88,
+        "atr_mult": 1.33,
+        "dist_to_line": 3200.0,
+        "dist_to_line_atr": 0.53,
+        "level_state": "최초선위",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "3e90fc3e-53fc-814f-bea5-d2f35dcc2ca1",
+      "fields": {
+        "outcome_reason": "주문 직전 재검증 - 추격범위 초과(+0.94N)",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:04:30.447773+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "4e34c5e1347c42a7ad6a81616e671e84",
+      "owner": "49216536987:1",
+      "events": [
+        "db7b0298d8714419a9ade21c5031ff3b"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "4df54f2e184e4780ab5889903102eabf",
+        "order_no": "",
+        "order_day": null,
+        "key": "4330fc3e-53fc-8122-9d2b-f3df16d595b1",
+        "page_id": "4330fc3e-53fc-8122-9d2b-f3df16d595b1",
+        "name": "매커스",
+        "ticker": "093520",
+        "first_detected_at": {
+          "__datetime__": "2026-12-11T15:03:00+09:00"
+        },
+        "first_threshold": 30900.0,
+        "first_price": 31075.0,
+        "first_atr": 1569.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "상한제한",
+        "outcome_reason": "우선순위 밀림(오늘 남은 신규매수 자리 3건 소진)",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:04:32.573104+09:00"
+        },
+        "latest_close": 30800.0,
+        "latest_date": {
+          "__date__": "2026-12-11"
+        },
+        "latest_atr": 1566.0,
+        "latest_line": 31250.0,
+        "change_pct": -0.32,
+        "atr_mult": -0.06,
+        "dist_to_line": 450.0,
+        "dist_to_line_atr": 0.29,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4330fc3e-53fc-8122-9d2b-f3df16d595b1",
+      "fields": {
+        "outcome": "상한제한",
+        "outcome_reason": "우선순위 밀림(오늘 남은 신규매수 자리 3건 소진)",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:04:32.573104+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "83ac7873942a49f4a26ff3aebadd5af1",
+      "owner": "49216536987:1",
+      "events": [
+        "ac36a89ee8334ba6aa1cb1f02c882b50"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "b958b814e51d4e9eb87f8e242549dca4",
+        "order_no": "",
+        "order_day": null,
+        "key": "4320fc3e-53fc-81ef-a8de-d6ccd119da9c",
+        "page_id": "4320fc3e-53fc-81ef-a8de-d6ccd119da9c",
+        "name": "티앤엘",
+        "ticker": "340570",
+        "first_detected_at": {
+          "__datetime__": "2026-12-10T10:23:00+09:00"
+        },
+        "first_threshold": 29450.0,
+        "first_price": 29500.0,
+        "first_atr": 1481.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "상한제한",
+        "outcome_reason": "우선순위 밀림(오늘 남은 신규매수 자리 3건 소진)",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:04:32.837986+09:00"
+        },
+        "latest_close": 29100.0,
+        "latest_date": {
+          "__date__": "2026-12-11"
+        },
+        "latest_atr": 1427.0,
+        "latest_line": 29800.0,
+        "change_pct": -1.19,
+        "atr_mult": -0.24,
+        "dist_to_line": 700.0,
+        "dist_to_line_atr": 0.49,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4320fc3e-53fc-81ef-a8de-d6ccd119da9c",
+      "fields": {
+        "outcome": "상한제한",
+        "outcome_reason": "우선순위 밀림(오늘 남은 신규매수 자리 3건 소진)",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:04:32.837986+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "aee1034588514a3d8c3908d3f799e2eb",
+      "owner": "49216536987:1",
+      "events": [
+        "d52b484ff06a4e2aa727ea5e85a2b223"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "6162e12366e44f9d87321c54cb55cb8a",
+        "order_no": "",
+        "order_day": null,
+        "key": "4280fc3e-53fc-8106-b8d5-f8fec3caab88",
+        "page_id": "4280fc3e-53fc-8106-b8d5-f8fec3caab88",
+        "name": "라온시큐어",
+        "ticker": "042510",
+        "first_detected_at": {
+          "__datetime__": "2026-11-30T10:03:00+09:00"
+        },
+        "first_threshold": 20800.0,
+        "first_price": 21200.0,
+        "first_atr": 2013.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "상한제한",
+        "outcome_reason": "우선순위 밀림(오늘 남은 신규매수 자리 3건 소진)",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:04:33.086197+09:00"
+        },
+        "latest_close": 24500.0,
+        "latest_date": {
+          "__date__": "2026-12-11"
+        },
+        "latest_atr": 2637.0,
+        "latest_line": 26900.0,
+        "change_pct": 17.79,
+        "atr_mult": 1.84,
+        "dist_to_line": 2400.0,
+        "dist_to_line_atr": 0.91,
+        "level_state": "최초선위",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4280fc3e-53fc-8106-b8d5-f8fec3caab88",
+      "fields": {
+        "outcome": "상한제한",
+        "outcome_reason": "우선순위 밀림(오늘 남은 신규매수 자리 3건 소진)",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:04:33.086197+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "37977921b65d433fa1a64c2fe990b796",
+      "owner": "49216536987:1",
+      "events": [
+        "3d78341baea2444b8fb9fd5ac62323fb"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "080e94375f96486bad8653d9a1228b06",
+        "order_no": "",
+        "order_day": null,
+        "key": "40f0fc3e-53fc-81e7-aeb1-c30e02978e65",
+        "page_id": "40f0fc3e-53fc-81e7-aeb1-c30e02978e65",
+        "name": "네오팜",
+        "ticker": "092730",
+        "first_detected_at": {
+          "__datetime__": "2026-11-05T09:03:00+09:00"
+        },
+        "first_threshold": 24350.0,
+        "first_price": 24700.0,
+        "first_atr": 1171.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "상한제한",
+        "outcome_reason": "우선순위 밀림(오늘 남은 신규매수 자리 3건 소진)",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:04:33.360462+09:00"
+        },
+        "latest_close": 24100.0,
+        "latest_date": {
+          "__date__": "2026-12-11"
+        },
+        "latest_atr": 1037.0,
+        "latest_line": 24200.0,
+        "change_pct": -1.03,
+        "atr_mult": -0.21,
+        "dist_to_line": 100.0,
+        "dist_to_line_atr": 0.1,
+        "level_state": "최초선아래",
+        "new_breakout": "해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "40f0fc3e-53fc-81e7-aeb1-c30e02978e65",
+      "fields": {
+        "outcome": "상한제한",
+        "outcome_reason": "우선순위 밀림(오늘 남은 신규매수 자리 3건 소진)",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:04:33.360462+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "b9dacf4e644b4eb3b7279d63d0e8b241",
+      "owner": "49216536987:1",
+      "events": [
+        "8bf214b750e44ab5a39d20615fcc8fbd"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "a267bfa7b78e4121bde3769adf374933",
+        "order_no": "",
+        "order_day": null,
+        "key": "4360fc3e-53fc-8189-81a1-f394d369a155",
+        "page_id": "4360fc3e-53fc-8189-81a1-f394d369a155",
+        "name": "슈어소프트테크",
+        "ticker": "298830",
+        "first_detected_at": {
+          "__datetime__": "2026-12-14T13:53:00+09:00"
+        },
+        "first_threshold": 4670.0,
+        "first_price": 4760.0,
+        "first_atr": 233.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "상한제한",
+        "outcome_reason": "우선순위 밀림(오늘 남은 신규매수 자리 3건 소진)",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:04:33.591915+09:00"
+        },
+        "latest_close": null,
+        "latest_date": null,
+        "latest_atr": null,
+        "latest_line": null,
+        "change_pct": null,
+        "atr_mult": null,
+        "dist_to_line": null,
+        "dist_to_line_atr": null,
+        "level_state": "",
+        "new_breakout": "",
+        "refresh_state": "",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4360fc3e-53fc-8189-81a1-f394d369a155",
+      "fields": {
+        "outcome": "상한제한",
+        "outcome_reason": "우선순위 밀림(오늘 남은 신규매수 자리 3건 소진)",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:04:33.591915+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "d671ea528cbb4a7ba30bf4fd7a305362",
+      "owner": "49216536987:1",
+      "events": [
+        "7b58e23cdb554e1796f20aa94a000904"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "45b9adfc77184b14a9a58c543f3a6f0e",
+        "order_no": "",
+        "order_day": null,
+        "key": "4360fc3e-53fc-8128-918e-e4ea47069a1c",
+        "page_id": "4360fc3e-53fc-8128-918e-e4ea47069a1c",
+        "name": "에이치브이엠",
+        "ticker": "295310",
+        "first_detected_at": {
+          "__datetime__": "2026-12-14T13:53:00+09:00"
+        },
+        "first_threshold": 69900.0,
+        "first_price": 72200.0,
+        "first_atr": 5795.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "상한제한",
+        "outcome_reason": "우선순위 밀림(오늘 남은 신규매수 자리 3건 소진)",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:04:33.878119+09:00"
+        },
+        "latest_close": null,
+        "latest_date": null,
+        "latest_atr": null,
+        "latest_line": null,
+        "change_pct": null,
+        "atr_mult": null,
+        "dist_to_line": null,
+        "dist_to_line_atr": null,
+        "level_state": "",
+        "new_breakout": "",
+        "refresh_state": "",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4360fc3e-53fc-8128-918e-e4ea47069a1c",
+      "fields": {
+        "outcome": "상한제한",
+        "outcome_reason": "우선순위 밀림(오늘 남은 신규매수 자리 3건 소진)",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:04:33.878119+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "8e3381f5bf5c48809246b391841a0772",
+      "owner": "49216536987:1",
+      "events": [
+        "3492d16261c847d7b3967c59ef3215a3"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "df429d4747ae443c9f68630c5defa7b6",
+        "order_no": "",
+        "order_day": null,
+        "key": "3eb0fc3e-53fc-81da-8ebb-e4c5aa225280",
+        "page_id": "3eb0fc3e-53fc-81da-8ebb-e4c5aa225280",
+        "name": "큐리오시스",
+        "ticker": "494120",
+        "first_detected_at": {
+          "__datetime__": "2026-09-30T09:53:00+09:00"
+        },
+        "first_threshold": 9210.0,
+        "first_price": 9270.0,
+        "first_atr": 919.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "상한제한",
+        "outcome_reason": "우선순위 밀림(오늘 남은 신규매수 자리 3건 소진)",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:04:34.389875+09:00"
+        },
+        "latest_close": 16140.0,
+        "latest_date": {
+          "__date__": "2026-12-11"
+        },
+        "latest_atr": 1253.0,
+        "latest_line": 16640.0,
+        "change_pct": 75.24,
+        "atr_mult": 7.54,
+        "dist_to_line": 500.0,
+        "dist_to_line_atr": 0.4,
+        "level_state": "최초선위",
+        "new_breakout": "해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "3eb0fc3e-53fc-81da-8ebb-e4c5aa225280",
+      "fields": {
+        "outcome": "상한제한",
+        "outcome_reason": "우선순위 밀림(오늘 남은 신규매수 자리 3건 소진)",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:04:34.389875+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "3575701f9b734866a523ea64742c7478",
+      "owner": "49216536987:1",
+      "events": [
+        "40face5369d34c0690f3bdaf7f8a1b33"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "45d5c8ff8276430fbfeccd89cb8b513a",
+        "order_no": "",
+        "order_day": null,
+        "key": "4360fc3e-53fc-81dc-b170-f58204245614",
+        "page_id": "4360fc3e-53fc-81dc-b170-f58204245614",
+        "name": "지아이이노베이션",
+        "ticker": "358570",
+        "first_detected_at": {
+          "__datetime__": "2026-12-14T13:53:00+09:00"
+        },
+        "first_threshold": 10600.0,
+        "first_price": 10980.0,
+        "first_atr": 834.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "상한제한",
+        "outcome_reason": "우선순위 밀림(오늘 남은 신규매수 자리 3건 소진)",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:04:34.626275+09:00"
+        },
+        "latest_close": null,
+        "latest_date": null,
+        "latest_atr": null,
+        "latest_line": null,
+        "change_pct": null,
+        "atr_mult": null,
+        "dist_to_line": null,
+        "dist_to_line_atr": null,
+        "level_state": "",
+        "new_breakout": "",
+        "refresh_state": "",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4360fc3e-53fc-81dc-b170-f58204245614",
+      "fields": {
+        "outcome": "상한제한",
+        "outcome_reason": "우선순위 밀림(오늘 남은 신규매수 자리 3건 소진)",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:04:34.626275+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "54b4e7878a3d425099bdcd32cc68e9f0",
+      "owner": "49216536987:1",
+      "events": [
+        "235e3a5bc6e2482fb8638735d04f1444"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "2c04d22c66de45979d4fb5d235d627b2",
+        "order_no": "",
+        "order_day": null,
+        "key": "4360fc3e-53fc-812f-b8c8-d9ab80adc6b4",
+        "page_id": "4360fc3e-53fc-812f-b8c8-d9ab80adc6b4",
+        "name": "에스투더블유",
+        "ticker": "488280",
+        "first_detected_at": {
+          "__datetime__": "2026-12-14T13:53:00+09:00"
+        },
+        "first_threshold": 17870.0,
+        "first_price": 18600.0,
+        "first_atr": 1489.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "상한제한",
+        "outcome_reason": "우선순위 밀림(오늘 남은 신규매수 자리 3건 소진)",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:04:34.860461+09:00"
+        },
+        "latest_close": null,
+        "latest_date": null,
+        "latest_atr": null,
+        "latest_line": null,
+        "change_pct": null,
+        "atr_mult": null,
+        "dist_to_line": null,
+        "dist_to_line_atr": null,
+        "level_state": "",
+        "new_breakout": "",
+        "refresh_state": "",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4360fc3e-53fc-812f-b8c8-d9ab80adc6b4",
+      "fields": {
+        "outcome": "상한제한",
+        "outcome_reason": "우선순위 밀림(오늘 남은 신규매수 자리 3건 소진)",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:04:34.860461+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "17349eb239324d11a6c5d7be942eb893",
+      "owner": "49216536987:1",
+      "events": [
+        "efb12d4800544cda8fff0ce3ae51db46"
+      ],
+      "record": {
+        "account_type": "모의",
+        "account_key": "6d7d913214d02dff419ffa80010651151472b3e69b46ae2c7db5d2d9507e3ed7",
+        "order_side": "매수",
+        "order_qty": 32,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "2aa1455c0fec4005b1936cd43616734f",
+        "order_no": "0000031046",
+        "order_day": {
+          "__date__": "2026-12-14"
+        },
+        "key": "4360fc3e-53fc-81a9-b42a-ec98a46f1e87",
+        "page_id": "4360fc3e-53fc-81a9-b42a-ec98a46f1e87",
+        "name": "셀트리온제약",
+        "ticker": "068760",
+        "first_detected_at": {
+          "__datetime__": "2026-12-14T09:33:00+09:00"
+        },
+        "first_threshold": 42000.0,
+        "first_price": 42050.0,
+        "first_atr": 1509.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "주문접수",
+        "outcome_reason": "주문 접수(주문번호 0000031046)",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:04:42.478269+09:00"
+        },
+        "latest_close": null,
+        "latest_date": null,
+        "latest_atr": null,
+        "latest_line": null,
+        "change_pct": null,
+        "atr_mult": null,
+        "dist_to_line": null,
+        "dist_to_line_atr": null,
+        "level_state": "확인불가",
+        "new_breakout": "확인불가",
+        "refresh_state": "갱신실패",
+        "refresh_note": "확정 종가 기준일/시각 검증 실패",
+        "user_memo": ""
+      },
+      "page_id": "4360fc3e-53fc-81a9-b42a-ec98a46f1e87",
+      "fields": {
+        "account_type": "모의",
+        "account_key": "6d7d913214d02dff419ffa80010651151472b3e69b46ae2c7db5d2d9507e3ed7",
+        "order_side": "매수",
+        "order_qty": 32,
+        "order_no": "0000031046",
+        "order_day": {
+          "__date__": "2026-12-14"
+        },
+        "outcome": "주문접수",
+        "outcome_reason": "주문 접수(주문번호 0000031046)",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:04:42.478269+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "eea054508b4f411e96276e0021ad15df",
+      "owner": "49216536987:1",
+      "events": [
+        "8ad1471949884b2ba9a71bf61ecbd352"
+      ],
+      "record": {
+        "account_type": "모의",
+        "account_key": "6d7d913214d02dff419ffa80010651151472b3e69b46ae2c7db5d2d9507e3ed7",
+        "order_side": "매수",
+        "order_qty": 88,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "159ca096943b4b818d254bacd7bc2e63",
+        "order_no": "0000031053",
+        "order_day": {
+          "__date__": "2026-12-14"
+        },
+        "key": "42c0fc3e-53fc-81d2-b871-c6987ba710c6",
+        "page_id": "42c0fc3e-53fc-81d2-b871-c6987ba710c6",
+        "name": "메디포스트",
+        "ticker": "078160",
+        "first_detected_at": {
+          "__datetime__": "2026-12-04T09:43:00+09:00"
+        },
+        "first_threshold": 10030.0,
+        "first_price": 10270.0,
+        "first_atr": 537.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "주문접수",
+        "outcome_reason": "주문 접수(주문번호 0000031053)",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:04:48.500105+09:00"
+        },
+        "latest_close": 10050.0,
+        "latest_date": {
+          "__date__": "2026-12-11"
+        },
+        "latest_atr": 558.0,
+        "latest_line": 10690.0,
+        "change_pct": 0.2,
+        "atr_mult": 0.04,
+        "dist_to_line": 640.0,
+        "dist_to_line_atr": 1.15,
+        "level_state": "최초선위",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "42c0fc3e-53fc-81d2-b871-c6987ba710c6",
+      "fields": {
+        "account_type": "모의",
+        "account_key": "6d7d913214d02dff419ffa80010651151472b3e69b46ae2c7db5d2d9507e3ed7",
+        "order_side": "매수",
+        "order_qty": 88,
+        "order_no": "0000031053",
+        "order_day": {
+          "__date__": "2026-12-14"
+        },
+        "outcome": "주문접수",
+        "outcome_reason": "주문 접수(주문번호 0000031053)",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:04:48.500105+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "d28926df47224f2f96e0287a3a1752dc",
+      "owner": "49216536987:1",
+      "events": [
+        "fca0fc3d3975499fa4f0d5e46e1e66a2"
+      ],
+      "record": {
+        "account_type": "모의",
+        "account_key": "6d7d913214d02dff419ffa80010651151472b3e69b46ae2c7db5d2d9507e3ed7",
+        "order_side": "매수",
+        "order_qty": 112,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "7f0635bd1241451c9b98596fcdf0315d",
+        "order_no": "0000031057",
+        "order_day": {
+          "__date__": "2026-12-14"
+        },
+        "key": "3ea0fc3e-53fc-812c-8360-d84a8c44a197",
+        "page_id": "3ea0fc3e-53fc-812c-8360-d84a8c44a197",
+        "name": "MSDI",
+        "ticker": "123010",
+        "first_detected_at": {
+          "__datetime__": "2026-09-29T11:43:00+09:00"
+        },
+        "first_threshold": 3560.0,
+        "first_price": 3585.0,
+        "first_atr": 272.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "주문접수",
+        "outcome_reason": "주문 접수(주문번호 0000031057)",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:04:55.358302+09:00"
+        },
+        "latest_close": 3180.0,
+        "latest_date": {
+          "__date__": "2026-12-11"
+        },
+        "latest_atr": 438.0,
+        "latest_line": 3490.0,
+        "change_pct": -10.67,
+        "atr_mult": -1.4,
+        "dist_to_line": 310.0,
+        "dist_to_line_atr": 0.71,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "3ea0fc3e-53fc-812c-8360-d84a8c44a197",
+      "fields": {
+        "account_type": "모의",
+        "account_key": "6d7d913214d02dff419ffa80010651151472b3e69b46ae2c7db5d2d9507e3ed7",
+        "order_side": "매수",
+        "order_qty": 112,
+        "order_no": "0000031057",
+        "order_day": {
+          "__date__": "2026-12-14"
+        },
+        "outcome": "주문접수",
+        "outcome_reason": "주문 접수(주문번호 0000031057)",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:04:55.358302+09:00"
+        }
+      },
+      "state": "queued"
     }
   ],
-  "prepare_cursor": "851fbebe877e45c7af61099899399500",
+  "prepare_cursor": "fca0fc3d3975499fa4f0d5e46e1e66a2",
   "deliver_cursor": "ea43e610dd4a4e298fefeeaa30527cdc",
   "excluded_events": [
     {
@@ -17894,6 +19343,27 @@
       },
       "reason": "held_without_active_track",
       "resolved_by": "49213086562:1"
+    },
+    {
+      "event": {
+        "id": "84f53907abe844969966d544cd8458d6",
+        "operation": "_set_outcome",
+        "args": [
+          "348340",
+          "미주문",
+          "이미 자동 보유 중 - 신규매수 대상 아님",
+          {
+            "__datetime__": "2026-12-14T14:04:34.136577+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "49216536987:1"
     }
   ]
 }
