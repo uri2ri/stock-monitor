@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "c9412632d2cd4784a8a21b14d0ccb860",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "145020",
-          "name": "휴젤",
-          "high20": 217000.0,
-          "price": 218000.0,
-          "atr20": 9178.0
-        },
-        {
-          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "6ca47596f39f418faddfede0dbb3a6a9",
       "operation": "record_breakout",
       "args": [
@@ -70,23 +53,6 @@
       }
     },
     {
-      "id": "56429bd3bdf14f6fb874dfdc0b7ab9a7",
-      "operation": "_set_outcome",
-      "args": [
-        "145020",
-        "미주문",
-        "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
-        {
-          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "1d358263a31f4eb2a8d502df8d425ca7",
       "operation": "_set_outcome",
       "args": [
@@ -122,50 +88,6 @@
     }
   ],
   "plans": [
-    {
-      "id": "41edd95f753d491db360272b3fe04fe9",
-      "owner": "49186857911:1",
-      "events": [
-        "c9412632d2cd4784a8a21b14d0ccb860",
-        "56429bd3bdf14f6fb874dfdc0b7ab9a7"
-      ],
-      "record": {
-        "event_id": "c9412632d2cd4784a8a21b14d0ccb860",
-        "ticker": "145020",
-        "name": "휴젤",
-        "first_detected_at": {
-          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
-        },
-        "first_threshold": 217000.0,
-        "first_price": 218000.0,
-        "first_atr": 9178.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "c9412632d2cd4784a8a21b14d0ccb860",
-        "ticker": "145020",
-        "name": "휴젤",
-        "first_detected_at": {
-          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
-        },
-        "first_threshold": 217000.0,
-        "first_price": 218000.0,
-        "first_atr": 9178.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
-        }
-      },
-      "state": "creating"
-    },
     {
       "id": "f2e5981083694f859981728a0b352760",
       "owner": "49186857911:1",
@@ -208,7 +130,7 @@
           "__datetime__": "2026-12-14T09:43:43.565288+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "6f458b4cc5844c1f8344b65bafc26dea",
@@ -318,7 +240,7 @@
     }
   ],
   "prepare_cursor": "f3826476ccc0460abed80c9be61877ce",
-  "deliver_cursor": "41edd95f753d491db360272b3fe04fe9",
+  "deliver_cursor": "f2e5981083694f859981728a0b352760",
   "excluded_events": [
     {
       "event": {
