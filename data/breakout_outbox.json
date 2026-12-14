@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "a267bfa7b78e4121bde3769adf374933",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "298830",
-          "name": "슈어소프트테크",
-          "high20": 4670.0,
-          "price": 4760.0,
-          "atr20": 233.0
-        },
-        {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "45d5c8ff8276430fbfeccd89cb8b513a",
       "operation": "record_breakout",
       "args": [
@@ -361,41 +344,6 @@
   ],
   "plans": [
     {
-      "id": "2f64f74bc9f241fc8c648e930007ab9c",
-      "owner": "49215376038:1",
-      "events": [
-        "a267bfa7b78e4121bde3769adf374933"
-      ],
-      "record": {
-        "event_id": "a267bfa7b78e4121bde3769adf374933",
-        "ticker": "298830",
-        "name": "슈어소프트테크",
-        "first_detected_at": {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        },
-        "first_threshold": 4670.0,
-        "first_price": 4760.0,
-        "first_atr": 233.0,
-        "status": "추적중",
-        "outcome": ""
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "a267bfa7b78e4121bde3769adf374933",
-        "ticker": "298830",
-        "name": "슈어소프트테크",
-        "first_detected_at": {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        },
-        "first_threshold": 4670.0,
-        "first_price": 4760.0,
-        "first_atr": 233.0,
-        "status": "추적중",
-        "outcome": ""
-      },
-      "state": "creating"
-    },
-    {
       "id": "a43076cd3e664be8b3ed9cd555333aa6",
       "owner": "49215376038:1",
       "events": [
@@ -428,7 +376,7 @@
         "status": "추적중",
         "outcome": ""
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "11058d1d99cf40a992b349788986cef2",
@@ -1468,7 +1416,7 @@
     }
   ],
   "prepare_cursor": "851fbebe877e45c7af61099899399500",
-  "deliver_cursor": "2f64f74bc9f241fc8c648e930007ab9c",
+  "deliver_cursor": "a43076cd3e664be8b3ed9cd555333aa6",
   "excluded_events": [
     {
       "event": {
