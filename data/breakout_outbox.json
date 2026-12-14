@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "c89f2f545f5940bb9bd101ee94692136",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "010640",
-          "name": "진양폴리",
-          "high20": 4450.0,
-          "price": 4645.0,
-          "atr20": 256.0
-        },
-        {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "6668e06e15014cf3bc76778b5e5afc69",
       "operation": "record_breakout",
       "args": [
@@ -161,23 +144,6 @@
         "039830",
         "미주문",
         "추격 구간(+3.66N) - 매수 대상 제외",
-        {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
-      "id": "877d448146ba4d50a5b5c5adaa22ba99",
-      "operation": "_set_outcome",
-      "args": [
-        "010640",
-        "미주문",
-        "추격 구간(+0.76N) - 매수 대상 제외",
         {
           "__datetime__": "2026-12-14T13:53:40.251168+09:00"
         }
@@ -463,50 +429,6 @@
   ],
   "plans": [
     {
-      "id": "b7649f018ea64f84bca17bf0e0e6f12f",
-      "owner": "49215376038:1",
-      "events": [
-        "c89f2f545f5940bb9bd101ee94692136",
-        "877d448146ba4d50a5b5c5adaa22ba99"
-      ],
-      "record": {
-        "event_id": "c89f2f545f5940bb9bd101ee94692136",
-        "ticker": "010640",
-        "name": "진양폴리",
-        "first_detected_at": {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        },
-        "first_threshold": 4450.0,
-        "first_price": 4645.0,
-        "first_atr": 256.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "추격 구간(+0.76N) - 매수 대상 제외",
-        "outcome_at": {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "c89f2f545f5940bb9bd101ee94692136",
-        "ticker": "010640",
-        "name": "진양폴리",
-        "first_detected_at": {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        },
-        "first_threshold": 4450.0,
-        "first_price": 4645.0,
-        "first_atr": 256.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "추격 구간(+0.76N) - 매수 대상 제외",
-        "outcome_at": {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        }
-      },
-      "state": "creating"
-    },
-    {
       "id": "096d7ee954e447f7a05acaa0fafab3d6",
       "owner": "49215376038:1",
       "events": [
@@ -548,7 +470,7 @@
           "__datetime__": "2026-12-14T13:53:40.251168+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "4a564c9a47dc43578521f252469d4307",
@@ -1702,7 +1624,7 @@
     }
   ],
   "prepare_cursor": "851fbebe877e45c7af61099899399500",
-  "deliver_cursor": "b7649f018ea64f84bca17bf0e0e6f12f",
+  "deliver_cursor": "096d7ee954e447f7a05acaa0fafab3d6",
   "excluded_events": [
     {
       "event": {
