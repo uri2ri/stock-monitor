@@ -2,14 +2,31 @@
   "version": 1,
   "events": [
     {
-      "id": "8211e5d846ad436193dab742399f9017",
+      "id": "d470c6a5c7ef4bd5b47979edaae4be6f",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "192820",
+          "name": "코스맥스",
+          "high20": 347000.0,
+          "price": 347500.0,
+          "atr20": 19969.0
+        },
+        {
+          "__datetime__": "2026-12-14T14:33:37.635660+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "0e45489254cc43b69af4bba5c0a06b36",
       "operation": "_set_outcome",
       "args": [
-        "488280",
-        "상한제한",
-        "우선순위 밀림(오늘 남은 신규매수 자리 0건 소진)",
+        "192820",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-11 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
         {
-          "__datetime__": "2026-12-14T14:24:33.374643+09:00"
+          "__datetime__": "2026-12-14T14:34:24.458686+09:00"
         }
       ],
       "kwargs": {
@@ -19,8 +36,53 @@
       }
     }
   ],
-  "plans": [],
-  "prepare_cursor": "112f8699b8b140c6bdd6e3ff4b60bcba",
+  "plans": [
+    {
+      "id": "52296ad2136f484dab7fe342249adc86",
+      "owner": "49220249335:1",
+      "events": [
+        "d470c6a5c7ef4bd5b47979edaae4be6f",
+        "0e45489254cc43b69af4bba5c0a06b36"
+      ],
+      "record": {
+        "event_id": "d470c6a5c7ef4bd5b47979edaae4be6f",
+        "ticker": "192820",
+        "name": "코스맥스",
+        "first_detected_at": {
+          "__datetime__": "2026-12-14T14:33:37.635660+09:00"
+        },
+        "first_threshold": 347000.0,
+        "first_price": 347500.0,
+        "first_atr": 19969.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-11 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:34:24.458686+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "d470c6a5c7ef4bd5b47979edaae4be6f",
+        "ticker": "192820",
+        "name": "코스맥스",
+        "first_detected_at": {
+          "__datetime__": "2026-12-14T14:33:37.635660+09:00"
+        },
+        "first_threshold": 347000.0,
+        "first_price": 347500.0,
+        "first_atr": 19969.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-11 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T14:34:24.458686+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "d5d578b4a15c4c4e921b8cb7396e866e",
   "deliver_cursor": "6d8d60b2c24e4294b3892e5156e22d72",
   "excluded_events": [
     {
@@ -17347,6 +17409,27 @@
       },
       "reason": "held_without_active_track",
       "resolved_by": "49218983820:1"
+    },
+    {
+      "event": {
+        "id": "8f4dacb6dde24c9295894ebf1b33c041",
+        "operation": "_set_outcome",
+        "args": [
+          "348340",
+          "미주문",
+          "이미 자동 보유 중 - 신규매수 대상 아님",
+          {
+            "__datetime__": "2026-12-14T14:34:31.746922+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "49220249335:1"
     }
   ]
 }
