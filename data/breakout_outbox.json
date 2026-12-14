@@ -1,8 +1,89 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "a570a3eba73243f4be07fb91fe6f2709",
+  "events": [
+    {
+      "id": "1b80435eb2bc4e0c836bbc4fd6ebd593",
+      "operation": "_set_outcome",
+      "args": [
+        "453340",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-11 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-14T15:04:33.276589+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "e2a1f990d965412cb0cd3c56b3802d1a",
+      "owner": "49224001751:1",
+      "events": [
+        "1b80435eb2bc4e0c836bbc4fd6ebd593"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "97837cea06274468947504458417e4e7",
+        "order_no": "",
+        "order_day": null,
+        "key": "4310fc3e-53fc-8153-af90-cf3cc4bb6334",
+        "page_id": "4310fc3e-53fc-8153-af90-cf3cc4bb6334",
+        "name": "현대그린푸드",
+        "ticker": "453340",
+        "first_detected_at": {
+          "__datetime__": "2026-12-09T11:53:00+09:00"
+        },
+        "first_threshold": 20800.0,
+        "first_price": 20850.0,
+        "first_atr": 673.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-11 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T15:04:33.276589+09:00"
+        },
+        "latest_close": 20600.0,
+        "latest_date": {
+          "__date__": "2026-12-11"
+        },
+        "latest_atr": 658.0,
+        "latest_line": 20850.0,
+        "change_pct": -0.96,
+        "atr_mult": -0.3,
+        "dist_to_line": 250.0,
+        "dist_to_line_atr": 0.38,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4310fc3e-53fc-8153-af90-cf3cc4bb6334",
+      "fields": {
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-11 마감 기준 · 2026-11-23 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-14T15:04:33.276589+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "b3254f1b27c3425fa171cabaa9db65fa",
   "deliver_cursor": "f8cd4d5246b54a7f8a08878f973a9e5b",
   "excluded_events": [
     {
@@ -17392,6 +17473,27 @@
       },
       "reason": "held_without_active_track",
       "resolved_by": "49222757925:1"
+    },
+    {
+      "event": {
+        "id": "f9e8db2e63844abf884cacddba7c2649",
+        "operation": "_set_outcome",
+        "args": [
+          "348340",
+          "미주문",
+          "이미 자동 보유 중 - 신규매수 대상 아님",
+          {
+            "__datetime__": "2026-12-14T15:04:41.883445+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "49224001751:1"
     }
   ]
 }
