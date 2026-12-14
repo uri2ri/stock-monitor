@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "e19f69cf07c041d9ab61065009e80753",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "058850",
-          "name": "KTcs",
-          "high20": 2520.0,
-          "price": 2525.0,
-          "atr20": 69.0
-        },
-        {
-          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "c9412632d2cd4784a8a21b14d0ccb860",
       "operation": "record_breakout",
       "args": [
@@ -68,23 +51,6 @@
         }
       ],
       "kwargs": {}
-    },
-    {
-      "id": "8b086f5a9a724c08b94a294e730213f3",
-      "operation": "_set_outcome",
-      "args": [
-        "058850",
-        "미주문",
-        "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
-        {
-          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
     },
     {
       "id": "40a4d31fed734ee2848b2d565e0d7742",
@@ -157,50 +123,6 @@
   ],
   "plans": [
     {
-      "id": "3f78544ed10e4b76b84d7dbde942b6d6",
-      "owner": "49186857911:1",
-      "events": [
-        "e19f69cf07c041d9ab61065009e80753",
-        "8b086f5a9a724c08b94a294e730213f3"
-      ],
-      "record": {
-        "event_id": "e19f69cf07c041d9ab61065009e80753",
-        "ticker": "058850",
-        "name": "KTcs",
-        "first_detected_at": {
-          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
-        },
-        "first_threshold": 2520.0,
-        "first_price": 2525.0,
-        "first_atr": 69.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "e19f69cf07c041d9ab61065009e80753",
-        "ticker": "058850",
-        "name": "KTcs",
-        "first_detected_at": {
-          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
-        },
-        "first_threshold": 2520.0,
-        "first_price": 2525.0,
-        "first_atr": 69.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-14T09:43:43.565288+09:00"
-        }
-      },
-      "state": "creating"
-    },
-    {
       "id": "41edd95f753d491db360272b3fe04fe9",
       "owner": "49186857911:1",
       "events": [
@@ -242,7 +164,7 @@
           "__datetime__": "2026-12-14T09:43:43.565288+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "f2e5981083694f859981728a0b352760",
@@ -396,7 +318,7 @@
     }
   ],
   "prepare_cursor": "f3826476ccc0460abed80c9be61877ce",
-  "deliver_cursor": "3f78544ed10e4b76b84d7dbde942b6d6",
+  "deliver_cursor": "41edd95f753d491db360272b3fe04fe9",
   "excluded_events": [
     {
       "event": {
