@@ -2,7 +2,7 @@
   "version": 1,
   "events": [],
   "plans": [],
-  "prepare_cursor": "fc39dbd3b1bb431b94bb0510b0dc4aa0",
+  "prepare_cursor": "1f207c23ff66462bba2d8a9a6d58e1ec",
   "deliver_cursor": "69dcf0a976064a17992ffa5b1ae831e2",
   "excluded_events": [
     {
@@ -16867,6 +16867,27 @@
       },
       "reason": "held_without_active_track",
       "resolved_by": "49191338745:1"
+    },
+    {
+      "event": {
+        "id": "b52fa505d17e47e6bff40bc60d9f19ea",
+        "operation": "_set_outcome",
+        "args": [
+          "348340",
+          "미주문",
+          "야간 스캔 신선도 불량(scan_date=20261210) - 신규 진입 보류",
+          {
+            "__datetime__": "2026-12-14T10:33:47.165177+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "49192441427:1"
     }
   ]
 }
