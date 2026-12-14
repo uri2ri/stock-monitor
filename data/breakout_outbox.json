@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "6668e06e15014cf3bc76778b5e5afc69",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "126640",
-          "name": "화신정공",
-          "high20": 3825.0,
-          "price": 4195.0,
-          "atr20": 275.0
-        },
-        {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "67ce42f05cfb4b769821769c62ed9847",
       "operation": "record_breakout",
       "args": [
@@ -144,23 +127,6 @@
         "039830",
         "미주문",
         "추격 구간(+3.66N) - 매수 대상 제외",
-        {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
-      "id": "ca2dd94f61054477a07521cee44946e2",
-      "operation": "_set_outcome",
-      "args": [
-        "126640",
-        "미주문",
-        "추격 구간(+1.35N) - 매수 대상 제외",
         {
           "__datetime__": "2026-12-14T13:53:40.251168+09:00"
         }
@@ -429,50 +395,6 @@
   ],
   "plans": [
     {
-      "id": "096d7ee954e447f7a05acaa0fafab3d6",
-      "owner": "49215376038:1",
-      "events": [
-        "6668e06e15014cf3bc76778b5e5afc69",
-        "ca2dd94f61054477a07521cee44946e2"
-      ],
-      "record": {
-        "event_id": "6668e06e15014cf3bc76778b5e5afc69",
-        "ticker": "126640",
-        "name": "화신정공",
-        "first_detected_at": {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        },
-        "first_threshold": 3825.0,
-        "first_price": 4195.0,
-        "first_atr": 275.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "추격 구간(+1.35N) - 매수 대상 제외",
-        "outcome_at": {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "6668e06e15014cf3bc76778b5e5afc69",
-        "ticker": "126640",
-        "name": "화신정공",
-        "first_detected_at": {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        },
-        "first_threshold": 3825.0,
-        "first_price": 4195.0,
-        "first_atr": 275.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "추격 구간(+1.35N) - 매수 대상 제외",
-        "outcome_at": {
-          "__datetime__": "2026-12-14T13:53:40.251168+09:00"
-        }
-      },
-      "state": "creating"
-    },
-    {
       "id": "4a564c9a47dc43578521f252469d4307",
       "owner": "49215376038:1",
       "events": [
@@ -514,7 +436,7 @@
           "__datetime__": "2026-12-14T13:53:40.251168+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "2f64f74bc9f241fc8c648e930007ab9c",
@@ -1624,7 +1546,7 @@
     }
   ],
   "prepare_cursor": "851fbebe877e45c7af61099899399500",
-  "deliver_cursor": "096d7ee954e447f7a05acaa0fafab3d6",
+  "deliver_cursor": "4a564c9a47dc43578521f252469d4307",
   "excluded_events": [
     {
       "event": {
