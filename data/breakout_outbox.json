@@ -2,7 +2,7 @@
   "version": 1,
   "events": [],
   "plans": [],
-  "prepare_cursor": "b3254f1b27c3425fa171cabaa9db65fa",
+  "prepare_cursor": "24480d2919074896a6c29b5672a5c589",
   "deliver_cursor": "e2a1f990d965412cb0cd3c56b3802d1a",
   "excluded_events": [
     {
@@ -17413,6 +17413,27 @@
       },
       "reason": "held_without_active_track",
       "resolved_by": "49224001751:1"
+    },
+    {
+      "event": {
+        "id": "42494d720e1c4246ba188870c3d05437",
+        "operation": "_set_outcome",
+        "args": [
+          "348340",
+          "미주문",
+          "이미 자동 보유 중 - 신규매수 대상 아님",
+          {
+            "__datetime__": "2026-12-14T15:14:45.627960+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "49225270508:1"
     }
   ]
 }
