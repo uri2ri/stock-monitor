@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "e99f5a8db38245569f1eeda68bf8dfdf",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "437730",
-          "name": "삼현",
-          "high20": 84800.0,
-          "price": 84900.0,
-          "atr20": 5602.0
-        },
-        {
-          "__datetime__": "2026-12-15T09:43:36.781442+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "dfa42b3a284f4978ba2a17ebf0c3747b",
       "operation": "record_breakout",
       "args": [
@@ -51,23 +34,6 @@
         }
       ],
       "kwargs": {}
-    },
-    {
-      "id": "7204b1b3a62f40fd8a7135e9675f2cc2",
-      "operation": "_set_outcome",
-      "args": [
-        "437730",
-        "미주문",
-        "야간 스캔 신선도 불량(scan_date=20261211) - 신규 진입 보류",
-        {
-          "__datetime__": "2026-12-15T09:43:36.781442+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
     },
     {
       "id": "fa31c99e2a0b44cc816d1b3ca7eb1d16",
@@ -105,50 +71,6 @@
     }
   ],
   "plans": [
-    {
-      "id": "f3f2abd64ef946808ef36403c24f4648",
-      "owner": "49431635659:1",
-      "events": [
-        "e99f5a8db38245569f1eeda68bf8dfdf",
-        "7204b1b3a62f40fd8a7135e9675f2cc2"
-      ],
-      "record": {
-        "event_id": "e99f5a8db38245569f1eeda68bf8dfdf",
-        "ticker": "437730",
-        "name": "삼현",
-        "first_detected_at": {
-          "__datetime__": "2026-12-15T09:43:36.781442+09:00"
-        },
-        "first_threshold": 84800.0,
-        "first_price": 84900.0,
-        "first_atr": 5602.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261211) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-15T09:43:36.781442+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "e99f5a8db38245569f1eeda68bf8dfdf",
-        "ticker": "437730",
-        "name": "삼현",
-        "first_detected_at": {
-          "__datetime__": "2026-12-15T09:43:36.781442+09:00"
-        },
-        "first_threshold": 84800.0,
-        "first_price": 84900.0,
-        "first_atr": 5602.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261211) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-15T09:43:36.781442+09:00"
-        }
-      },
-      "state": "creating"
-    },
     {
       "id": "97b85e9ed3c2405fbbecb9bc72362139",
       "owner": "49431635659:1",
@@ -191,7 +113,7 @@
           "__datetime__": "2026-12-15T09:43:36.781442+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "61ec52ec46dd4eb0aa4b6c3e307f5cd2",
@@ -239,7 +161,7 @@
     }
   ],
   "prepare_cursor": "6533cb79778a4a46b4b370e75f0337d4",
-  "deliver_cursor": "f3f2abd64ef946808ef36403c24f4648",
+  "deliver_cursor": "97b85e9ed3c2405fbbecb9bc72362139",
   "excluded_events": [
     {
       "event": {
