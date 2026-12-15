@@ -1,6 +1,6 @@
 {
- "built_on": "2026-12-04",
- "as_of": "20261204",
+ "built_on": "2026-12-15",
+ "as_of": "20261215",
  "source": "KRX 전종목 시세",
  "note": "폴백(종목별 개별 조회) 경로가 쓰는 종목 목록입니다. build_universe.py로 자동 갱신하거나, 아래 stocks 배열에 {\"ticker\": \"005930\", \"name\": \"삼성전자\", \"market\": \"KOSPI\"} 형식으로 직접 채워도 됩니다. name은 비워도 되고, 그때는 통과 종목에 한해 조회로 채웁니다. 신규 상장은 120거래일 미만이라 어차피 필터에서 빠지므로 목록이 며칠 낡아도 됩니다.",
  "stocks": [
@@ -3835,11 +3835,6 @@
    "market": "KOSDAQ"
   },
   {
-   "ticker": "054180",
-   "name": "메디콕스",
-   "market": "KOSDAQ"
-  },
-  {
    "ticker": "086900",
    "name": "메디톡스",
    "market": "KOSDAQ"
@@ -7475,6 +7470,11 @@
    "market": "KOSDAQ"
   },
   {
+   "ticker": "0091L0",
+   "name": "엔키화이트햇",
+   "market": "KOSDAQ"
+  },
+  {
    "ticker": "069410",
    "name": "엔텔스",
    "market": "KOSDAQ"
@@ -8227,6 +8227,11 @@
   {
    "ticker": "104830",
    "name": "원익머트리얼즈",
+   "market": "KOSDAQ"
+  },
+  {
+   "ticker": "263700",
+   "name": "원익에이치앤엑스",
    "market": "KOSDAQ"
   },
   {
@@ -9630,6 +9635,11 @@
    "market": "KOSDAQ"
   },
   {
+   "ticker": "054180",
+   "name": "중앙오션",
+   "market": "KOSDAQ"
+  },
+  {
    "ticker": "051980",
    "name": "중앙첨단소재",
    "market": "KOSDAQ"
@@ -10022,11 +10032,6 @@
   {
    "ticker": "079190",
    "name": "케스피온",
-   "market": "KOSDAQ"
-  },
-  {
-   "ticker": "263700",
-   "name": "케어랩스",
    "market": "KOSDAQ"
   },
   {
