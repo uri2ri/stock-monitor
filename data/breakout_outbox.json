@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "dfa42b3a284f4978ba2a17ebf0c3747b",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "128820",
-          "name": "대성산업",
-          "high20": 3995.0,
-          "price": 4065.0,
-          "atr20": 187.0
-        },
-        {
-          "__datetime__": "2026-12-15T09:43:36.781442+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "bd2310d4e06949fd9796d9f4dc29531d",
       "operation": "record_breakout",
       "args": [
@@ -34,23 +17,6 @@
         }
       ],
       "kwargs": {}
-    },
-    {
-      "id": "fa31c99e2a0b44cc816d1b3ca7eb1d16",
-      "operation": "_set_outcome",
-      "args": [
-        "128820",
-        "미주문",
-        "야간 스캔 신선도 불량(scan_date=20261211) - 신규 진입 보류",
-        {
-          "__datetime__": "2026-12-15T09:43:36.781442+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
     },
     {
       "id": "ac95bca27afc487fa018052b5c2b2398",
@@ -71,50 +37,6 @@
     }
   ],
   "plans": [
-    {
-      "id": "97b85e9ed3c2405fbbecb9bc72362139",
-      "owner": "49431635659:1",
-      "events": [
-        "dfa42b3a284f4978ba2a17ebf0c3747b",
-        "fa31c99e2a0b44cc816d1b3ca7eb1d16"
-      ],
-      "record": {
-        "event_id": "dfa42b3a284f4978ba2a17ebf0c3747b",
-        "ticker": "128820",
-        "name": "대성산업",
-        "first_detected_at": {
-          "__datetime__": "2026-12-15T09:43:36.781442+09:00"
-        },
-        "first_threshold": 3995.0,
-        "first_price": 4065.0,
-        "first_atr": 187.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261211) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-15T09:43:36.781442+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "dfa42b3a284f4978ba2a17ebf0c3747b",
-        "ticker": "128820",
-        "name": "대성산업",
-        "first_detected_at": {
-          "__datetime__": "2026-12-15T09:43:36.781442+09:00"
-        },
-        "first_threshold": 3995.0,
-        "first_price": 4065.0,
-        "first_atr": 187.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261211) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-15T09:43:36.781442+09:00"
-        }
-      },
-      "state": "creating"
-    },
     {
       "id": "61ec52ec46dd4eb0aa4b6c3e307f5cd2",
       "owner": "49431635659:1",
@@ -157,11 +79,11 @@
           "__datetime__": "2026-12-15T09:43:36.781442+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     }
   ],
   "prepare_cursor": "6533cb79778a4a46b4b370e75f0337d4",
-  "deliver_cursor": "97b85e9ed3c2405fbbecb9bc72362139",
+  "deliver_cursor": "61ec52ec46dd4eb0aa4b6c3e307f5cd2",
   "excluded_events": [
     {
       "event": {
