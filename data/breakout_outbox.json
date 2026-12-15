@@ -1,8 +1,88 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "c66eed9a632b4cb69502f9331c933cb9",
+  "events": [
+    {
+      "id": "a34a0b2528994822be8f85a54ae75423",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "273060",
+          "name": "와이즈버즈",
+          "high20": 6230.0,
+          "price": 6380.0,
+          "atr20": 436.0
+        },
+        {
+          "__datetime__": "2026-12-15T10:43:42.723016+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "b798e814e2514a6f96a510d8815999b4",
+      "operation": "_set_outcome",
+      "args": [
+        "273060",
+        "미주문",
+        "야간 스캔 신선도 불량(scan_date=20261211) - 신규 진입 보류",
+        {
+          "__datetime__": "2026-12-15T10:43:42.723016+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "faeb23fb0cd7413fab708a52292a3193",
+      "owner": "49440640527:1",
+      "events": [
+        "a34a0b2528994822be8f85a54ae75423",
+        "b798e814e2514a6f96a510d8815999b4"
+      ],
+      "record": {
+        "event_id": "a34a0b2528994822be8f85a54ae75423",
+        "ticker": "273060",
+        "name": "와이즈버즈",
+        "first_detected_at": {
+          "__datetime__": "2026-12-15T10:43:42.723016+09:00"
+        },
+        "first_threshold": 6230.0,
+        "first_price": 6380.0,
+        "first_atr": 436.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261211) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-15T10:43:42.723016+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "a34a0b2528994822be8f85a54ae75423",
+        "ticker": "273060",
+        "name": "와이즈버즈",
+        "first_detected_at": {
+          "__datetime__": "2026-12-15T10:43:42.723016+09:00"
+        },
+        "first_threshold": 6230.0,
+        "first_price": 6380.0,
+        "first_atr": 436.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261211) - 신규 진입 보류",
+        "outcome_at": {
+          "__datetime__": "2026-12-15T10:43:42.723016+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "cca91a93358b41ecb6a8b52db056a6c9",
   "deliver_cursor": "61ec52ec46dd4eb0aa4b6c3e307f5cd2",
   "excluded_events": [
     {
@@ -17749,6 +17829,27 @@
       },
       "reason": "held_without_active_track",
       "resolved_by": "49439220220:1"
+    },
+    {
+      "event": {
+        "id": "8117316a1fee4b7386e7261e233265f0",
+        "operation": "_set_outcome",
+        "args": [
+          "123010",
+          "미주문",
+          "야간 스캔 신선도 불량(scan_date=20261211) - 신규 진입 보류",
+          {
+            "__datetime__": "2026-12-15T10:43:42.723016+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "49440640527:1"
     }
   ]
 }
