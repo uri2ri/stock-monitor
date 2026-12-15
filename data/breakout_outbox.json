@@ -2,40 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "1f553970bae44786b6660026101a4a83",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "036460",
-          "name": "한국가스공사",
-          "high20": 37250.0,
-          "price": 37350.0,
-          "atr20": 941.0
-        },
-        {
-          "__datetime__": "2026-12-15T09:23:35.338515+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
-      "id": "6c84bc359e1143cdbf74b552835388cc",
-      "operation": "_set_outcome",
-      "args": [
-        "036460",
-        "미주문",
-        "야간 스캔 신선도 불량(scan_date=20261211) - 신규 진입 보류",
-        {
-          "__datetime__": "2026-12-15T09:23:35.338515+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "5bb9b6491cc24ef88b75bac625c7e2f6",
       "operation": "_set_outcome",
       "args": [
@@ -240,52 +206,7 @@
       }
     }
   ],
-  "plans": [
-    {
-      "id": "baca8854ae7840de9259074b8e28dfae",
-      "owner": "49428526223:1",
-      "events": [
-        "1f553970bae44786b6660026101a4a83",
-        "6c84bc359e1143cdbf74b552835388cc"
-      ],
-      "record": {
-        "event_id": "1f553970bae44786b6660026101a4a83",
-        "ticker": "036460",
-        "name": "한국가스공사",
-        "first_detected_at": {
-          "__datetime__": "2026-12-15T09:23:35.338515+09:00"
-        },
-        "first_threshold": 37250.0,
-        "first_price": 37350.0,
-        "first_atr": 941.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261211) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-15T09:23:35.338515+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "1f553970bae44786b6660026101a4a83",
-        "ticker": "036460",
-        "name": "한국가스공사",
-        "first_detected_at": {
-          "__datetime__": "2026-12-15T09:23:35.338515+09:00"
-        },
-        "first_threshold": 37250.0,
-        "first_price": 37350.0,
-        "first_atr": 941.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "야간 스캔 신선도 불량(scan_date=20261211) - 신규 진입 보류",
-        "outcome_at": {
-          "__datetime__": "2026-12-15T09:23:35.338515+09:00"
-        }
-      },
-      "state": "creating"
-    }
-  ],
+  "plans": [],
   "prepare_cursor": "13a066df133340a7ae9868f079be37bf",
   "deliver_cursor": "baca8854ae7840de9259074b8e28dfae",
   "excluded_events": [
