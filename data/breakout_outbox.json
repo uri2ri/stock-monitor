@@ -1,8 +1,88 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "e6ed057d86b94917a2ea5e11856379b0",
+  "events": [
+    {
+      "id": "30927ab1d8044dd1b247ec93ffc803af",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "266690",
+          "name": "덕산넵코어스",
+          "high20": 6590.0,
+          "price": 6600.0,
+          "atr20": 724.0
+        },
+        {
+          "__datetime__": "2026-12-16T14:03:38.857578+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "a21440d1d4524311b2a4415958d85e0b",
+      "operation": "_set_outcome",
+      "args": [
+        "266690",
+        "상한제한",
+        "우선순위 밀림(오늘 남은 신규매수 자리 0건 소진)",
+        {
+          "__datetime__": "2026-12-16T14:04:44.856075+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "a496f4ce9e3746edb991231b7fe6f941",
+      "owner": "49723155896:1",
+      "events": [
+        "30927ab1d8044dd1b247ec93ffc803af",
+        "a21440d1d4524311b2a4415958d85e0b"
+      ],
+      "record": {
+        "event_id": "30927ab1d8044dd1b247ec93ffc803af",
+        "ticker": "266690",
+        "name": "덕산넵코어스",
+        "first_detected_at": {
+          "__datetime__": "2026-12-16T14:03:38.857578+09:00"
+        },
+        "first_threshold": 6590.0,
+        "first_price": 6600.0,
+        "first_atr": 724.0,
+        "status": "추적중",
+        "outcome": "상한제한",
+        "outcome_reason": "우선순위 밀림(오늘 남은 신규매수 자리 0건 소진)",
+        "outcome_at": {
+          "__datetime__": "2026-12-16T14:04:44.856075+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "30927ab1d8044dd1b247ec93ffc803af",
+        "ticker": "266690",
+        "name": "덕산넵코어스",
+        "first_detected_at": {
+          "__datetime__": "2026-12-16T14:03:38.857578+09:00"
+        },
+        "first_threshold": 6590.0,
+        "first_price": 6600.0,
+        "first_atr": 724.0,
+        "status": "추적중",
+        "outcome": "상한제한",
+        "outcome_reason": "우선순위 밀림(오늘 남은 신규매수 자리 0건 소진)",
+        "outcome_at": {
+          "__datetime__": "2026-12-16T14:04:44.856075+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "3c20b5e241eb4a379ebc64fb9bf1514a",
   "deliver_cursor": "210147787f814ab8a358194bdcfca0c8",
   "excluded_events": [
     {
