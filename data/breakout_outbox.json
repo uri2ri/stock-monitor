@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "895344eb28914abe9efe0a46b7296d21",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "187790",
-          "name": "나노",
-          "high20": 2075.0,
-          "price": 2145.0,
-          "atr20": 192.0
-        },
-        {
-          "__datetime__": "2026-12-16T09:13:48.196777+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "ddbdb315f9284e70bcd5151ccbcd96a2",
       "operation": "record_breakout",
       "args": [
@@ -138,23 +121,6 @@
       }
     },
     {
-      "id": "6d06051dcf5845dca1ea6efe6f0f6a6d",
-      "operation": "_set_outcome",
-      "args": [
-        "187790",
-        "미주문",
-        "유동성 미달(20일 3.7억 < 5억)",
-        {
-          "__datetime__": "2026-12-16T09:14:35.708946+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "577d902899374e7e9c634af885d405b4",
       "operation": "_set_outcome",
       "args": [
@@ -246,50 +212,6 @@
   ],
   "plans": [
     {
-      "id": "37ba5713ecfc44849e4e56cc0b3d798b",
-      "owner": "49681266742:1",
-      "events": [
-        "895344eb28914abe9efe0a46b7296d21",
-        "6d06051dcf5845dca1ea6efe6f0f6a6d"
-      ],
-      "record": {
-        "event_id": "895344eb28914abe9efe0a46b7296d21",
-        "ticker": "187790",
-        "name": "나노",
-        "first_detected_at": {
-          "__datetime__": "2026-12-16T09:13:48.196777+09:00"
-        },
-        "first_threshold": 2075.0,
-        "first_price": 2145.0,
-        "first_atr": 192.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "유동성 미달(20일 3.7억 < 5억)",
-        "outcome_at": {
-          "__datetime__": "2026-12-16T09:14:35.708946+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "895344eb28914abe9efe0a46b7296d21",
-        "ticker": "187790",
-        "name": "나노",
-        "first_detected_at": {
-          "__datetime__": "2026-12-16T09:13:48.196777+09:00"
-        },
-        "first_threshold": 2075.0,
-        "first_price": 2145.0,
-        "first_atr": 192.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "유동성 미달(20일 3.7억 < 5억)",
-        "outcome_at": {
-          "__datetime__": "2026-12-16T09:14:35.708946+09:00"
-        }
-      },
-      "state": "creating"
-    },
-    {
       "id": "236a4b67124846c2a38e93fca67ca6ec",
       "owner": "49681266742:1",
       "events": [
@@ -331,7 +253,7 @@
           "__datetime__": "2026-12-16T09:14:35.906973+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "953393ac4e0245508e3a8468046b3df1",
@@ -850,7 +772,7 @@
     }
   ],
   "prepare_cursor": "c05939ebe96f42c8820b4bb3855bed82",
-  "deliver_cursor": "37ba5713ecfc44849e4e56cc0b3d798b",
+  "deliver_cursor": "236a4b67124846c2a38e93fca67ca6ec",
   "excluded_events": [
     {
       "event": {
