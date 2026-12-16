@@ -1,8 +1,90 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "3822c361d99e4348a0bc078d2ebd4fcf",
+  "events": [
+    {
+      "id": "3da2f92f6b714184aa77ca59e13e564b",
+      "operation": "_set_outcome",
+      "args": [
+        "403850",
+        "상한제한",
+        "우선순위 밀림(오늘 남은 신규매수 자리 0건 소진)",
+        {
+          "__datetime__": "2026-12-16T13:24:19.838024+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "210147787f814ab8a358194bdcfca0c8",
+      "owner": "49717785474:1",
+      "events": [
+        "3da2f92f6b714184aa77ca59e13e564b"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "05a013d76794465dad907e44ae65ba98",
+        "order_no": "",
+        "order_day": null,
+        "key": "4370fc3e-53fc-81a1-afdd-fe8386aab1f5",
+        "page_id": "4370fc3e-53fc-81a1-afdd-fe8386aab1f5",
+        "name": "더핑크퐁컴퍼니",
+        "ticker": "403850",
+        "first_detected_at": {
+          "__datetime__": "2026-12-15T09:13:00+09:00"
+        },
+        "first_threshold": 13800.0,
+        "first_price": 13820.0,
+        "first_atr": 727.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "상한제한",
+        "outcome_reason": "우선순위 밀림(오늘 남은 신규매수 자리 0건 소진)",
+        "outcome_at": {
+          "__datetime__": "2026-12-16T13:24:19.838024+09:00"
+        },
+        "latest_close": 13750.0,
+        "latest_date": {
+          "__date__": "2026-12-15"
+        },
+        "latest_atr": 761.0,
+        "latest_line": 14140.0,
+        "change_pct": -0.36,
+        "atr_mult": -0.07,
+        "dist_to_line": 390.0,
+        "dist_to_line_atr": 0.51,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4370fc3e-53fc-81a1-afdd-fe8386aab1f5",
+      "fields": {
+        "outcome": "상한제한",
+        "outcome_reason": "우선순위 밀림(오늘 남은 신규매수 자리 0건 소진)",
+        "outcome_at": {
+          "__datetime__": "2026-12-16T13:24:19.838024+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "b4f03831b18b45d0aaa7e3980162990b",
   "deliver_cursor": "39e884132db642599f6dbc15e67870ba",
   "excluded_events": [
     {
