@@ -1,8 +1,88 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "26f50d58857f45699e61ca3c24ca4257",
+  "events": [
+    {
+      "id": "0cc93404301c461b864c60337d5bf4f3",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "027040",
+          "name": "서울전자통신",
+          "high20": 3130.0,
+          "price": 3175.0,
+          "atr20": 234.0
+        },
+        {
+          "__datetime__": "2026-12-16T12:53:35.672365+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "5270b0adae2c4a23992261870729c23f",
+      "operation": "_set_outcome",
+      "args": [
+        "027040",
+        "상한제한",
+        "우선순위 밀림(오늘 남은 신규매수 자리 0건 소진)",
+        {
+          "__datetime__": "2026-12-16T12:54:36.010615+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "39e884132db642599f6dbc15e67870ba",
+      "owner": "49713664799:1",
+      "events": [
+        "0cc93404301c461b864c60337d5bf4f3",
+        "5270b0adae2c4a23992261870729c23f"
+      ],
+      "record": {
+        "event_id": "0cc93404301c461b864c60337d5bf4f3",
+        "ticker": "027040",
+        "name": "서울전자통신",
+        "first_detected_at": {
+          "__datetime__": "2026-12-16T12:53:35.672365+09:00"
+        },
+        "first_threshold": 3130.0,
+        "first_price": 3175.0,
+        "first_atr": 234.0,
+        "status": "추적중",
+        "outcome": "상한제한",
+        "outcome_reason": "우선순위 밀림(오늘 남은 신규매수 자리 0건 소진)",
+        "outcome_at": {
+          "__datetime__": "2026-12-16T12:54:36.010615+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "0cc93404301c461b864c60337d5bf4f3",
+        "ticker": "027040",
+        "name": "서울전자통신",
+        "first_detected_at": {
+          "__datetime__": "2026-12-16T12:53:35.672365+09:00"
+        },
+        "first_threshold": 3130.0,
+        "first_price": 3175.0,
+        "first_atr": 234.0,
+        "status": "추적중",
+        "outcome": "상한제한",
+        "outcome_reason": "우선순위 밀림(오늘 남은 신규매수 자리 0건 소진)",
+        "outcome_at": {
+          "__datetime__": "2026-12-16T12:54:36.010615+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "617dfdbfb21a49de8bea8aed2c3ad994",
   "deliver_cursor": "aa34f1ab130f45f5b0100936ec08110c",
   "excluded_events": [
     {
