@@ -1,8 +1,168 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "611c36b2a3614165a78e46a3d059ac92",
+  "events": [
+    {
+      "id": "8b0d3816864a4563b377b64a4df2dc04",
+      "operation": "_set_outcome",
+      "args": [
+        "002710",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-15 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-16T09:44:35.224772+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "78d189c8a6f049dd87a03e51a0d0d06e",
+      "operation": "_set_outcome",
+      "args": [
+        "092730",
+        "자금부족",
+        "현금 부족(필요 1,167,950원 · 가용 964,030원)",
+        {
+          "__datetime__": "2026-12-16T09:44:37.657056+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "bc347a0956d74e8ba339b5a0861313e0",
+      "owner": "49686011894:1",
+      "events": [
+        "8b0d3816864a4563b377b64a4df2dc04"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "17e3682d3a8f425b836bcec81badac76",
+        "order_no": "",
+        "order_day": null,
+        "key": "42c0fc3e-53fc-81a7-944c-f7aafc3917b5",
+        "page_id": "42c0fc3e-53fc-81a7-944c-f7aafc3917b5",
+        "name": "TCC스틸",
+        "ticker": "002710",
+        "first_detected_at": {
+          "__datetime__": "2026-12-04T11:03:00+09:00"
+        },
+        "first_threshold": 10220.0,
+        "first_price": 10270.0,
+        "first_atr": 739.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-15 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-16T09:44:35.224772+09:00"
+        },
+        "latest_close": 10140.0,
+        "latest_date": {
+          "__date__": "2026-12-15"
+        },
+        "latest_atr": 654.0,
+        "latest_line": 10330.0,
+        "change_pct": -0.78,
+        "atr_mult": -0.11,
+        "dist_to_line": 190.0,
+        "dist_to_line_atr": 0.29,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "42c0fc3e-53fc-81a7-944c-f7aafc3917b5",
+      "fields": {
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-15 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-16T09:44:35.224772+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "c4dc5e0e4de643c186b65aa43dfe3716",
+      "owner": "49686011894:1",
+      "events": [
+        "78d189c8a6f049dd87a03e51a0d0d06e"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "080e94375f96486bad8653d9a1228b06",
+        "order_no": "",
+        "order_day": null,
+        "key": "40f0fc3e-53fc-81e7-aeb1-c30e02978e65",
+        "page_id": "40f0fc3e-53fc-81e7-aeb1-c30e02978e65",
+        "name": "네오팜",
+        "ticker": "092730",
+        "first_detected_at": {
+          "__datetime__": "2026-11-05T09:03:00+09:00"
+        },
+        "first_threshold": 24350.0,
+        "first_price": 24700.0,
+        "first_atr": 1171.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 1,167,950원 · 가용 964,030원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-16T09:44:37.657056+09:00"
+        },
+        "latest_close": 24100.0,
+        "latest_date": {
+          "__date__": "2026-12-11"
+        },
+        "latest_atr": 1037.0,
+        "latest_line": 24200.0,
+        "change_pct": -1.03,
+        "atr_mult": -0.21,
+        "dist_to_line": 100.0,
+        "dist_to_line_atr": 0.1,
+        "level_state": "최초선아래",
+        "new_breakout": "해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "40f0fc3e-53fc-81e7-aeb1-c30e02978e65",
+      "fields": {
+        "outcome_reason": "현금 부족(필요 1,167,950원 · 가용 964,030원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-16T09:44:37.657056+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "eb44584b147a45f49683a48362d14525",
   "deliver_cursor": "16a8742bf84a4d90b30cd4e3d4651c6a",
   "excluded_events": [
     {
