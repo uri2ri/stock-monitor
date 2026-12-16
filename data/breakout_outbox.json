@@ -1,8 +1,244 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "ad512e44ab26422bbbb0f0a32f3804bb",
+  "events": [
+    {
+      "id": "22f735c506c1491c8bc8629e48e62ee2",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "008970",
+          "name": "KBI동양철관",
+          "high20": 1141.0,
+          "price": 1179.0,
+          "atr20": 68.0
+        },
+        {
+          "__datetime__": "2026-12-16T09:03:35.864455+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "85bdac4d116d42689c1888c9cf0fb31d",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "105740",
+          "name": "디케이락",
+          "high20": 11200.0,
+          "price": 11260.0,
+          "atr20": 1025.0
+        },
+        {
+          "__datetime__": "2026-12-16T09:03:35.864455+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "2d40ada3bdce41a2b647d2b653f29c3d",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "101730",
+          "name": "위메이드맥스",
+          "high20": 4490.0,
+          "price": 4965.0,
+          "atr20": 278.0
+        },
+        {
+          "__datetime__": "2026-12-16T09:03:35.864455+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "5c770a896c584e8fa8924ca3b3a81ccb",
+      "operation": "_set_outcome",
+      "args": [
+        "008970",
+        "미주문",
+        "추격 구간(+0.56N) - 매수 대상 제외",
+        {
+          "__datetime__": "2026-12-16T09:03:35.864455+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "7f47d67551f947fbb9dddacc453f4ada",
+      "operation": "_set_outcome",
+      "args": [
+        "101730",
+        "미주문",
+        "추격 구간(+1.71N) - 매수 대상 제외",
+        {
+          "__datetime__": "2026-12-16T09:03:35.864455+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "8c9e94382828432da8ebed74a9835b77",
+      "operation": "_set_outcome",
+      "args": [
+        "105740",
+        "미주문",
+        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        {
+          "__datetime__": "2026-12-16T09:03:45.313973+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "d6d41c60e90f4d46a8f17edddd3770cd",
+      "owner": "49679672221:1",
+      "events": [
+        "22f735c506c1491c8bc8629e48e62ee2",
+        "5c770a896c584e8fa8924ca3b3a81ccb"
+      ],
+      "record": {
+        "event_id": "22f735c506c1491c8bc8629e48e62ee2",
+        "ticker": "008970",
+        "name": "KBI동양철관",
+        "first_detected_at": {
+          "__datetime__": "2026-12-16T09:03:35.864455+09:00"
+        },
+        "first_threshold": 1141.0,
+        "first_price": 1179.0,
+        "first_atr": 68.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "추격 구간(+0.56N) - 매수 대상 제외",
+        "outcome_at": {
+          "__datetime__": "2026-12-16T09:03:35.864455+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "22f735c506c1491c8bc8629e48e62ee2",
+        "ticker": "008970",
+        "name": "KBI동양철관",
+        "first_detected_at": {
+          "__datetime__": "2026-12-16T09:03:35.864455+09:00"
+        },
+        "first_threshold": 1141.0,
+        "first_price": 1179.0,
+        "first_atr": 68.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "추격 구간(+0.56N) - 매수 대상 제외",
+        "outcome_at": {
+          "__datetime__": "2026-12-16T09:03:35.864455+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "3b9c0634c070494ba1ce44c56801e4d7",
+      "owner": "49679672221:1",
+      "events": [
+        "85bdac4d116d42689c1888c9cf0fb31d",
+        "8c9e94382828432da8ebed74a9835b77"
+      ],
+      "record": {
+        "event_id": "85bdac4d116d42689c1888c9cf0fb31d",
+        "ticker": "105740",
+        "name": "디케이락",
+        "first_detected_at": {
+          "__datetime__": "2026-12-16T09:03:35.864455+09:00"
+        },
+        "first_threshold": 11200.0,
+        "first_price": 11260.0,
+        "first_atr": 1025.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        "outcome_at": {
+          "__datetime__": "2026-12-16T09:03:45.313973+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "85bdac4d116d42689c1888c9cf0fb31d",
+        "ticker": "105740",
+        "name": "디케이락",
+        "first_detected_at": {
+          "__datetime__": "2026-12-16T09:03:35.864455+09:00"
+        },
+        "first_threshold": 11200.0,
+        "first_price": 11260.0,
+        "first_atr": 1025.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        "outcome_at": {
+          "__datetime__": "2026-12-16T09:03:45.313973+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "260badd0b3244a2094e93feab5c57289",
+      "owner": "49679672221:1",
+      "events": [
+        "2d40ada3bdce41a2b647d2b653f29c3d",
+        "7f47d67551f947fbb9dddacc453f4ada"
+      ],
+      "record": {
+        "event_id": "2d40ada3bdce41a2b647d2b653f29c3d",
+        "ticker": "101730",
+        "name": "위메이드맥스",
+        "first_detected_at": {
+          "__datetime__": "2026-12-16T09:03:35.864455+09:00"
+        },
+        "first_threshold": 4490.0,
+        "first_price": 4965.0,
+        "first_atr": 278.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "추격 구간(+1.71N) - 매수 대상 제외",
+        "outcome_at": {
+          "__datetime__": "2026-12-16T09:03:35.864455+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "2d40ada3bdce41a2b647d2b653f29c3d",
+        "ticker": "101730",
+        "name": "위메이드맥스",
+        "first_detected_at": {
+          "__datetime__": "2026-12-16T09:03:35.864455+09:00"
+        },
+        "first_threshold": 4490.0,
+        "first_price": 4965.0,
+        "first_atr": 278.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "추격 구간(+1.71N) - 매수 대상 제외",
+        "outcome_at": {
+          "__datetime__": "2026-12-16T09:03:35.864455+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "8c9e94382828432da8ebed74a9835b77",
   "deliver_cursor": "0696f8231e364ffa8816de49e032df98",
   "excluded_events": [
     {
