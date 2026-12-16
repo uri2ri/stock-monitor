@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "ddbdb315f9284e70bcd5151ccbcd96a2",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "468670",
-          "name": "브릴스",
-          "high20": 17560.0,
-          "price": 18560.0,
-          "atr20": 2299.0
-        },
-        {
-          "__datetime__": "2026-12-16T09:13:48.196777+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "f463bd3c3adb4d61a6f1d357966e0b25",
       "operation": "record_breakout",
       "args": [
@@ -121,23 +104,6 @@
       }
     },
     {
-      "id": "577d902899374e7e9c634af885d405b4",
-      "operation": "_set_outcome",
-      "args": [
-        "468670",
-        "상한제한",
-        "우선순위 밀림(오늘 남은 신규매수 자리 3건 소진)",
-        {
-          "__datetime__": "2026-12-16T09:14:35.906973+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "cb461cdadad54dc9811ca8856c51c245",
       "operation": "_set_outcome",
       "args": [
@@ -212,50 +178,6 @@
   ],
   "plans": [
     {
-      "id": "236a4b67124846c2a38e93fca67ca6ec",
-      "owner": "49681266742:1",
-      "events": [
-        "ddbdb315f9284e70bcd5151ccbcd96a2",
-        "577d902899374e7e9c634af885d405b4"
-      ],
-      "record": {
-        "event_id": "ddbdb315f9284e70bcd5151ccbcd96a2",
-        "ticker": "468670",
-        "name": "브릴스",
-        "first_detected_at": {
-          "__datetime__": "2026-12-16T09:13:48.196777+09:00"
-        },
-        "first_threshold": 17560.0,
-        "first_price": 18560.0,
-        "first_atr": 2299.0,
-        "status": "추적중",
-        "outcome": "상한제한",
-        "outcome_reason": "우선순위 밀림(오늘 남은 신규매수 자리 3건 소진)",
-        "outcome_at": {
-          "__datetime__": "2026-12-16T09:14:35.906973+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "ddbdb315f9284e70bcd5151ccbcd96a2",
-        "ticker": "468670",
-        "name": "브릴스",
-        "first_detected_at": {
-          "__datetime__": "2026-12-16T09:13:48.196777+09:00"
-        },
-        "first_threshold": 17560.0,
-        "first_price": 18560.0,
-        "first_atr": 2299.0,
-        "status": "추적중",
-        "outcome": "상한제한",
-        "outcome_reason": "우선순위 밀림(오늘 남은 신규매수 자리 3건 소진)",
-        "outcome_at": {
-          "__datetime__": "2026-12-16T09:14:35.906973+09:00"
-        }
-      },
-      "state": "creating"
-    },
-    {
       "id": "953393ac4e0245508e3a8468046b3df1",
       "owner": "49681266742:1",
       "events": [
@@ -313,7 +235,7 @@
         "account_key": "6d7d913214d02dff419ffa80010651151472b3e69b46ae2c7db5d2d9507e3ed7",
         "order_side": "매수"
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "6fe0af4ca71e461286d2807215398e47",
@@ -772,7 +694,7 @@
     }
   ],
   "prepare_cursor": "c05939ebe96f42c8820b4bb3855bed82",
-  "deliver_cursor": "236a4b67124846c2a38e93fca67ca6ec",
+  "deliver_cursor": "953393ac4e0245508e3a8468046b3df1",
   "excluded_events": [
     {
       "event": {
