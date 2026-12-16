@@ -1,0 +1,80 @@
+{
+  "date": "20261216",
+  "alerted": {
+    "008970": {
+      "time": "09:03",
+      "name": "KBI동양철관",
+      "sector": "금속",
+      "market": "KOSPI",
+      "price": 1179.0,
+      "high20": 1141.0,
+      "atr20": 68.0,
+      "gap_atr": 0.559,
+      "unit_shares": 7352,
+      "value_avg_20": 945362181.0,
+      "value_avg_5": 725384622.0,
+      "vol_active_days": 1,
+      "status": "추격금지"
+    },
+    "053800": {
+      "time": "09:03",
+      "name": "안랩",
+      "sector": "IT 서비스",
+      "market": "KOSDAQ",
+      "price": 285000.0,
+      "high20": 280000.0,
+      "atr20": 18539.0,
+      "gap_atr": 0.27,
+      "unit_shares": 26,
+      "value_avg_20": 102709179310.0,
+      "value_avg_5": 192139300620.0,
+      "vol_active_days": 4,
+      "status": "진입가능"
+    },
+    "464080": {
+      "time": "09:03",
+      "name": "에스오에스랩",
+      "sector": "의료·정밀기기",
+      "market": "KOSDAQ",
+      "price": 10500.0,
+      "high20": 10400.0,
+      "atr20": 675.0,
+      "gap_atr": 0.148,
+      "unit_shares": 740,
+      "value_avg_20": 1426910176.0,
+      "value_avg_5": 3433029444.0,
+      "vol_active_days": 4,
+      "status": "진입가능"
+    },
+    "105740": {
+      "time": "09:03",
+      "name": "디케이락",
+      "sector": "기계·장비",
+      "market": "KOSDAQ",
+      "price": 11260.0,
+      "high20": 11200.0,
+      "atr20": 1025.0,
+      "gap_atr": 0.059,
+      "unit_shares": 487,
+      "value_avg_20": 6109214812.0,
+      "value_avg_5": 4805613718.0,
+      "vol_active_days": 1,
+      "status": "진입가능"
+    },
+    "101730": {
+      "time": "09:03",
+      "name": "위메이드맥스",
+      "sector": "IT 서비스",
+      "market": "KOSDAQ",
+      "price": 4965.0,
+      "high20": 4490.0,
+      "atr20": 278.0,
+      "gap_atr": 1.709,
+      "unit_shares": 1798,
+      "value_avg_20": 1444819381.0,
+      "value_avg_5": 4104901084.0,
+      "vol_active_days": 1,
+      "status": "추격금지"
+    }
+  }
+}
