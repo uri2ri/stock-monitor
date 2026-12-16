@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "22f735c506c1491c8bc8629e48e62ee2",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "008970",
-          "name": "KBI동양철관",
-          "high20": 1141.0,
-          "price": 1179.0,
-          "atr20": 68.0
-        },
-        {
-          "__datetime__": "2026-12-16T09:03:35.864455+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "85bdac4d116d42689c1888c9cf0fb31d",
       "operation": "record_breakout",
       "args": [
@@ -51,23 +34,6 @@
         }
       ],
       "kwargs": {}
-    },
-    {
-      "id": "5c770a896c584e8fa8924ca3b3a81ccb",
-      "operation": "_set_outcome",
-      "args": [
-        "008970",
-        "미주문",
-        "추격 구간(+0.56N) - 매수 대상 제외",
-        {
-          "__datetime__": "2026-12-16T09:03:35.864455+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
     },
     {
       "id": "7f47d67551f947fbb9dddacc453f4ada",
@@ -105,50 +71,6 @@
     }
   ],
   "plans": [
-    {
-      "id": "d6d41c60e90f4d46a8f17edddd3770cd",
-      "owner": "49679672221:1",
-      "events": [
-        "22f735c506c1491c8bc8629e48e62ee2",
-        "5c770a896c584e8fa8924ca3b3a81ccb"
-      ],
-      "record": {
-        "event_id": "22f735c506c1491c8bc8629e48e62ee2",
-        "ticker": "008970",
-        "name": "KBI동양철관",
-        "first_detected_at": {
-          "__datetime__": "2026-12-16T09:03:35.864455+09:00"
-        },
-        "first_threshold": 1141.0,
-        "first_price": 1179.0,
-        "first_atr": 68.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "추격 구간(+0.56N) - 매수 대상 제외",
-        "outcome_at": {
-          "__datetime__": "2026-12-16T09:03:35.864455+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "22f735c506c1491c8bc8629e48e62ee2",
-        "ticker": "008970",
-        "name": "KBI동양철관",
-        "first_detected_at": {
-          "__datetime__": "2026-12-16T09:03:35.864455+09:00"
-        },
-        "first_threshold": 1141.0,
-        "first_price": 1179.0,
-        "first_atr": 68.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "추격 구간(+0.56N) - 매수 대상 제외",
-        "outcome_at": {
-          "__datetime__": "2026-12-16T09:03:35.864455+09:00"
-        }
-      },
-      "state": "creating"
-    },
     {
       "id": "3b9c0634c070494ba1ce44c56801e4d7",
       "owner": "49679672221:1",
@@ -191,7 +113,7 @@
           "__datetime__": "2026-12-16T09:03:45.313973+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "260badd0b3244a2094e93feab5c57289",
@@ -239,7 +161,7 @@
     }
   ],
   "prepare_cursor": "8c9e94382828432da8ebed74a9835b77",
-  "deliver_cursor": "d6d41c60e90f4d46a8f17edddd3770cd",
+  "deliver_cursor": "3b9c0634c070494ba1ce44c56801e4d7",
   "excluded_events": [
     {
       "event": {
