@@ -1,8 +1,169 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "c046ee20f78146fcbf8fd1bc5ea6718c",
+  "events": [
+    {
+      "id": "658eb77d3cff4ab3bc75797d6409ec08",
+      "operation": "_set_outcome",
+      "args": [
+        "389260",
+        "자금부족",
+        "현금 부족(필요 737,970원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-17T12:04:36.595612+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "e385762a0d7c47d4aa646ea150b4f8da",
+      "operation": "_set_outcome",
+      "args": [
+        "230240",
+        "자금부족",
+        "현금 부족(필요 639,900원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-17T12:04:36.737742+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "ff86b93c4d83478e9e6f4c9d56ae2a9a",
+      "owner": "49964332143:1",
+      "events": [
+        "658eb77d3cff4ab3bc75797d6409ec08"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "eaaf1a8bb1fd4783b09334ffcdcd57e5",
+        "order_no": "",
+        "order_day": null,
+        "key": "40f0fc3e-53fc-8171-afda-d5ee5da0d380",
+        "page_id": "40f0fc3e-53fc-8171-afda-d5ee5da0d380",
+        "name": "대명에너지",
+        "ticker": "389260",
+        "first_detected_at": {
+          "__datetime__": "2026-11-05T09:03:00+09:00"
+        },
+        "first_threshold": 13950.0,
+        "first_price": 14400.0,
+        "first_atr": 761.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 737,970원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-17T12:04:36.595612+09:00"
+        },
+        "latest_close": 13960.0,
+        "latest_date": {
+          "__date__": "2026-12-15"
+        },
+        "latest_atr": 942.0,
+        "latest_line": 14380.0,
+        "change_pct": 0.07,
+        "atr_mult": 0.01,
+        "dist_to_line": 420.0,
+        "dist_to_line_atr": 0.45,
+        "level_state": "최초선위",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "40f0fc3e-53fc-8171-afda-d5ee5da0d380",
+      "fields": {
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 737,970원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-17T12:04:36.595612+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "85a6f2deefdc47849828216fa88f0007",
+      "owner": "49964332143:1",
+      "events": [
+        "e385762a0d7c47d4aa646ea150b4f8da"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "ae95f8bfec5c4c89a4eef326e31f465e",
+        "order_no": "",
+        "order_day": null,
+        "key": "3e40fc3e-53fc-8103-b92f-c96d36819ed2",
+        "page_id": "3e40fc3e-53fc-8103-b92f-c96d36819ed2",
+        "name": "에치에프알",
+        "ticker": "230240",
+        "first_detected_at": {
+          "__datetime__": "2026-09-23T09:53:00+09:00"
+        },
+        "first_threshold": 14110.0,
+        "first_price": 14220.0,
+        "first_atr": 1094.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 639,900원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-17T12:04:36.737742+09:00"
+        },
+        "latest_close": 11420.0,
+        "latest_date": {
+          "__date__": "2026-12-15"
+        },
+        "latest_atr": 904.0,
+        "latest_line": 11800.0,
+        "change_pct": -19.06,
+        "atr_mult": -2.46,
+        "dist_to_line": 380.0,
+        "dist_to_line_atr": 0.42,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "3e40fc3e-53fc-8103-b92f-c96d36819ed2",
+      "fields": {
+        "outcome_reason": "현금 부족(필요 639,900원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-17T12:04:36.737742+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "19177b314ec54c70910d94fccb32e90e",
   "deliver_cursor": "dc812c28bbaf41e7842475902e040925",
   "excluded_events": [
     {
@@ -18694,6 +18855,27 @@
       },
       "reason": "held_without_active_track",
       "resolved_by": "49962977236:1"
+    },
+    {
+      "event": {
+        "id": "79fb0fdf096e4ad5b3808f89114c42ae",
+        "operation": "_set_outcome",
+        "args": [
+          "078160",
+          "자금부족",
+          "현금 부족(필요 906,920원 · 가용 354,890원)",
+          {
+            "__datetime__": "2026-12-17T12:04:36.834299+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "49964332143:1"
     }
   ]
 }
