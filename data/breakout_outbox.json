@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "8f6d78d199644ec6b35b41d9d5f18e75",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "448710",
-          "name": "코츠테크놀로지",
-          "high20": 11650.0,
-          "price": 11750.0,
-          "atr20": 577.0
-        },
-        {
-          "__datetime__": "2026-12-17T09:03:37.020137+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "5b0c8f8b17f641c5905a9ab5b0ed02ab",
       "operation": "record_breakout",
       "args": [
@@ -172,23 +155,6 @@
       }
     },
     {
-      "id": "863d61cfcbb04404a64035ba96d1d227",
-      "operation": "_set_outcome",
-      "args": [
-        "448710",
-        "미주문",
-        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        {
-          "__datetime__": "2026-12-17T09:03:54.230371+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "c5e2202346694ff4a16ef65664569b18",
       "operation": "_set_outcome",
       "args": [
@@ -259,50 +225,6 @@
   ],
   "plans": [
     {
-      "id": "04c1cbf6480e4de7a52fbca9c8b69a24",
-      "owner": "49937506715:1",
-      "events": [
-        "8f6d78d199644ec6b35b41d9d5f18e75",
-        "863d61cfcbb04404a64035ba96d1d227"
-      ],
-      "record": {
-        "event_id": "8f6d78d199644ec6b35b41d9d5f18e75",
-        "ticker": "448710",
-        "name": "코츠테크놀로지",
-        "first_detected_at": {
-          "__datetime__": "2026-12-17T09:03:37.020137+09:00"
-        },
-        "first_threshold": 11650.0,
-        "first_price": 11750.0,
-        "first_atr": 577.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-17T09:03:54.230371+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "8f6d78d199644ec6b35b41d9d5f18e75",
-        "ticker": "448710",
-        "name": "코츠테크놀로지",
-        "first_detected_at": {
-          "__datetime__": "2026-12-17T09:03:37.020137+09:00"
-        },
-        "first_threshold": 11650.0,
-        "first_price": 11750.0,
-        "first_atr": 577.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-17T09:03:54.230371+09:00"
-        }
-      },
-      "state": "creating"
-    },
-    {
       "id": "63267720fddc45ed8fa48d6252f040c1",
       "owner": "49937506715:1",
       "events": [
@@ -344,7 +266,7 @@
           "__datetime__": "2026-12-17T09:03:37.020137+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "a6e4a68aa7d4476ba5855a98ac5d5b01",
@@ -790,7 +712,7 @@
     }
   ],
   "prepare_cursor": "63118842115743669ac5a48565886494",
-  "deliver_cursor": "04c1cbf6480e4de7a52fbca9c8b69a24",
+  "deliver_cursor": "63267720fddc45ed8fa48d6252f040c1",
   "excluded_events": [
     {
       "event": {
