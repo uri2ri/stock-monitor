@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "6ed1eea819f7454c9a5b83e122e54d05",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "141000",
-          "name": "비아트론",
-          "high20": 14890.0,
-          "price": 15070.0,
-          "atr20": 1060.0
-        },
-        {
-          "__datetime__": "2026-12-17T09:03:37.020137+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "d3fbfc4a54174f94835327930ae09fd4",
       "operation": "record_breakout",
       "args": [
@@ -121,23 +104,6 @@
       }
     },
     {
-      "id": "c5e2202346694ff4a16ef65664569b18",
-      "operation": "_set_outcome",
-      "args": [
-        "141000",
-        "미주문",
-        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        {
-          "__datetime__": "2026-12-17T09:03:54.280266+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "73b49561d73c466e9dbf9ae78dbdd703",
       "operation": "_set_outcome",
       "args": [
@@ -191,50 +157,6 @@
   ],
   "plans": [
     {
-      "id": "a6e4a68aa7d4476ba5855a98ac5d5b01",
-      "owner": "49937506715:1",
-      "events": [
-        "6ed1eea819f7454c9a5b83e122e54d05",
-        "c5e2202346694ff4a16ef65664569b18"
-      ],
-      "record": {
-        "event_id": "6ed1eea819f7454c9a5b83e122e54d05",
-        "ticker": "141000",
-        "name": "비아트론",
-        "first_detected_at": {
-          "__datetime__": "2026-12-17T09:03:37.020137+09:00"
-        },
-        "first_threshold": 14890.0,
-        "first_price": 15070.0,
-        "first_atr": 1060.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-17T09:03:54.280266+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "6ed1eea819f7454c9a5b83e122e54d05",
-        "ticker": "141000",
-        "name": "비아트론",
-        "first_detected_at": {
-          "__datetime__": "2026-12-17T09:03:37.020137+09:00"
-        },
-        "first_threshold": 14890.0,
-        "first_price": 15070.0,
-        "first_atr": 1060.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-17T09:03:54.280266+09:00"
-        }
-      },
-      "state": "creating"
-    },
-    {
       "id": "dd56d75e0ca148e6ab9f396889a5286d",
       "owner": "49937506715:1",
       "events": [
@@ -276,7 +198,7 @@
           "__datetime__": "2026-12-17T09:03:54.378138+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "72a4c90929554d90aa8568f593c7bbf1",
@@ -634,7 +556,7 @@
     }
   ],
   "prepare_cursor": "63118842115743669ac5a48565886494",
-  "deliver_cursor": "a6e4a68aa7d4476ba5855a98ac5d5b01",
+  "deliver_cursor": "dd56d75e0ca148e6ab9f396889a5286d",
   "excluded_events": [
     {
       "event": {
