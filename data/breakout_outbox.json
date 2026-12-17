@@ -1,8 +1,88 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "3aec6e9e7774447eb9d46da129b77289",
+  "events": [
+    {
+      "id": "d1a573d910ec4193b7d206ced6b59d16",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "049950",
+          "name": "미래컴퍼니",
+          "high20": 13990.0,
+          "price": 14000.0,
+          "atr20": 688.0
+        },
+        {
+          "__datetime__": "2026-12-17T15:03:43.456922+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "e1cc21e3e6734ea498bcb36f51406eb4",
+      "operation": "_set_outcome",
+      "args": [
+        "049950",
+        "자금부족",
+        "현금 부족(필요 966,000원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-17T15:04:49.455869+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "7a45a5b861404dad8c3b8860312d1e24",
+      "owner": "49988621482:1",
+      "events": [
+        "d1a573d910ec4193b7d206ced6b59d16",
+        "e1cc21e3e6734ea498bcb36f51406eb4"
+      ],
+      "record": {
+        "event_id": "d1a573d910ec4193b7d206ced6b59d16",
+        "ticker": "049950",
+        "name": "미래컴퍼니",
+        "first_detected_at": {
+          "__datetime__": "2026-12-17T15:03:43.456922+09:00"
+        },
+        "first_threshold": 13990.0,
+        "first_price": 14000.0,
+        "first_atr": 688.0,
+        "status": "추적중",
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 966,000원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-17T15:04:49.455869+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "d1a573d910ec4193b7d206ced6b59d16",
+        "ticker": "049950",
+        "name": "미래컴퍼니",
+        "first_detected_at": {
+          "__datetime__": "2026-12-17T15:03:43.456922+09:00"
+        },
+        "first_threshold": 13990.0,
+        "first_price": 14000.0,
+        "first_atr": 688.0,
+        "status": "추적중",
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 966,000원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-17T15:04:49.455869+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "0c3c7e875b52435db08d9a3c93c41535",
   "deliver_cursor": "3fe53b2cc96c4324aef4666a02d4bd24",
   "excluded_events": [
     {
@@ -19030,6 +19110,27 @@
       },
       "reason": "held_without_active_track",
       "resolved_by": "49985910782:1"
+    },
+    {
+      "event": {
+        "id": "1b8b67ac07124cf2855074219472a771",
+        "operation": "_set_outcome",
+        "args": [
+          "078160",
+          "자금부족",
+          "현금 부족(필요 906,920원 · 가용 354,890원)",
+          {
+            "__datetime__": "2026-12-17T15:04:49.730055+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "49988621482:1"
     }
   ]
 }
