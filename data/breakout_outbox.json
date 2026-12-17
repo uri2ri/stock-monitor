@@ -2,7 +2,7 @@
   "version": 1,
   "events": [],
   "plans": [],
-  "prepare_cursor": "262babf8a846409a8538b1c442ef7474",
+  "prepare_cursor": "5e4fc2e543374d5ea8bf95ec1e588e26",
   "deliver_cursor": "18275480370941beb2ca6d840d964ee5",
   "excluded_events": [
     {
@@ -18904,6 +18904,27 @@
       },
       "reason": "held_without_active_track",
       "resolved_by": "49977874520:1"
+    },
+    {
+      "event": {
+        "id": "818a5e6cd9734fdaa935616bc5cdca77",
+        "operation": "_set_outcome",
+        "args": [
+          "078160",
+          "자금부족",
+          "현금 부족(필요 906,920원 · 가용 354,890원)",
+          {
+            "__datetime__": "2026-12-17T13:54:42.158725+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "49979172252:1"
     }
   ]
 }
