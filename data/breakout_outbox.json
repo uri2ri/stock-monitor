@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "d3fbfc4a54174f94835327930ae09fd4",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "003780",
-          "name": "진양산업",
-          "high20": 8430.0,
-          "price": 8530.0,
-          "atr20": 432.0
-        },
-        {
-          "__datetime__": "2026-12-17T09:03:37.020137+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "a61efcb78ee84f1e810dffbc78f61f7a",
       "operation": "record_breakout",
       "args": [
@@ -121,23 +104,6 @@
       }
     },
     {
-      "id": "1fb49d4871f64f1789849a812e9b6a04",
-      "operation": "_set_outcome",
-      "args": [
-        "003780",
-        "미주문",
-        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        {
-          "__datetime__": "2026-12-17T09:03:54.378138+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "63118842115743669ac5a48565886494",
       "operation": "_set_outcome",
       "args": [
@@ -156,50 +122,6 @@
     }
   ],
   "plans": [
-    {
-      "id": "dd56d75e0ca148e6ab9f396889a5286d",
-      "owner": "49937506715:1",
-      "events": [
-        "d3fbfc4a54174f94835327930ae09fd4",
-        "1fb49d4871f64f1789849a812e9b6a04"
-      ],
-      "record": {
-        "event_id": "d3fbfc4a54174f94835327930ae09fd4",
-        "ticker": "003780",
-        "name": "진양산업",
-        "first_detected_at": {
-          "__datetime__": "2026-12-17T09:03:37.020137+09:00"
-        },
-        "first_threshold": 8430.0,
-        "first_price": 8530.0,
-        "first_atr": 432.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-17T09:03:54.378138+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "d3fbfc4a54174f94835327930ae09fd4",
-        "ticker": "003780",
-        "name": "진양산업",
-        "first_detected_at": {
-          "__datetime__": "2026-12-17T09:03:37.020137+09:00"
-        },
-        "first_threshold": 8430.0,
-        "first_price": 8530.0,
-        "first_atr": 432.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-17T09:03:54.378138+09:00"
-        }
-      },
-      "state": "creating"
-    },
     {
       "id": "72a4c90929554d90aa8568f593c7bbf1",
       "owner": "49937506715:1",
@@ -242,7 +164,7 @@
           "__datetime__": "2026-12-17T09:03:54.402258+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "3d1aec8e3ff24329bbaf1fc25c7d3273",
@@ -556,7 +478,7 @@
     }
   ],
   "prepare_cursor": "63118842115743669ac5a48565886494",
-  "deliver_cursor": "dd56d75e0ca148e6ab9f396889a5286d",
+  "deliver_cursor": "72a4c90929554d90aa8568f593c7bbf1",
   "excluded_events": [
     {
       "event": {
