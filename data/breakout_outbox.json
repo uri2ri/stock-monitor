@@ -1,90 +1,9 @@
 {
   "version": 1,
-  "events": [
-    {
-      "id": "317ebb8ba09840f3a23e8d3d2d3b184f",
-      "operation": "_set_outcome",
-      "args": [
-        "016580",
-        "미주문",
-        "KOSPI 지수 필터: 2026-12-16 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
-        {
-          "__datetime__": "2026-12-17T15:14:58.995303+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    }
-  ],
-  "plans": [
-    {
-      "id": "f2280dd1ed84477f8f69477b30262e62",
-      "owner": "49990052472:1",
-      "events": [
-        "317ebb8ba09840f3a23e8d3d2d3b184f"
-      ],
-      "record": {
-        "account_type": "",
-        "account_key": "",
-        "order_side": "",
-        "order_qty": null,
-        "filled_qty": null,
-        "unverified_qty": null,
-        "execution_price": null,
-        "execution_state": "",
-        "execution_checked_at": null,
-        "event_id": "19a9c338a6f54e3db3a090e46c94d833",
-        "order_no": "",
-        "order_day": null,
-        "key": "4310fc3e-53fc-8180-8f2d-f568c2d6ffe2",
-        "page_id": "4310fc3e-53fc-8180-8f2d-f568c2d6ffe2",
-        "name": "환인제약",
-        "ticker": "016580",
-        "first_detected_at": {
-          "__datetime__": "2026-12-09T15:23:00+09:00"
-        },
-        "first_threshold": 10860.0,
-        "first_price": 10890.0,
-        "first_atr": 227.0,
-        "status": "추적중",
-        "closed_reason": "",
-        "closed_at": null,
-        "outcome": "미주문",
-        "outcome_reason": "KOSPI 지수 필터: 2026-12-16 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
-        "outcome_at": {
-          "__datetime__": "2026-12-17T15:14:58.995303+09:00"
-        },
-        "latest_close": 10730.0,
-        "latest_date": {
-          "__date__": "2026-12-16"
-        },
-        "latest_atr": 225.0,
-        "latest_line": 10910.0,
-        "change_pct": -1.2,
-        "atr_mult": -0.57,
-        "dist_to_line": 180.0,
-        "dist_to_line_atr": 0.8,
-        "level_state": "최초선아래",
-        "new_breakout": "미해당",
-        "refresh_state": "갱신됨",
-        "refresh_note": "",
-        "user_memo": ""
-      },
-      "page_id": "4310fc3e-53fc-8180-8f2d-f568c2d6ffe2",
-      "fields": {
-        "outcome_reason": "KOSPI 지수 필터: 2026-12-16 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
-        "outcome_at": {
-          "__datetime__": "2026-12-17T15:14:58.995303+09:00"
-        }
-      },
-      "state": "queued"
-    }
-  ],
+  "events": [],
+  "plans": [],
   "prepare_cursor": "7241b10cf7704e9987977563e23bf624",
-  "deliver_cursor": "7a45a5b861404dad8c3b8860312d1e24",
+  "deliver_cursor": "f2280dd1ed84477f8f69477b30262e62",
   "excluded_events": [
     {
       "event": {
