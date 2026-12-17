@@ -1,8 +1,166 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "d47468c7b04e414ea2314a1b87aa0b67",
+  "events": [
+    {
+      "id": "55ea32ad26df4816a47bc0cfedc6314c",
+      "operation": "_set_outcome",
+      "args": [
+        "110990",
+        "자금부족",
+        "현금 부족(필요 760,860원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-17T09:34:39.864454+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "59b394cae73c4dee84704cc842092918",
+      "operation": "_set_outcome",
+      "args": [
+        "141000",
+        "자금부족",
+        "현금 부족(필요 678,150원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-17T09:34:39.934749+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "6ae48e16850b48baaf0c242e90982d6a",
+      "owner": "49942360918:1",
+      "events": [
+        "55ea32ad26df4816a47bc0cfedc6314c"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "fb975c1b4fdd41c592a987b0f2b9ad10",
+        "order_no": "",
+        "order_day": null,
+        "key": "3ec0fc3e-53fc-8188-96b3-cda4aa85d726",
+        "page_id": "3ec0fc3e-53fc-8188-96b3-cda4aa85d726",
+        "name": "디아이티",
+        "ticker": "110990",
+        "first_detected_at": {
+          "__datetime__": "2026-10-01T10:13:00+09:00"
+        },
+        "first_threshold": 18200.0,
+        "first_price": 18230.0,
+        "first_atr": 901.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 760,860원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-17T09:34:39.864454+09:00"
+        },
+        "latest_close": 13650.0,
+        "latest_date": {
+          "__date__": "2026-12-16"
+        },
+        "latest_atr": 886.0,
+        "latest_line": 14060.0,
+        "change_pct": -25.0,
+        "atr_mult": -5.05,
+        "dist_to_line": 410.0,
+        "dist_to_line_atr": 0.46,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "3ec0fc3e-53fc-8188-96b3-cda4aa85d726",
+      "fields": {
+        "outcome_reason": "현금 부족(필요 760,860원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-17T09:34:39.864454+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "b94389d53d1a45e9a3fdfc2091ebbb57",
+      "owner": "49942360918:1",
+      "events": [
+        "59b394cae73c4dee84704cc842092918"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "6ed1eea819f7454c9a5b83e122e54d05",
+        "order_no": "",
+        "order_day": null,
+        "key": "4390fc3e-53fc-814c-9b26-c96dfae3af0a",
+        "page_id": "4390fc3e-53fc-814c-9b26-c96dfae3af0a",
+        "name": "비아트론",
+        "ticker": "141000",
+        "first_detected_at": {
+          "__datetime__": "2026-12-17T09:03:00+09:00"
+        },
+        "first_threshold": 14890.0,
+        "first_price": 15070.0,
+        "first_atr": 1060.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 678,150원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-17T09:34:39.934749+09:00"
+        },
+        "latest_close": null,
+        "latest_date": null,
+        "latest_atr": null,
+        "latest_line": null,
+        "change_pct": null,
+        "atr_mult": null,
+        "dist_to_line": null,
+        "dist_to_line_atr": null,
+        "level_state": "",
+        "new_breakout": "",
+        "refresh_state": "",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4390fc3e-53fc-814c-9b26-c96dfae3af0a",
+      "fields": {
+        "outcome_reason": "현금 부족(필요 678,150원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-17T09:34:39.934749+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "d14e1f19d69c4d0b98f1d17feba7654f",
   "deliver_cursor": "a855d85917b4465a9298606d601d396a",
   "excluded_events": [
     {
