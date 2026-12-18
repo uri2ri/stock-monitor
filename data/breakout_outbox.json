@@ -1,8 +1,324 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "c8c95d46965944fb964da3308e6fa982",
+  "events": [
+    {
+      "id": "531f3da30dfb4ea3aabeafee209641dc",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "097230",
+          "name": "HJ중공업",
+          "high20": 12350.0,
+          "price": 12400.0,
+          "atr20": 651.0
+        },
+        {
+          "__datetime__": "2026-12-18T09:23:43.557637+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "5cb5404d59c245e8b883d16b63b3c99c",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "122640",
+          "name": "예스티",
+          "high20": 32500.0,
+          "price": 32650.0,
+          "atr20": 2519.0
+        },
+        {
+          "__datetime__": "2026-12-18T09:23:43.557637+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "60e7e1dfdb66481c95a5f83fa39513c7",
+      "operation": "_set_outcome",
+      "args": [
+        "012330",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-17 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-18T09:24:35.419536+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "01b6c1f53f514e44abf568c62820b27a",
+      "operation": "_set_outcome",
+      "args": [
+        "097230",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-17 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-18T09:24:35.442696+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "99a8cb73eb654f7baf4efb2912c6b3d4",
+      "operation": "_set_outcome",
+      "args": [
+        "071970",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-17 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-18T09:24:35.465723+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "d1987eadb3f24b83b786ffdf1301ba76",
+      "operation": "_set_outcome",
+      "args": [
+        "122640",
+        "자금부족",
+        "현금 부족(필요 620,350원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-18T09:24:40.014907+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "db64e921a64447f0b0176519dc924af0",
+      "owner": "50191796745:1",
+      "events": [
+        "531f3da30dfb4ea3aabeafee209641dc",
+        "01b6c1f53f514e44abf568c62820b27a"
+      ],
+      "record": {
+        "event_id": "531f3da30dfb4ea3aabeafee209641dc",
+        "ticker": "097230",
+        "name": "HJ중공업",
+        "first_detected_at": {
+          "__datetime__": "2026-12-18T09:23:43.557637+09:00"
+        },
+        "first_threshold": 12350.0,
+        "first_price": 12400.0,
+        "first_atr": 651.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-17 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-18T09:24:35.442696+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "531f3da30dfb4ea3aabeafee209641dc",
+        "ticker": "097230",
+        "name": "HJ중공업",
+        "first_detected_at": {
+          "__datetime__": "2026-12-18T09:23:43.557637+09:00"
+        },
+        "first_threshold": 12350.0,
+        "first_price": 12400.0,
+        "first_atr": 651.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-17 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-18T09:24:35.442696+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "63d478308ce5478187f4ed27a7589a48",
+      "owner": "50191796745:1",
+      "events": [
+        "5cb5404d59c245e8b883d16b63b3c99c",
+        "d1987eadb3f24b83b786ffdf1301ba76"
+      ],
+      "record": {
+        "event_id": "5cb5404d59c245e8b883d16b63b3c99c",
+        "ticker": "122640",
+        "name": "예스티",
+        "first_detected_at": {
+          "__datetime__": "2026-12-18T09:23:43.557637+09:00"
+        },
+        "first_threshold": 32500.0,
+        "first_price": 32650.0,
+        "first_atr": 2519.0,
+        "status": "추적중",
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 620,350원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-18T09:24:40.014907+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "5cb5404d59c245e8b883d16b63b3c99c",
+        "ticker": "122640",
+        "name": "예스티",
+        "first_detected_at": {
+          "__datetime__": "2026-12-18T09:23:43.557637+09:00"
+        },
+        "first_threshold": 32500.0,
+        "first_price": 32650.0,
+        "first_atr": 2519.0,
+        "status": "추적중",
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 620,350원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-18T09:24:40.014907+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "9c01e9625b784711b782dd95f0d6dfe3",
+      "owner": "50191796745:1",
+      "events": [
+        "60e7e1dfdb66481c95a5f83fa39513c7"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "a35ab0e0961e438cb22dc9fa2cc2b258",
+        "order_no": "",
+        "order_day": null,
+        "key": "4330fc3e-53fc-81ff-a63c-f4559222bfd5",
+        "page_id": "4330fc3e-53fc-81ff-a63c-f4559222bfd5",
+        "name": "현대모비스",
+        "ticker": "012330",
+        "first_detected_at": {
+          "__datetime__": "2026-12-11T09:53:00+09:00"
+        },
+        "first_threshold": 390000.0,
+        "first_price": 391000.0,
+        "first_atr": 19975.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-17 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-18T09:24:35.419536+09:00"
+        },
+        "latest_close": 390000.0,
+        "latest_date": {
+          "__date__": "2026-12-17"
+        },
+        "latest_atr": 20169.0,
+        "latest_line": 401500.0,
+        "change_pct": 0.0,
+        "atr_mult": 0.0,
+        "dist_to_line": 11500.0,
+        "dist_to_line_atr": 0.57,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4330fc3e-53fc-81ff-a63c-f4559222bfd5",
+      "fields": {
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-17 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-18T09:24:35.419536+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "b654c15e074545fcbebf9ebc72ba1c80",
+      "owner": "50191796745:1",
+      "events": [
+        "99a8cb73eb654f7baf4efb2912c6b3d4"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "51bcfb7a87534978a5486590966c501c",
+        "order_no": "",
+        "order_day": null,
+        "key": "42b0fc3e-53fc-8198-af63-c90020c49bc2",
+        "page_id": "42b0fc3e-53fc-8198-af63-c90020c49bc2",
+        "name": "HD현대마린엔진",
+        "ticker": "071970",
+        "first_detected_at": {
+          "__datetime__": "2026-12-03T11:53:00+09:00"
+        },
+        "first_threshold": 40800.0,
+        "first_price": 40850.0,
+        "first_atr": 2756.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-17 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-18T09:24:35.465723+09:00"
+        },
+        "latest_close": 39700.0,
+        "latest_date": {
+          "__date__": "2026-12-17"
+        },
+        "latest_atr": 2519.0,
+        "latest_line": 41300.0,
+        "change_pct": -2.7,
+        "atr_mult": -0.4,
+        "dist_to_line": 1600.0,
+        "dist_to_line_atr": 0.64,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "42b0fc3e-53fc-8198-af63-c90020c49bc2",
+      "fields": {
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-17 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-18T09:24:35.465723+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "c5b00dbd44d7489c87aebcd050477ba6",
   "deliver_cursor": "8e6a89e0f13c4b8f894503d1f0fdb74a",
   "excluded_events": [
     {
