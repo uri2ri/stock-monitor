@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "33741ba758e1432ab9de208f10d38e3d",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "331740",
-          "name": "아우토크립트",
-          "high20": 10020.0,
-          "price": 10160.0,
-          "atr20": 784.0
-        },
-        {
-          "__datetime__": "2026-12-18T09:03:28.077401+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "82abd0461f694151bae33507aa4c6078",
       "operation": "record_breakout",
       "args": [
@@ -53,23 +36,6 @@
       }
     },
     {
-      "id": "ead2d357682f4138821e39f23b86e595",
-      "operation": "_set_outcome",
-      "args": [
-        "331740",
-        "미주문",
-        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        {
-          "__datetime__": "2026-12-18T09:03:53.671164+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "33cdd9ee87fc4dacb97705aecfe9966a",
       "operation": "_set_outcome",
       "args": [
@@ -88,50 +54,6 @@
     }
   ],
   "plans": [
-    {
-      "id": "81697e55c470439db864cb9dd7942566",
-      "owner": "50188711214:1",
-      "events": [
-        "33741ba758e1432ab9de208f10d38e3d",
-        "ead2d357682f4138821e39f23b86e595"
-      ],
-      "record": {
-        "event_id": "33741ba758e1432ab9de208f10d38e3d",
-        "ticker": "331740",
-        "name": "아우토크립트",
-        "first_detected_at": {
-          "__datetime__": "2026-12-18T09:03:28.077401+09:00"
-        },
-        "first_threshold": 10020.0,
-        "first_price": 10160.0,
-        "first_atr": 784.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-18T09:03:53.671164+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "33741ba758e1432ab9de208f10d38e3d",
-        "ticker": "331740",
-        "name": "아우토크립트",
-        "first_detected_at": {
-          "__datetime__": "2026-12-18T09:03:28.077401+09:00"
-        },
-        "first_threshold": 10020.0,
-        "first_price": 10160.0,
-        "first_atr": 784.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-18T09:03:53.671164+09:00"
-        }
-      },
-      "state": "creating"
-    },
     {
       "id": "4f862733822942bf99fc972cfc6079d1",
       "owner": "50188711214:1",
@@ -174,7 +96,7 @@
           "__datetime__": "2026-12-18T09:03:53.684902+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "4033911881e342b484f76c83b54c4f0e",
@@ -240,7 +162,7 @@
     }
   ],
   "prepare_cursor": "33cdd9ee87fc4dacb97705aecfe9966a",
-  "deliver_cursor": "81697e55c470439db864cb9dd7942566",
+  "deliver_cursor": "4f862733822942bf99fc972cfc6079d1",
   "excluded_events": [
     {
       "event": {
