@@ -113,7 +113,7 @@
           "__datetime__": "2026-12-18T13:05:12.822743+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "f4bdbfb6200b45cbafd60256ff0c9ac4",
@@ -241,7 +241,7 @@
     }
   ],
   "prepare_cursor": "0a6a9ed087c34a17a12ed535d737a6be",
-  "deliver_cursor": "4060241288994e6c808cc7894703f037",
+  "deliver_cursor": "1c7810d2e9304673aa49918f71e59cc0",
   "excluded_events": [
     {
       "event": {
