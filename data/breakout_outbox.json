@@ -1,90 +1,9 @@
 {
   "version": 1,
-  "events": [
-    {
-      "id": "39b4e729cfff465c8840a63b7927b479",
-      "operation": "_set_outcome",
-      "args": [
-        "204270",
-        "자금부족",
-        "현금 부족(필요 597,800원 · 가용 354,890원)",
-        {
-          "__datetime__": "2026-12-18T11:45:02.520028+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    }
-  ],
-  "plans": [
-    {
-      "id": "51d21659db87433880022b37a7bf9090",
-      "owner": "50211559405:1",
-      "events": [
-        "39b4e729cfff465c8840a63b7927b479"
-      ],
-      "record": {
-        "account_type": "",
-        "account_key": "",
-        "order_side": "",
-        "order_qty": null,
-        "filled_qty": null,
-        "unverified_qty": null,
-        "execution_price": null,
-        "execution_state": "",
-        "execution_checked_at": null,
-        "event_id": "9a85cb60f8c2490a83b46e12a3eeb2cd",
-        "order_no": "",
-        "order_day": null,
-        "key": "3e20fc3e-53fc-81a4-a2ae-f87c9db260bb",
-        "page_id": "3e20fc3e-53fc-81a4-a2ae-f87c9db260bb",
-        "name": "제이앤티씨",
-        "ticker": "204270",
-        "first_detected_at": {
-          "__datetime__": "2026-09-21T09:03:00+09:00"
-        },
-        "first_threshold": 23850.0,
-        "first_price": 25900.0,
-        "first_atr": 1615.0,
-        "status": "추적중",
-        "closed_reason": "",
-        "closed_at": null,
-        "outcome": "자금부족",
-        "outcome_reason": "현금 부족(필요 597,800원 · 가용 354,890원)",
-        "outcome_at": {
-          "__datetime__": "2026-12-18T11:45:02.520028+09:00"
-        },
-        "latest_close": 20800.0,
-        "latest_date": {
-          "__date__": "2026-12-17"
-        },
-        "latest_atr": 1639.0,
-        "latest_line": 21300.0,
-        "change_pct": -12.79,
-        "atr_mult": -1.89,
-        "dist_to_line": 500.0,
-        "dist_to_line_atr": 0.31,
-        "level_state": "최초선아래",
-        "new_breakout": "미해당",
-        "refresh_state": "갱신됨",
-        "refresh_note": "",
-        "user_memo": ""
-      },
-      "page_id": "3e20fc3e-53fc-81a4-a2ae-f87c9db260bb",
-      "fields": {
-        "outcome_reason": "현금 부족(필요 597,800원 · 가용 354,890원)",
-        "outcome_at": {
-          "__datetime__": "2026-12-18T11:45:02.520028+09:00"
-        }
-      },
-      "state": "queued"
-    }
-  ],
+  "events": [],
+  "plans": [],
   "prepare_cursor": "2520822e04554e598421545fafc35ab0",
-  "deliver_cursor": "79d1d88303954c4bab387acf52619221",
+  "deliver_cursor": "51d21659db87433880022b37a7bf9090",
   "excluded_events": [
     {
       "event": {
