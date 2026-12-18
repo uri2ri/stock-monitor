@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "531f3da30dfb4ea3aabeafee209641dc",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "097230",
-          "name": "HJ중공업",
-          "high20": 12350.0,
-          "price": 12400.0,
-          "atr20": 651.0
-        },
-        {
-          "__datetime__": "2026-12-18T09:23:43.557637+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "5cb5404d59c245e8b883d16b63b3c99c",
       "operation": "record_breakout",
       "args": [
@@ -44,23 +27,6 @@
         "KOSPI 지수 필터: 2026-12-17 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
         {
           "__datetime__": "2026-12-18T09:24:35.419536+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
-      "id": "01b6c1f53f514e44abf568c62820b27a",
-      "operation": "_set_outcome",
-      "args": [
-        "097230",
-        "미주문",
-        "KOSPI 지수 필터: 2026-12-17 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
-        {
-          "__datetime__": "2026-12-18T09:24:35.442696+09:00"
         }
       ],
       "kwargs": {
@@ -106,50 +72,6 @@
   ],
   "plans": [
     {
-      "id": "db64e921a64447f0b0176519dc924af0",
-      "owner": "50191796745:1",
-      "events": [
-        "531f3da30dfb4ea3aabeafee209641dc",
-        "01b6c1f53f514e44abf568c62820b27a"
-      ],
-      "record": {
-        "event_id": "531f3da30dfb4ea3aabeafee209641dc",
-        "ticker": "097230",
-        "name": "HJ중공업",
-        "first_detected_at": {
-          "__datetime__": "2026-12-18T09:23:43.557637+09:00"
-        },
-        "first_threshold": 12350.0,
-        "first_price": 12400.0,
-        "first_atr": 651.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "KOSPI 지수 필터: 2026-12-17 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
-        "outcome_at": {
-          "__datetime__": "2026-12-18T09:24:35.442696+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "531f3da30dfb4ea3aabeafee209641dc",
-        "ticker": "097230",
-        "name": "HJ중공업",
-        "first_detected_at": {
-          "__datetime__": "2026-12-18T09:23:43.557637+09:00"
-        },
-        "first_threshold": 12350.0,
-        "first_price": 12400.0,
-        "first_atr": 651.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "KOSPI 지수 필터: 2026-12-17 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
-        "outcome_at": {
-          "__datetime__": "2026-12-18T09:24:35.442696+09:00"
-        }
-      },
-      "state": "creating"
-    },
-    {
       "id": "63d478308ce5478187f4ed27a7589a48",
       "owner": "50191796745:1",
       "events": [
@@ -191,7 +113,7 @@
           "__datetime__": "2026-12-18T09:24:40.014907+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "9c01e9625b784711b782dd95f0d6dfe3",
@@ -319,7 +241,7 @@
     }
   ],
   "prepare_cursor": "c5b00dbd44d7489c87aebcd050477ba6",
-  "deliver_cursor": "db64e921a64447f0b0176519dc924af0",
+  "deliver_cursor": "63d478308ce5478187f4ed27a7589a48",
   "excluded_events": [
     {
       "event": {
