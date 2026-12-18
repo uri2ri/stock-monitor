@@ -1,8 +1,168 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "9361e8c9fb4c4d65969e872efab58840",
+  "events": [
+    {
+      "id": "68d9b4f8b8ea4dbb8337e944769252e5",
+      "operation": "_set_outcome",
+      "args": [
+        "016580",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-17 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-18T12:05:03.132169+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "24c10b4c429c46668ce86207bdb9d8de",
+      "operation": "_set_outcome",
+      "args": [
+        "261780",
+        "자금부족",
+        "현금 부족(필요 634,920원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-18T12:05:09.661608+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "cfc4aabd9888480ca2e8d95bd0dc6885",
+      "owner": "50214113896:1",
+      "events": [
+        "68d9b4f8b8ea4dbb8337e944769252e5"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "19a9c338a6f54e3db3a090e46c94d833",
+        "order_no": "",
+        "order_day": null,
+        "key": "4310fc3e-53fc-8180-8f2d-f568c2d6ffe2",
+        "page_id": "4310fc3e-53fc-8180-8f2d-f568c2d6ffe2",
+        "name": "환인제약",
+        "ticker": "016580",
+        "first_detected_at": {
+          "__datetime__": "2026-12-09T15:23:00+09:00"
+        },
+        "first_threshold": 10860.0,
+        "first_price": 10890.0,
+        "first_atr": 227.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-17 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-18T12:05:03.132169+09:00"
+        },
+        "latest_close": 10910.0,
+        "latest_date": {
+          "__date__": "2026-12-17"
+        },
+        "latest_atr": 230.0,
+        "latest_line": 10940.0,
+        "change_pct": 0.46,
+        "atr_mult": 0.22,
+        "dist_to_line": 30.0,
+        "dist_to_line_atr": 0.13,
+        "level_state": "최초선위",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4310fc3e-53fc-8180-8f2d-f568c2d6ffe2",
+      "fields": {
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-17 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-18T12:05:03.132169+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "32bc0e5484084e6c8b829314f85ed794",
+      "owner": "50214113896:1",
+      "events": [
+        "24c10b4c429c46668ce86207bdb9d8de"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "b1dc8dabc2fb418f86a828c39e227062",
+        "order_no": "",
+        "order_day": null,
+        "key": "4010fc3e-53fc-8126-9f72-eb3da3b477bc",
+        "page_id": "4010fc3e-53fc-8126-9f72-eb3da3b477bc",
+        "name": "아리바이오랩",
+        "ticker": "261780",
+        "first_detected_at": {
+          "__datetime__": "2026-10-22T09:03:00+09:00"
+        },
+        "first_threshold": 4225.0,
+        "first_price": 4235.0,
+        "first_atr": 330.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 634,920원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-18T12:05:09.661608+09:00"
+        },
+        "latest_close": 4700.0,
+        "latest_date": {
+          "__date__": "2026-12-17"
+        },
+        "latest_atr": 358.0,
+        "latest_line": 4760.0,
+        "change_pct": 11.24,
+        "atr_mult": 1.44,
+        "dist_to_line": 60.0,
+        "dist_to_line_atr": 0.17,
+        "level_state": "최초선위",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4010fc3e-53fc-8126-9f72-eb3da3b477bc",
+      "fields": {
+        "outcome_reason": "현금 부족(필요 634,920원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-18T12:05:09.661608+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "52d3e9c150bf4cc28ec548565770f981",
   "deliver_cursor": "4eb3900e23494ea99fa4baae67ec8d5c",
   "excluded_events": [
     {
