@@ -1,8 +1,219 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "1f6105e9c84d4b3dbfd61a13ccf086a1",
+  "events": [
+    {
+      "id": "73ae816fa51b488484d4aa064c0ccdc6",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "267270",
+          "name": "HD건설기계",
+          "high20": 89200.0,
+          "price": 89500.0,
+          "atr20": 5296.0
+        },
+        {
+          "__datetime__": "2026-12-18T09:43:57.841838+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "48f4870519f14485a2eb847ff16095c4",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "281740",
+          "name": "레이크머티리얼즈",
+          "high20": 14380.0,
+          "price": 14430.0,
+          "atr20": 1001.0
+        },
+        {
+          "__datetime__": "2026-12-18T09:43:57.841838+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "6f01c44f7b644e94803139155bb53f59",
+      "operation": "_set_outcome",
+      "args": [
+        "192650",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-17 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-18T09:45:48.994896+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "92fb665cc8114334aca97df48cda58d8",
+      "operation": "_set_outcome",
+      "args": [
+        "267270",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-17 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-18T09:45:49.012007+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "e913a33e13cc4e0884f32fb9fa17dee3",
+      "owner": "50194845425:1",
+      "events": [
+        "73ae816fa51b488484d4aa064c0ccdc6",
+        "92fb665cc8114334aca97df48cda58d8"
+      ],
+      "record": {
+        "event_id": "73ae816fa51b488484d4aa064c0ccdc6",
+        "ticker": "267270",
+        "name": "HD건설기계",
+        "first_detected_at": {
+          "__datetime__": "2026-12-18T09:43:57.841838+09:00"
+        },
+        "first_threshold": 89200.0,
+        "first_price": 89500.0,
+        "first_atr": 5296.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-17 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-18T09:45:49.012007+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "73ae816fa51b488484d4aa064c0ccdc6",
+        "ticker": "267270",
+        "name": "HD건설기계",
+        "first_detected_at": {
+          "__datetime__": "2026-12-18T09:43:57.841838+09:00"
+        },
+        "first_threshold": 89200.0,
+        "first_price": 89500.0,
+        "first_atr": 5296.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-17 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-18T09:45:49.012007+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "05ef36ebe49940bebe0711afba15af09",
+      "owner": "50194845425:1",
+      "events": [
+        "48f4870519f14485a2eb847ff16095c4"
+      ],
+      "record": {
+        "event_id": "48f4870519f14485a2eb847ff16095c4",
+        "ticker": "281740",
+        "name": "레이크머티리얼즈",
+        "first_detected_at": {
+          "__datetime__": "2026-12-18T09:43:57.841838+09:00"
+        },
+        "first_threshold": 14380.0,
+        "first_price": 14430.0,
+        "first_atr": 1001.0,
+        "status": "추적중",
+        "outcome": ""
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "48f4870519f14485a2eb847ff16095c4",
+        "ticker": "281740",
+        "name": "레이크머티리얼즈",
+        "first_detected_at": {
+          "__datetime__": "2026-12-18T09:43:57.841838+09:00"
+        },
+        "first_threshold": 14380.0,
+        "first_price": 14430.0,
+        "first_atr": 1001.0,
+        "status": "추적중",
+        "outcome": ""
+      },
+      "state": "queued"
+    },
+    {
+      "id": "3eb5276dcc5a49f3b6ecf1b11ba67b17",
+      "owner": "50194845425:1",
+      "events": [
+        "6f01c44f7b644e94803139155bb53f59"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "4e06267ad2e74dd09ee92c0cbc967d85",
+        "order_no": "",
+        "order_day": null,
+        "key": "4360fc3e-53fc-8167-bb6a-f914161ebc1b",
+        "page_id": "4360fc3e-53fc-8167-bb6a-f914161ebc1b",
+        "name": "드림텍",
+        "ticker": "192650",
+        "first_detected_at": {
+          "__datetime__": "2026-12-14T13:53:00+09:00"
+        },
+        "first_threshold": 5980.0,
+        "first_price": 6200.0,
+        "first_atr": 455.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-17 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-18T09:45:48.994896+09:00"
+        },
+        "latest_close": 6430.0,
+        "latest_date": {
+          "__date__": "2026-12-17"
+        },
+        "latest_atr": 454.0,
+        "latest_line": 6520.0,
+        "change_pct": 7.53,
+        "atr_mult": 0.99,
+        "dist_to_line": 90.0,
+        "dist_to_line_atr": 0.2,
+        "level_state": "최초선위",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4360fc3e-53fc-8167-bb6a-f914161ebc1b",
+      "fields": {
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-17 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-18T09:45:48.994896+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "92e159426b2445a19540cf9be988b154",
   "deliver_cursor": "3214d2cc70774905a68e61d5aaf1daa8",
   "excluded_events": [
     {
