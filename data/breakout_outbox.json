@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "73ae816fa51b488484d4aa064c0ccdc6",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "267270",
-          "name": "HD건설기계",
-          "high20": 89200.0,
-          "price": 89500.0,
-          "atr20": 5296.0
-        },
-        {
-          "__datetime__": "2026-12-18T09:43:57.841838+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "48f4870519f14485a2eb847ff16095c4",
       "operation": "record_breakout",
       "args": [
@@ -51,70 +34,9 @@
         "order_day": null,
         "identity": null
       }
-    },
-    {
-      "id": "92fb665cc8114334aca97df48cda58d8",
-      "operation": "_set_outcome",
-      "args": [
-        "267270",
-        "미주문",
-        "KOSPI 지수 필터: 2026-12-17 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
-        {
-          "__datetime__": "2026-12-18T09:45:49.012007+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
     }
   ],
   "plans": [
-    {
-      "id": "e913a33e13cc4e0884f32fb9fa17dee3",
-      "owner": "50194845425:1",
-      "events": [
-        "73ae816fa51b488484d4aa064c0ccdc6",
-        "92fb665cc8114334aca97df48cda58d8"
-      ],
-      "record": {
-        "event_id": "73ae816fa51b488484d4aa064c0ccdc6",
-        "ticker": "267270",
-        "name": "HD건설기계",
-        "first_detected_at": {
-          "__datetime__": "2026-12-18T09:43:57.841838+09:00"
-        },
-        "first_threshold": 89200.0,
-        "first_price": 89500.0,
-        "first_atr": 5296.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "KOSPI 지수 필터: 2026-12-17 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
-        "outcome_at": {
-          "__datetime__": "2026-12-18T09:45:49.012007+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "73ae816fa51b488484d4aa064c0ccdc6",
-        "ticker": "267270",
-        "name": "HD건설기계",
-        "first_detected_at": {
-          "__datetime__": "2026-12-18T09:43:57.841838+09:00"
-        },
-        "first_threshold": 89200.0,
-        "first_price": 89500.0,
-        "first_atr": 5296.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "KOSPI 지수 필터: 2026-12-17 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
-        "outcome_at": {
-          "__datetime__": "2026-12-18T09:45:49.012007+09:00"
-        }
-      },
-      "state": "creating"
-    },
     {
       "id": "05ef36ebe49940bebe0711afba15af09",
       "owner": "50194845425:1",
@@ -148,7 +70,7 @@
         "status": "추적중",
         "outcome": ""
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "3eb5276dcc5a49f3b6ecf1b11ba67b17",
@@ -214,7 +136,7 @@
     }
   ],
   "prepare_cursor": "92e159426b2445a19540cf9be988b154",
-  "deliver_cursor": "e913a33e13cc4e0884f32fb9fa17dee3",
+  "deliver_cursor": "05ef36ebe49940bebe0711afba15af09",
   "excluded_events": [
     {
       "event": {
