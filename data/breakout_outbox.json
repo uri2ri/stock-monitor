@@ -1,8 +1,89 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "4e8218d4b0af4ef59b69473437624a20",
+  "events": [
+    {
+      "id": "210c80f31c5b4788b9182b40683be193",
+      "operation": "_set_outcome",
+      "args": [
+        "052020",
+        "자금부족",
+        "현금 부족(필요 824,180원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-18T11:05:13.068360+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "c5f1a9efdff94e278786342251b342ce",
+      "owner": "50206179883:1",
+      "events": [
+        "210c80f31c5b4788b9182b40683be193"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "c457423e17fc4fd89caad97b55100b6b",
+        "order_no": "",
+        "order_day": null,
+        "key": "4360fc3e-53fc-815c-81ca-f377c7946b94",
+        "page_id": "4360fc3e-53fc-815c-81ca-f377c7946b94",
+        "name": "에스티큐브",
+        "ticker": "052020",
+        "first_detected_at": {
+          "__datetime__": "2026-12-14T09:43:00+09:00"
+        },
+        "first_threshold": 7870.0,
+        "first_price": 7890.0,
+        "first_atr": 488.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 824,180원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-18T11:05:13.068360+09:00"
+        },
+        "latest_close": 8310.0,
+        "latest_date": {
+          "__date__": "2026-12-17"
+        },
+        "latest_atr": 486.0,
+        "latest_line": 8380.0,
+        "change_pct": 5.59,
+        "atr_mult": 0.9,
+        "dist_to_line": 70.0,
+        "dist_to_line_atr": 0.14,
+        "level_state": "최초선위",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4360fc3e-53fc-815c-81ca-f377c7946b94",
+      "fields": {
+        "outcome_reason": "현금 부족(필요 824,180원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-18T11:05:13.068360+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "a0d5e2b289e447b1897da03947b13191",
   "deliver_cursor": "93c1cfae530546f1a3d869277b68c52c",
   "excluded_events": [
     {
