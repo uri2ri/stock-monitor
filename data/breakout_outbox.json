@@ -1,90 +1,9 @@
 {
   "version": 1,
-  "events": [
-    {
-      "id": "abdf09a951d54ed1be19d431d036ae52",
-      "operation": "_set_outcome",
-      "args": [
-        "064400",
-        "미주문",
-        "KOSPI 지수 필터: 2026-12-17 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
-        {
-          "__datetime__": "2026-12-18T13:55:09.212656+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    }
-  ],
-  "plans": [
-    {
-      "id": "d16174ae27844d4b8a5cebaa169e87f0",
-      "owner": "50227967586:1",
-      "events": [
-        "abdf09a951d54ed1be19d431d036ae52"
-      ],
-      "record": {
-        "account_type": "",
-        "account_key": "",
-        "order_side": "",
-        "order_qty": null,
-        "filled_qty": null,
-        "unverified_qty": null,
-        "execution_price": null,
-        "execution_state": "",
-        "execution_checked_at": null,
-        "event_id": "0332fa186b3f44b2a19b24f2c7bc3bb8",
-        "order_no": "",
-        "order_day": null,
-        "key": "4060fc3e-53fc-81a4-9d1a-e2296846a553",
-        "page_id": "4060fc3e-53fc-81a4-9d1a-e2296846a553",
-        "name": "LG씨엔에스",
-        "ticker": "064400",
-        "first_detected_at": {
-          "__datetime__": "2026-10-27T09:23:00+09:00"
-        },
-        "first_threshold": 75000.0,
-        "first_price": 75100.0,
-        "first_atr": 3523.0,
-        "status": "추적중",
-        "closed_reason": "",
-        "closed_at": null,
-        "outcome": "미주문",
-        "outcome_reason": "KOSPI 지수 필터: 2026-12-17 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
-        "outcome_at": {
-          "__datetime__": "2026-12-18T13:55:09.212656+09:00"
-        },
-        "latest_close": 98500.0,
-        "latest_date": {
-          "__date__": "2026-12-17"
-        },
-        "latest_atr": 5880.0,
-        "latest_line": 99000.0,
-        "change_pct": 31.33,
-        "atr_mult": 6.67,
-        "dist_to_line": 500.0,
-        "dist_to_line_atr": 0.09,
-        "level_state": "최초선위",
-        "new_breakout": "미해당",
-        "refresh_state": "갱신됨",
-        "refresh_note": "",
-        "user_memo": ""
-      },
-      "page_id": "4060fc3e-53fc-81a4-9d1a-e2296846a553",
-      "fields": {
-        "outcome_reason": "KOSPI 지수 필터: 2026-12-17 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
-        "outcome_at": {
-          "__datetime__": "2026-12-18T13:55:09.212656+09:00"
-        }
-      },
-      "state": "queued"
-    }
-  ],
+  "events": [],
+  "plans": [],
   "prepare_cursor": "0760f687e13f47a093342a22c7e1247a",
-  "deliver_cursor": "bdb3e8f5602a4955861ba02d3b43557a",
+  "deliver_cursor": "d16174ae27844d4b8a5cebaa169e87f0",
   "excluded_events": [
     {
       "event": {
