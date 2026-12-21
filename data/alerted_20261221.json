@@ -420,6 +420,51 @@
       "value_avg_5": 3557256148.0,
       "vol_active_days": 4,
       "status": "진입가능"
+    },
+    "058850": {
+      "time": "09:33",
+      "name": "KTcs",
+      "sector": "IT 서비스",
+      "market": "KOSPI",
+      "price": 2545.0,
+      "high20": 2540.0,
+      "atr20": 65.0,
+      "gap_atr": 0.077,
+      "unit_shares": 7692,
+      "value_avg_20": 552194195.0,
+      "value_avg_5": 665235418.0,
+      "vol_active_days": 4,
+      "status": "진입가능"
+    },
+    "003780": {
+      "time": "09:33",
+      "name": "진양산업",
+      "sector": "화학",
+      "market": "KOSPI",
+      "price": 9420.0,
+      "high20": 9400.0,
+      "atr20": 465.0,
+      "gap_atr": 0.043,
+      "unit_shares": 1075,
+      "value_avg_20": 7899049532.0,
+      "value_avg_5": 5434762906.0,
+      "vol_active_days": 1,
+      "status": "진입가능"
+    },
+    "001450": {
+      "time": "09:33",
+      "name": "현대해상",
+      "sector": "보험",
+      "market": "KOSPI",
+      "price": 45850.0,
+      "high20": 45550.0,
+      "atr20": 2482.0,
+      "gap_atr": 0.121,
+      "unit_shares": 201,
+      "value_avg_20": 16963361225.0,
+      "value_avg_5": 30820794940.0,
+      "vol_active_days": 4,
+      "status": "진입가능"
     }
   }
 }
