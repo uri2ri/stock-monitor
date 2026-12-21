@@ -1,88 +1,9 @@
 {
   "version": 1,
-  "events": [
-    {
-      "id": "26b0f27129e04b0b94e931429b07b24e",
-      "operation": "_set_outcome",
-      "args": [
-        "134580",
-        "자금부족",
-        "현금 부족(필요 465,300원 · 가용 354,890원)",
-        {
-          "__datetime__": "2026-12-21T13:55:05.461626+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    }
-  ],
-  "plans": [
-    {
-      "id": "768b5fa3131c4e91bfbe890006e6b8d0",
-      "owner": "50731162755:1",
-      "events": [
-        "26b0f27129e04b0b94e931429b07b24e"
-      ],
-      "record": {
-        "account_type": "",
-        "account_key": "",
-        "order_side": "",
-        "order_qty": null,
-        "filled_qty": null,
-        "unverified_qty": null,
-        "execution_price": null,
-        "execution_state": "",
-        "execution_checked_at": null,
-        "event_id": "069cf39500144b95affb88ddfbb675f6",
-        "order_no": "",
-        "order_day": null,
-        "key": "43d0fc3e-53fc-8147-b4d9-f2757e8502d0",
-        "page_id": "43d0fc3e-53fc-8147-b4d9-f2757e8502d0",
-        "name": "엔키AX",
-        "ticker": "134580",
-        "first_detected_at": {
-          "__datetime__": "2026-12-21T09:03:00+09:00"
-        },
-        "first_threshold": 2800.0,
-        "first_price": 2820.0,
-        "first_atr": 285.0,
-        "status": "추적중",
-        "closed_reason": "",
-        "closed_at": null,
-        "outcome": "자금부족",
-        "outcome_reason": "현금 부족(필요 465,300원 · 가용 354,890원)",
-        "outcome_at": {
-          "__datetime__": "2026-12-21T13:55:05.461626+09:00"
-        },
-        "latest_close": null,
-        "latest_date": null,
-        "latest_atr": null,
-        "latest_line": null,
-        "change_pct": null,
-        "atr_mult": null,
-        "dist_to_line": null,
-        "dist_to_line_atr": null,
-        "level_state": "",
-        "new_breakout": "",
-        "refresh_state": "",
-        "refresh_note": "",
-        "user_memo": ""
-      },
-      "page_id": "43d0fc3e-53fc-8147-b4d9-f2757e8502d0",
-      "fields": {
-        "outcome_reason": "현금 부족(필요 465,300원 · 가용 354,890원)",
-        "outcome_at": {
-          "__datetime__": "2026-12-21T13:55:05.461626+09:00"
-        }
-      },
-      "state": "queued"
-    }
-  ],
+  "events": [],
+  "plans": [],
   "prepare_cursor": "2f68f590857745338ff46debc0cc6cc0",
-  "deliver_cursor": "f0428436673346f98f47cfe4da782428",
+  "deliver_cursor": "768b5fa3131c4e91bfbe890006e6b8d0",
   "excluded_events": [
     {
       "event": {
