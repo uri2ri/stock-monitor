@@ -1,90 +1,9 @@
 {
   "version": 1,
-  "events": [
-    {
-      "id": "ccaf3d59f59b4fb1af4b352486ff15be",
-      "operation": "_set_outcome",
-      "args": [
-        "001060",
-        "미주문",
-        "KOSPI 지수 필터: 2026-12-18 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
-        {
-          "__datetime__": "2026-12-21T10:45:09.886220+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    }
-  ],
-  "plans": [
-    {
-      "id": "f61547f68c3a4c53a9c559576a6f935c",
-      "owner": "50709312341:1",
-      "events": [
-        "ccaf3d59f59b4fb1af4b352486ff15be"
-      ],
-      "record": {
-        "account_type": "",
-        "account_key": "",
-        "order_side": "",
-        "order_qty": null,
-        "filled_qty": null,
-        "unverified_qty": null,
-        "execution_price": null,
-        "execution_state": "",
-        "execution_checked_at": null,
-        "event_id": "209e97f1d14b4a5281cf1897b8d07e03",
-        "order_no": "",
-        "order_day": null,
-        "key": "4360fc3e-53fc-8177-ad27-e363ce389243",
-        "page_id": "4360fc3e-53fc-8177-ad27-e363ce389243",
-        "name": "JW중외제약",
-        "ticker": "001060",
-        "first_detected_at": {
-          "__datetime__": "2026-12-14T10:23:00+09:00"
-        },
-        "first_threshold": 24650.0,
-        "first_price": 24700.0,
-        "first_atr": 814.0,
-        "status": "추적중",
-        "closed_reason": "",
-        "closed_at": null,
-        "outcome": "미주문",
-        "outcome_reason": "KOSPI 지수 필터: 2026-12-18 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
-        "outcome_at": {
-          "__datetime__": "2026-12-21T10:45:09.886220+09:00"
-        },
-        "latest_close": 24800.0,
-        "latest_date": {
-          "__date__": "2026-12-18"
-        },
-        "latest_atr": 764.0,
-        "latest_line": 25100.0,
-        "change_pct": 0.61,
-        "atr_mult": 0.18,
-        "dist_to_line": 300.0,
-        "dist_to_line_atr": 0.39,
-        "level_state": "최초선위",
-        "new_breakout": "미해당",
-        "refresh_state": "갱신됨",
-        "refresh_note": "",
-        "user_memo": ""
-      },
-      "page_id": "4360fc3e-53fc-8177-ad27-e363ce389243",
-      "fields": {
-        "outcome_reason": "KOSPI 지수 필터: 2026-12-18 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
-        "outcome_at": {
-          "__datetime__": "2026-12-21T10:45:09.886220+09:00"
-        }
-      },
-      "state": "queued"
-    }
-  ],
+  "events": [],
+  "plans": [],
   "prepare_cursor": "ccd4dcdafdbe4622bce648ea5257adaa",
-  "deliver_cursor": "52ca02e168f640678d675bd2305ce1bf",
+  "deliver_cursor": "f61547f68c3a4c53a9c559576a6f935c",
   "excluded_events": [
     {
       "event": {
