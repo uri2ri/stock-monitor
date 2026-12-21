@@ -375,6 +375,51 @@
       "value_avg_5": 7742449976.0,
       "vol_active_days": 3,
       "status": "추격금지"
+    },
+    "119500": {
+      "time": "09:23",
+      "name": "포메탈",
+      "sector": "금속",
+      "market": "KOSDAQ",
+      "price": 4140.0,
+      "high20": 4000.0,
+      "atr20": 214.0,
+      "gap_atr": 0.654,
+      "unit_shares": 2336,
+      "value_avg_20": 836632332.0,
+      "value_avg_5": 1290600752.0,
+      "vol_active_days": 4,
+      "status": "추격금지"
+    },
+    "086280": {
+      "time": "09:23",
+      "name": "현대글로비스",
+      "sector": "운송·창고",
+      "market": "KOSPI",
+      "price": 227000.0,
+      "high20": 226000.0,
+      "atr20": 8902.0,
+      "gap_atr": 0.112,
+      "unit_shares": 56,
+      "value_avg_20": 27554274530.0,
+      "value_avg_5": 34318475600.0,
+      "vol_active_days": 3,
+      "status": "진입가능"
+    },
+    "0007C0": {
+      "time": "09:23",
+      "name": "아크릴",
+      "sector": "IT 서비스",
+      "market": "KOSDAQ",
+      "price": 15950.0,
+      "high20": 15880.0,
+      "atr20": 1337.0,
+      "gap_atr": 0.052,
+      "unit_shares": 373,
+      "value_avg_20": 2028613499.0,
+      "value_avg_5": 3557256148.0,
+      "vol_active_days": 4,
+      "status": "진입가능"
     }
   }
 }
