@@ -1,8 +1,403 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "4fce4bffb24249d4b51cf9dcb866d58c",
+  "events": [
+    {
+      "id": "16a70b3314b348ff81110820aaaf23f7",
+      "operation": "_set_outcome",
+      "args": [
+        "395400",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-18 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-21T12:24:59.596121+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "7fd64abab3244481b91a9cff432206fa",
+      "operation": "_set_outcome",
+      "args": [
+        "477850",
+        "자금부족",
+        "현금 부족(필요 624,925원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-21T12:25:02.356666+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "74cc01969fac4b17b9198e62ebb2209d",
+      "operation": "_set_outcome",
+      "args": [
+        "032500",
+        "자금부족",
+        "현금 부족(필요 715,400원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-21T12:25:02.370178+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "8ef31934eee1499c83920c207fea4205",
+      "operation": "_set_outcome",
+      "args": [
+        "039560",
+        "자금부족",
+        "현금 부족(필요 876,000원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-21T12:25:02.397424+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "b113ce11471041c1aaaed898f664f5c6",
+      "operation": "_set_outcome",
+      "args": [
+        "388790",
+        "자금부족",
+        "현금 부족(필요 603,750원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-21T12:25:02.424457+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "4131a55266a048b6a0dae2bf9da66eeb",
+      "owner": "50720776380:1",
+      "events": [
+        "16a70b3314b348ff81110820aaaf23f7"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "72a0dd089080443fad5627129c481fc7",
+        "order_no": "",
+        "order_day": null,
+        "key": "4020fc3e-53fc-81a3-bdac-f1ad0338cefb",
+        "page_id": "4020fc3e-53fc-81a3-bdac-f1ad0338cefb",
+        "name": "SK리츠",
+        "ticker": "395400",
+        "first_detected_at": {
+          "__datetime__": "2026-10-23T14:53:00+09:00"
+        },
+        "first_threshold": 5400.0,
+        "first_price": 5420.0,
+        "first_atr": 142.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-18 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-21T12:24:59.596121+09:00"
+        },
+        "latest_close": 5200.0,
+        "latest_date": {
+          "__date__": "2026-12-18"
+        },
+        "latest_atr": 195.0,
+        "latest_line": 5200.0,
+        "change_pct": -3.7,
+        "atr_mult": -1.41,
+        "dist_to_line": 0.0,
+        "dist_to_line_atr": 0.0,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4020fc3e-53fc-81a3-bdac-f1ad0338cefb",
+      "fields": {
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-18 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-21T12:24:59.596121+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "2ed04e2f2680445b816fd2cec8660bde",
+      "owner": "50720776380:1",
+      "events": [
+        "7fd64abab3244481b91a9cff432206fa"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "a61efcb78ee84f1e810dffbc78f61f7a",
+        "order_no": "",
+        "order_day": null,
+        "key": "4390fc3e-53fc-8154-bada-ddd467b20aef",
+        "page_id": "4390fc3e-53fc-8154-bada-ddd467b20aef",
+        "name": "마키나락스",
+        "ticker": "477850",
+        "first_detected_at": {
+          "__datetime__": "2026-12-17T09:03:00+09:00"
+        },
+        "first_threshold": 17490.0,
+        "first_price": 17520.0,
+        "first_atr": 1343.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 624,925원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-21T12:25:02.356666+09:00"
+        },
+        "latest_close": 16890.0,
+        "latest_date": {
+          "__date__": "2026-12-18"
+        },
+        "latest_atr": 1318.0,
+        "latest_line": 17820.0,
+        "change_pct": -3.43,
+        "atr_mult": -0.45,
+        "dist_to_line": 930.0,
+        "dist_to_line_atr": 0.71,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4390fc3e-53fc-8154-bada-ddd467b20aef",
+      "fields": {
+        "outcome_reason": "현금 부족(필요 624,925원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-21T12:25:02.356666+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "c24d37ca15444219a95e843461361683",
+      "owner": "50720776380:1",
+      "events": [
+        "74cc01969fac4b17b9198e62ebb2209d"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "3a9f609d886b4558a7d63b00376c9479",
+        "order_no": "",
+        "order_day": null,
+        "key": "43a0fc3e-53fc-810f-b21d-ec8bf2d5d67b",
+        "page_id": "43a0fc3e-53fc-810f-b21d-ec8bf2d5d67b",
+        "name": "케이엠더블유",
+        "ticker": "032500",
+        "first_detected_at": {
+          "__datetime__": "2026-12-18T09:13:00+09:00"
+        },
+        "first_threshold": 25000.0,
+        "first_price": 25200.0,
+        "first_atr": 1650.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 715,400원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-21T12:25:02.370178+09:00"
+        },
+        "latest_close": 24550.0,
+        "latest_date": {
+          "__date__": "2026-12-18"
+        },
+        "latest_atr": 1637.0,
+        "latest_line": 25500.0,
+        "change_pct": -1.8,
+        "atr_mult": -0.27,
+        "dist_to_line": 950.0,
+        "dist_to_line_atr": 0.58,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "43a0fc3e-53fc-810f-b21d-ec8bf2d5d67b",
+      "fields": {
+        "outcome_reason": "현금 부족(필요 715,400원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-21T12:25:02.370178+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "bdb3edd1926949ae8185051829c55873",
+      "owner": "50720776380:1",
+      "events": [
+        "8ef31934eee1499c83920c207fea4205"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "233c56a19c9847109657a0e1ae12e4d1",
+        "order_no": "",
+        "order_day": null,
+        "key": "43d0fc3e-53fc-81f4-9103-c77d0a816864",
+        "page_id": "43d0fc3e-53fc-81f4-9103-c77d0a816864",
+        "name": "다산네트웍스",
+        "ticker": "039560",
+        "first_detected_at": {
+          "__datetime__": "2026-12-21T09:43:00+09:00"
+        },
+        "first_threshold": 2990.0,
+        "first_price": 3000.0,
+        "first_atr": 162.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 876,000원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-21T12:25:02.397424+09:00"
+        },
+        "latest_close": null,
+        "latest_date": null,
+        "latest_atr": null,
+        "latest_line": null,
+        "change_pct": null,
+        "atr_mult": null,
+        "dist_to_line": null,
+        "dist_to_line_atr": null,
+        "level_state": "",
+        "new_breakout": "",
+        "refresh_state": "",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "43d0fc3e-53fc-81f4-9103-c77d0a816864",
+      "fields": {
+        "outcome_reason": "현금 부족(필요 876,000원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-21T12:25:02.397424+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "622e39ddc25d4c2690bcb895da5a8832",
+      "owner": "50720776380:1",
+      "events": [
+        "b113ce11471041c1aaaed898f664f5c6"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "168f09702d68475ab70b81ed98a765f0",
+        "order_no": "",
+        "order_day": null,
+        "key": "3f20fc3e-53fc-8149-adbe-fd3d87eeb4e2",
+        "page_id": "3f20fc3e-53fc-8149-adbe-fd3d87eeb4e2",
+        "name": "라이콤",
+        "ticker": "388790",
+        "first_detected_at": {
+          "__datetime__": "2026-10-07T09:03:00+09:00"
+        },
+        "first_threshold": 5890.0,
+        "first_price": 5960.0,
+        "first_atr": 416.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 603,750원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-21T12:25:02.424457+09:00"
+        },
+        "latest_close": 3630.0,
+        "latest_date": {
+          "__date__": "2026-12-18"
+        },
+        "latest_atr": 293.0,
+        "latest_line": 3730.0,
+        "change_pct": -38.37,
+        "atr_mult": -5.43,
+        "dist_to_line": 100.0,
+        "dist_to_line_atr": 0.34,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "3f20fc3e-53fc-8149-adbe-fd3d87eeb4e2",
+      "fields": {
+        "outcome_reason": "현금 부족(필요 603,750원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-21T12:25:02.424457+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "8a04d56c08dc4a35b00cd467d6a0155b",
   "deliver_cursor": "dc8f656cfa5e48dc90ee27c74a812c1b",
   "excluded_events": [
     {
