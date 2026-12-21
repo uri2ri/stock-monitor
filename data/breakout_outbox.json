@@ -1,8 +1,88 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "02034a0dc074430b81af43470c6e39a9",
+  "events": [
+    {
+      "id": "68242b559da54358911663a38a063d01",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "174900",
+          "name": "앱클론",
+          "high20": 27650.0,
+          "price": 27700.0,
+          "atr20": 2383.0
+        },
+        {
+          "__datetime__": "2026-12-21T13:33:41.946418+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "dbe15298412546f19fcfc693fbf46966",
+      "operation": "_set_outcome",
+      "args": [
+        "174900",
+        "자금부족",
+        "현금 부족(필요 526,300원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-21T13:35:15.657284+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "f0428436673346f98f47cfe4da782428",
+      "owner": "50728869767:1",
+      "events": [
+        "68242b559da54358911663a38a063d01",
+        "dbe15298412546f19fcfc693fbf46966"
+      ],
+      "record": {
+        "event_id": "68242b559da54358911663a38a063d01",
+        "ticker": "174900",
+        "name": "앱클론",
+        "first_detected_at": {
+          "__datetime__": "2026-12-21T13:33:41.946418+09:00"
+        },
+        "first_threshold": 27650.0,
+        "first_price": 27700.0,
+        "first_atr": 2383.0,
+        "status": "추적중",
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 526,300원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-21T13:35:15.657284+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "68242b559da54358911663a38a063d01",
+        "ticker": "174900",
+        "name": "앱클론",
+        "first_detected_at": {
+          "__datetime__": "2026-12-21T13:33:41.946418+09:00"
+        },
+        "first_threshold": 27650.0,
+        "first_price": 27700.0,
+        "first_atr": 2383.0,
+        "status": "추적중",
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 526,300원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-21T13:35:15.657284+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "2acb13137f814476bf67e00793f25e51",
   "deliver_cursor": "20f3099d29484f748d65a0c79b20c8e9",
   "excluded_events": [
     {
