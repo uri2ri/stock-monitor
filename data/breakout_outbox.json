@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "73f16c52a4124f72bc7087854aed71f6",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "328130",
-          "name": "루닛",
-          "high20": 20450.0,
-          "price": 20550.0,
-          "atr20": 1499.0
-        },
-        {
-          "__datetime__": "2026-12-21T09:03:45.473690+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "069cf39500144b95affb88ddfbb675f6",
       "operation": "record_breakout",
       "args": [
@@ -138,23 +121,6 @@
       }
     },
     {
-      "id": "4775c759eb7f4074a8f333bdd5cea00b",
-      "operation": "_set_outcome",
-      "args": [
-        "328130",
-        "미주문",
-        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        {
-          "__datetime__": "2026-12-21T09:04:05.165083+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "3f566647d26a455c8d85ccf7dbcaa89c",
       "operation": "_set_outcome",
       "args": [
@@ -225,50 +191,6 @@
   ],
   "plans": [
     {
-      "id": "f74be2dbd16b4afd8da22580662a367b",
-      "owner": "50698259832:1",
-      "events": [
-        "73f16c52a4124f72bc7087854aed71f6",
-        "4775c759eb7f4074a8f333bdd5cea00b"
-      ],
-      "record": {
-        "event_id": "73f16c52a4124f72bc7087854aed71f6",
-        "ticker": "328130",
-        "name": "루닛",
-        "first_detected_at": {
-          "__datetime__": "2026-12-21T09:03:45.473690+09:00"
-        },
-        "first_threshold": 20450.0,
-        "first_price": 20550.0,
-        "first_atr": 1499.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-21T09:04:05.165083+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "73f16c52a4124f72bc7087854aed71f6",
-        "ticker": "328130",
-        "name": "루닛",
-        "first_detected_at": {
-          "__datetime__": "2026-12-21T09:03:45.473690+09:00"
-        },
-        "first_threshold": 20450.0,
-        "first_price": 20550.0,
-        "first_atr": 1499.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-21T09:04:05.165083+09:00"
-        }
-      },
-      "state": "creating"
-    },
-    {
       "id": "a94ec2d8cbc84cb8b58eacc4fc59601f",
       "owner": "50698259832:1",
       "events": [
@@ -310,7 +232,7 @@
           "__datetime__": "2026-12-21T09:04:05.203266+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "e0fd6ba65d2a49bcae6f2ea98f6b5fd0",
@@ -633,7 +555,7 @@
     }
   ],
   "prepare_cursor": "4a190e2d0ac94e50b81d266385dd7ed3",
-  "deliver_cursor": "f74be2dbd16b4afd8da22580662a367b",
+  "deliver_cursor": "a94ec2d8cbc84cb8b58eacc4fc59601f",
   "excluded_events": [
     {
       "event": {
