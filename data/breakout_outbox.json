@@ -1,8 +1,88 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "8a04d56c08dc4a35b00cd467d6a0155b",
+  "events": [
+    {
+      "id": "9feccd5f00c14b31b6057cbcf5062191",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "005680",
+          "name": "삼영전자",
+          "high20": 13020.0,
+          "price": 13050.0,
+          "atr20": 401.0
+        },
+        {
+          "__datetime__": "2026-12-21T12:33:38.783215+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "373de17398864224b0515d42468a93b3",
+      "operation": "_set_outcome",
+      "args": [
+        "005680",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-18 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-21T12:35:01.925777+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "d1913541a6614b39a4f5edc0f2f81124",
+      "owner": "50721926253:1",
+      "events": [
+        "9feccd5f00c14b31b6057cbcf5062191",
+        "373de17398864224b0515d42468a93b3"
+      ],
+      "record": {
+        "event_id": "9feccd5f00c14b31b6057cbcf5062191",
+        "ticker": "005680",
+        "name": "삼영전자",
+        "first_detected_at": {
+          "__datetime__": "2026-12-21T12:33:38.783215+09:00"
+        },
+        "first_threshold": 13020.0,
+        "first_price": 13050.0,
+        "first_atr": 401.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-18 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-21T12:35:01.925777+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "9feccd5f00c14b31b6057cbcf5062191",
+        "ticker": "005680",
+        "name": "삼영전자",
+        "first_detected_at": {
+          "__datetime__": "2026-12-21T12:33:38.783215+09:00"
+        },
+        "first_threshold": 13020.0,
+        "first_price": 13050.0,
+        "first_atr": 401.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-18 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-21T12:35:01.925777+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "40aeee812c344dfca12df5a46b44f9c8",
   "deliver_cursor": "622e39ddc25d4c2690bcb895da5a8832",
   "excluded_events": [
     {
