@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "fa765b5414934f1fb10c60e9a2e69c46",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "394800",
-          "name": "쓰리빌리언",
-          "high20": 11560.0,
-          "price": 11900.0,
-          "atr20": 870.0
-        },
-        {
-          "__datetime__": "2026-12-21T09:03:45.473690+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "3714acdeeb234993beea62649fc8d9d3",
       "operation": "record_breakout",
       "args": [
@@ -87,23 +70,6 @@
       }
     },
     {
-      "id": "fc260eaffd6b415b858303a92626e660",
-      "operation": "_set_outcome",
-      "args": [
-        "394800",
-        "미주문",
-        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        {
-          "__datetime__": "2026-12-21T09:04:05.301139+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "4a190e2d0ac94e50b81d266385dd7ed3",
       "operation": "_set_outcome",
       "args": [
@@ -122,50 +88,6 @@
     }
   ],
   "plans": [
-    {
-      "id": "750bac43c3be40ed940b8f1f4a372e8f",
-      "owner": "50698259832:1",
-      "events": [
-        "fa765b5414934f1fb10c60e9a2e69c46",
-        "fc260eaffd6b415b858303a92626e660"
-      ],
-      "record": {
-        "event_id": "fa765b5414934f1fb10c60e9a2e69c46",
-        "ticker": "394800",
-        "name": "쓰리빌리언",
-        "first_detected_at": {
-          "__datetime__": "2026-12-21T09:03:45.473690+09:00"
-        },
-        "first_threshold": 11560.0,
-        "first_price": 11900.0,
-        "first_atr": 870.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-21T09:04:05.301139+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "fa765b5414934f1fb10c60e9a2e69c46",
-        "ticker": "394800",
-        "name": "쓰리빌리언",
-        "first_detected_at": {
-          "__datetime__": "2026-12-21T09:03:45.473690+09:00"
-        },
-        "first_threshold": 11560.0,
-        "first_price": 11900.0,
-        "first_atr": 870.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-21T09:04:05.301139+09:00"
-        }
-      },
-      "state": "creating"
-    },
     {
       "id": "8329db19d90549da80d2c40b83577cf3",
       "owner": "50698259832:1",
@@ -208,7 +130,7 @@
           "__datetime__": "2026-12-21T09:04:05.361182+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "bca9bee06b12422086156a2afb7c696d",
@@ -399,7 +321,7 @@
     }
   ],
   "prepare_cursor": "4a190e2d0ac94e50b81d266385dd7ed3",
-  "deliver_cursor": "750bac43c3be40ed940b8f1f4a372e8f",
+  "deliver_cursor": "8329db19d90549da80d2c40b83577cf3",
   "excluded_events": [
     {
       "event": {
