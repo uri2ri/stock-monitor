@@ -1,90 +1,9 @@
 {
   "version": 1,
-  "events": [
-    {
-      "id": "795d014cf67943cebb110033c8a9aed3",
-      "operation": "_set_outcome",
-      "args": [
-        "477850",
-        "자금부족",
-        "현금 부족(필요 642,780원 · 가용 354,890원)",
-        {
-          "__datetime__": "2026-12-21T15:15:30.448999+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    }
-  ],
-  "plans": [
-    {
-      "id": "f921e0cdd1ee44a2b109d10b2510494c",
-      "owner": "50741150531:1",
-      "events": [
-        "795d014cf67943cebb110033c8a9aed3"
-      ],
-      "record": {
-        "account_type": "",
-        "account_key": "",
-        "order_side": "",
-        "order_qty": null,
-        "filled_qty": null,
-        "unverified_qty": null,
-        "execution_price": null,
-        "execution_state": "",
-        "execution_checked_at": null,
-        "event_id": "a61efcb78ee84f1e810dffbc78f61f7a",
-        "order_no": "",
-        "order_day": null,
-        "key": "4390fc3e-53fc-8154-bada-ddd467b20aef",
-        "page_id": "4390fc3e-53fc-8154-bada-ddd467b20aef",
-        "name": "마키나락스",
-        "ticker": "477850",
-        "first_detected_at": {
-          "__datetime__": "2026-12-17T09:03:00+09:00"
-        },
-        "first_threshold": 17490.0,
-        "first_price": 17520.0,
-        "first_atr": 1343.0,
-        "status": "추적중",
-        "closed_reason": "",
-        "closed_at": null,
-        "outcome": "자금부족",
-        "outcome_reason": "현금 부족(필요 642,780원 · 가용 354,890원)",
-        "outcome_at": {
-          "__datetime__": "2026-12-21T15:15:30.448999+09:00"
-        },
-        "latest_close": 16890.0,
-        "latest_date": {
-          "__date__": "2026-12-18"
-        },
-        "latest_atr": 1318.0,
-        "latest_line": 17820.0,
-        "change_pct": -3.43,
-        "atr_mult": -0.45,
-        "dist_to_line": 930.0,
-        "dist_to_line_atr": 0.71,
-        "level_state": "최초선아래",
-        "new_breakout": "미해당",
-        "refresh_state": "갱신됨",
-        "refresh_note": "",
-        "user_memo": ""
-      },
-      "page_id": "4390fc3e-53fc-8154-bada-ddd467b20aef",
-      "fields": {
-        "outcome_reason": "현금 부족(필요 642,780원 · 가용 354,890원)",
-        "outcome_at": {
-          "__datetime__": "2026-12-21T15:15:30.448999+09:00"
-        }
-      },
-      "state": "queued"
-    }
-  ],
+  "events": [],
+  "plans": [],
   "prepare_cursor": "95abf91f06d94d57a738840c689bfb37",
-  "deliver_cursor": "5451f99470dc41faab45d06bd6238ac4",
+  "deliver_cursor": "f921e0cdd1ee44a2b109d10b2510494c",
   "excluded_events": [
     {
       "event": {
