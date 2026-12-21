@@ -1,8 +1,89 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "ccd4dcdafdbe4622bce648ea5257adaa",
+  "events": [
+    {
+      "id": "ea49e97fb8384c42a137c8ce5d23cbb5",
+      "operation": "_set_outcome",
+      "args": [
+        "261780",
+        "자금부족",
+        "현금 부족(필요 650,370원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-21T10:54:59.105639+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "ad2dd39ee0154c2c97c0b60d48785973",
+      "owner": "50710399956:1",
+      "events": [
+        "ea49e97fb8384c42a137c8ce5d23cbb5"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "b1dc8dabc2fb418f86a828c39e227062",
+        "order_no": "",
+        "order_day": null,
+        "key": "4010fc3e-53fc-8126-9f72-eb3da3b477bc",
+        "page_id": "4010fc3e-53fc-8126-9f72-eb3da3b477bc",
+        "name": "아리바이오랩",
+        "ticker": "261780",
+        "first_detected_at": {
+          "__datetime__": "2026-10-22T09:03:00+09:00"
+        },
+        "first_threshold": 4225.0,
+        "first_price": 4235.0,
+        "first_atr": 330.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 650,370원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-21T10:54:59.105639+09:00"
+        },
+        "latest_close": 4650.0,
+        "latest_date": {
+          "__date__": "2026-12-18"
+        },
+        "latest_atr": 355.0,
+        "latest_line": 4885.0,
+        "change_pct": 10.06,
+        "atr_mult": 1.29,
+        "dist_to_line": 235.0,
+        "dist_to_line_atr": 0.66,
+        "level_state": "최초선위",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4010fc3e-53fc-8126-9f72-eb3da3b477bc",
+      "fields": {
+        "outcome_reason": "현금 부족(필요 650,370원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-21T10:54:59.105639+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "b6ff80a969c34cf490f704320d92ba3b",
   "deliver_cursor": "f61547f68c3a4c53a9c559576a6f935c",
   "excluded_events": [
     {
