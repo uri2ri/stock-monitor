@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "f006aa2c0fa44c8db8e486f3a6766834",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "000370",
-          "name": "한화손해보험",
-          "high20": 7540.0,
-          "price": 7640.0,
-          "atr20": 378.0
-        },
-        {
-          "__datetime__": "2026-12-21T09:03:45.473690+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "fa765b5414934f1fb10c60e9a2e69c46",
       "operation": "record_breakout",
       "args": [
@@ -104,23 +87,6 @@
       }
     },
     {
-      "id": "f1f265f175814907aa1e952b79bfd7cd",
-      "operation": "_set_outcome",
-      "args": [
-        "000370",
-        "미주문",
-        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        {
-          "__datetime__": "2026-12-21T09:04:05.243110+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "fc260eaffd6b415b858303a92626e660",
       "operation": "_set_outcome",
       "args": [
@@ -156,50 +122,6 @@
     }
   ],
   "plans": [
-    {
-      "id": "e0fd6ba65d2a49bcae6f2ea98f6b5fd0",
-      "owner": "50698259832:1",
-      "events": [
-        "f006aa2c0fa44c8db8e486f3a6766834",
-        "f1f265f175814907aa1e952b79bfd7cd"
-      ],
-      "record": {
-        "event_id": "f006aa2c0fa44c8db8e486f3a6766834",
-        "ticker": "000370",
-        "name": "한화손해보험",
-        "first_detected_at": {
-          "__datetime__": "2026-12-21T09:03:45.473690+09:00"
-        },
-        "first_threshold": 7540.0,
-        "first_price": 7640.0,
-        "first_atr": 378.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-21T09:04:05.243110+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "f006aa2c0fa44c8db8e486f3a6766834",
-        "ticker": "000370",
-        "name": "한화손해보험",
-        "first_detected_at": {
-          "__datetime__": "2026-12-21T09:03:45.473690+09:00"
-        },
-        "first_threshold": 7540.0,
-        "first_price": 7640.0,
-        "first_atr": 378.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-21T09:04:05.243110+09:00"
-        }
-      },
-      "state": "creating"
-    },
     {
       "id": "750bac43c3be40ed940b8f1f4a372e8f",
       "owner": "50698259832:1",
@@ -242,7 +164,7 @@
           "__datetime__": "2026-12-21T09:04:05.301139+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "8329db19d90549da80d2c40b83577cf3",
@@ -477,7 +399,7 @@
     }
   ],
   "prepare_cursor": "4a190e2d0ac94e50b81d266385dd7ed3",
-  "deliver_cursor": "e0fd6ba65d2a49bcae6f2ea98f6b5fd0",
+  "deliver_cursor": "750bac43c3be40ed940b8f1f4a372e8f",
   "excluded_events": [
     {
       "event": {
