@@ -1,8 +1,397 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "0782c2fe8b3349a58d1ca38d9bf761fb",
+  "events": [
+    {
+      "id": "9656a8edc95448b4b69eee56974bb22e",
+      "operation": "_set_outcome",
+      "args": [
+        "261780",
+        "자금부족",
+        "현금 부족(필요 655,260원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-21T09:54:55.862236+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "2a4f692d61b34096925eae3cf4f6bddd",
+      "operation": "_set_outcome",
+      "args": [
+        "039560",
+        "자금부족",
+        "현금 부족(필요 882,000원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-21T09:54:56.097047+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "c479cee5ced64b58b0e3e935281ff238",
+      "operation": "_set_outcome",
+      "args": [
+        "134580",
+        "자금부족",
+        "현금 부족(필요 470,940원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-21T09:54:56.161877+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "8432a084cbca4cf8bf47c6a8593412d6",
+      "operation": "_set_outcome",
+      "args": [
+        "0082N0",
+        "자금부족",
+        "현금 부족(필요 614,470원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-21T09:54:56.395595+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "ea137c9722474611a26c9456bf7a2663",
+      "operation": "_set_outcome",
+      "args": [
+        "394800",
+        "자금부족",
+        "현금 부족(필요 642,600원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-21T09:54:56.417807+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "7a40f0220433472bab3d1553d7c4f42a",
+      "owner": "50703767735:1",
+      "events": [
+        "9656a8edc95448b4b69eee56974bb22e"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "b1dc8dabc2fb418f86a828c39e227062",
+        "order_no": "",
+        "order_day": null,
+        "key": "4010fc3e-53fc-8126-9f72-eb3da3b477bc",
+        "page_id": "4010fc3e-53fc-8126-9f72-eb3da3b477bc",
+        "name": "아리바이오랩",
+        "ticker": "261780",
+        "first_detected_at": {
+          "__datetime__": "2026-10-22T09:03:00+09:00"
+        },
+        "first_threshold": 4225.0,
+        "first_price": 4235.0,
+        "first_atr": 330.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 655,260원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-21T09:54:55.862236+09:00"
+        },
+        "latest_close": 4650.0,
+        "latest_date": {
+          "__date__": "2026-12-18"
+        },
+        "latest_atr": 355.0,
+        "latest_line": 4885.0,
+        "change_pct": 10.06,
+        "atr_mult": 1.29,
+        "dist_to_line": 235.0,
+        "dist_to_line_atr": 0.66,
+        "level_state": "최초선위",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4010fc3e-53fc-8126-9f72-eb3da3b477bc",
+      "fields": {
+        "outcome_reason": "현금 부족(필요 655,260원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-21T09:54:55.862236+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "dcf202151736459b912ecbe030dc4a94",
+      "owner": "50703767735:1",
+      "events": [
+        "2a4f692d61b34096925eae3cf4f6bddd"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "233c56a19c9847109657a0e1ae12e4d1",
+        "order_no": "",
+        "order_day": null,
+        "key": "43d0fc3e-53fc-81f4-9103-c77d0a816864",
+        "page_id": "43d0fc3e-53fc-81f4-9103-c77d0a816864",
+        "name": "다산네트웍스",
+        "ticker": "039560",
+        "first_detected_at": {
+          "__datetime__": "2026-12-21T09:43:00+09:00"
+        },
+        "first_threshold": 2990.0,
+        "first_price": 3000.0,
+        "first_atr": 162.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 882,000원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-21T09:54:56.097047+09:00"
+        },
+        "latest_close": null,
+        "latest_date": null,
+        "latest_atr": null,
+        "latest_line": null,
+        "change_pct": null,
+        "atr_mult": null,
+        "dist_to_line": null,
+        "dist_to_line_atr": null,
+        "level_state": "",
+        "new_breakout": "",
+        "refresh_state": "",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "43d0fc3e-53fc-81f4-9103-c77d0a816864",
+      "fields": {
+        "outcome_reason": "현금 부족(필요 882,000원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-21T09:54:56.097047+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "39070506fa4f44509cd32c6a6d643498",
+      "owner": "50703767735:1",
+      "events": [
+        "c479cee5ced64b58b0e3e935281ff238"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "069cf39500144b95affb88ddfbb675f6",
+        "order_no": "",
+        "order_day": null,
+        "key": "43d0fc3e-53fc-8147-b4d9-f2757e8502d0",
+        "page_id": "43d0fc3e-53fc-8147-b4d9-f2757e8502d0",
+        "name": "엔키AX",
+        "ticker": "134580",
+        "first_detected_at": {
+          "__datetime__": "2026-12-21T09:03:00+09:00"
+        },
+        "first_threshold": 2800.0,
+        "first_price": 2820.0,
+        "first_atr": 285.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 470,940원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-21T09:54:56.161877+09:00"
+        },
+        "latest_close": null,
+        "latest_date": null,
+        "latest_atr": null,
+        "latest_line": null,
+        "change_pct": null,
+        "atr_mult": null,
+        "dist_to_line": null,
+        "dist_to_line_atr": null,
+        "level_state": "",
+        "new_breakout": "",
+        "refresh_state": "",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "43d0fc3e-53fc-8147-b4d9-f2757e8502d0",
+      "fields": {
+        "outcome_reason": "현금 부족(필요 470,940원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-21T09:54:56.161877+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "a9c6b227a49d410fb061a88420870827",
+      "owner": "50703767735:1",
+      "events": [
+        "8432a084cbca4cf8bf47c6a8593412d6"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "02612490d3924cfa9a62566f6c345774",
+        "order_no": "",
+        "order_day": null,
+        "key": "43d0fc3e-53fc-8106-a84e-d17472cae051",
+        "page_id": "43d0fc3e-53fc-8106-a84e-d17472cae051",
+        "name": "카나프테라퓨틱스",
+        "ticker": "0082N0",
+        "first_detected_at": {
+          "__datetime__": "2026-12-21T09:03:00+09:00"
+        },
+        "first_threshold": 13930.0,
+        "first_price": 14290.0,
+        "first_atr": 1090.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 614,470원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-21T09:54:56.395595+09:00"
+        },
+        "latest_close": null,
+        "latest_date": null,
+        "latest_atr": null,
+        "latest_line": null,
+        "change_pct": null,
+        "atr_mult": null,
+        "dist_to_line": null,
+        "dist_to_line_atr": null,
+        "level_state": "",
+        "new_breakout": "",
+        "refresh_state": "",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "43d0fc3e-53fc-8106-a84e-d17472cae051",
+      "fields": {
+        "outcome_reason": "현금 부족(필요 614,470원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-21T09:54:56.395595+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "8f2d053939e64bd5b41f01c1537e8e4a",
+      "owner": "50703767735:1",
+      "events": [
+        "ea137c9722474611a26c9456bf7a2663"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "fa765b5414934f1fb10c60e9a2e69c46",
+        "order_no": "",
+        "order_day": null,
+        "key": "43d0fc3e-53fc-8121-9fb2-c8ffdee8b4b5",
+        "page_id": "43d0fc3e-53fc-8121-9fb2-c8ffdee8b4b5",
+        "name": "쓰리빌리언",
+        "ticker": "394800",
+        "first_detected_at": {
+          "__datetime__": "2026-12-21T09:03:00+09:00"
+        },
+        "first_threshold": 11560.0,
+        "first_price": 11900.0,
+        "first_atr": 870.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 642,600원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-21T09:54:56.417807+09:00"
+        },
+        "latest_close": null,
+        "latest_date": null,
+        "latest_atr": null,
+        "latest_line": null,
+        "change_pct": null,
+        "atr_mult": null,
+        "dist_to_line": null,
+        "dist_to_line_atr": null,
+        "level_state": "",
+        "new_breakout": "",
+        "refresh_state": "",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "43d0fc3e-53fc-8121-9fb2-c8ffdee8b4b5",
+      "fields": {
+        "outcome_reason": "현금 부족(필요 642,600원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-21T09:54:56.417807+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "ea137c9722474611a26c9456bf7a2663",
   "deliver_cursor": "d89ba1f2dbe64e52b3ca0070e01fd758",
   "excluded_events": [
     {
