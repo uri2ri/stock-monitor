@@ -1,8 +1,248 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "bbb6aef809ff4c8a8b80bc9d4a79dfa0",
+  "events": [
+    {
+      "id": "7014af382e354e3e87c20d8633eb9aa0",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "013120",
+          "name": "동원개발",
+          "high20": 2100.0,
+          "price": 2105.0,
+          "atr20": 75.0
+        },
+        {
+          "__datetime__": "2026-12-22T10:23:43.487732+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "67f55d636b3b4601ba3c0f57755e0709",
+      "operation": "_set_outcome",
+      "args": [
+        "310210",
+        "자금부족",
+        "현금 부족(필요 666,000원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-22T10:25:14.143752+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "51de8f1fc3534c8086b07b0caef0a1f0",
+      "operation": "_set_outcome",
+      "args": [
+        "086670",
+        "자금부족",
+        "현금 부족(필요 961,860원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-22T10:25:14.168342+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "720ea6c23695407fad320db2279d16f9",
+      "operation": "_set_outcome",
+      "args": [
+        "013120",
+        "자금부족",
+        "현금 부족(필요 1,315,625원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-22T10:25:14.191735+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "cd23d5dd010148b384d4138dae969d7f",
+      "owner": "50944067338:1",
+      "events": [
+        "7014af382e354e3e87c20d8633eb9aa0",
+        "720ea6c23695407fad320db2279d16f9"
+      ],
+      "record": {
+        "event_id": "7014af382e354e3e87c20d8633eb9aa0",
+        "ticker": "013120",
+        "name": "동원개발",
+        "first_detected_at": {
+          "__datetime__": "2026-12-22T10:23:43.487732+09:00"
+        },
+        "first_threshold": 2100.0,
+        "first_price": 2105.0,
+        "first_atr": 75.0,
+        "status": "추적중",
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 1,315,625원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-22T10:25:14.191735+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "7014af382e354e3e87c20d8633eb9aa0",
+        "ticker": "013120",
+        "name": "동원개발",
+        "first_detected_at": {
+          "__datetime__": "2026-12-22T10:23:43.487732+09:00"
+        },
+        "first_threshold": 2100.0,
+        "first_price": 2105.0,
+        "first_atr": 75.0,
+        "status": "추적중",
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 1,315,625원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-22T10:25:14.191735+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "9544048dfa66451cb247f2fd9f70a5b5",
+      "owner": "50944067338:1",
+      "events": [
+        "67f55d636b3b4601ba3c0f57755e0709"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "704b9b3a76874530b3508f43bc5a21ab",
+        "order_no": "",
+        "order_day": null,
+        "key": "4300fc3e-53fc-8136-8c71-fd5dbd1a1e92",
+        "page_id": "4300fc3e-53fc-8136-8c71-fd5dbd1a1e92",
+        "name": "보로노이",
+        "ticker": "310210",
+        "first_detected_at": {
+          "__datetime__": "2026-12-08T12:43:00+09:00"
+        },
+        "first_threshold": 165300.0,
+        "first_price": 166500.0,
+        "first_atr": 13791.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 666,000원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-22T10:25:14.143752+09:00"
+        },
+        "latest_close": 212500.0,
+        "latest_date": {
+          "__date__": "2026-12-21"
+        },
+        "latest_atr": 15282.0,
+        "latest_line": 221000.0,
+        "change_pct": 28.55,
+        "atr_mult": 3.42,
+        "dist_to_line": 8500.0,
+        "dist_to_line_atr": 0.56,
+        "level_state": "최초선위",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4300fc3e-53fc-8136-8c71-fd5dbd1a1e92",
+      "fields": {
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 666,000원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-22T10:25:14.143752+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "e3dc04988b5d487e8648edf6de5f542b",
+      "owner": "50944067338:1",
+      "events": [
+        "51de8f1fc3534c8086b07b0caef0a1f0"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "a20913f36e234adea3dc0b8a08d4fe5d",
+        "order_no": "",
+        "order_day": null,
+        "key": "3e40fc3e-53fc-8190-8c8c-ca15b4fdca0a",
+        "page_id": "3e40fc3e-53fc-8190-8c8c-ca15b4fdca0a",
+        "name": "비엠티",
+        "ticker": "086670",
+        "first_detected_at": {
+          "__datetime__": "2026-09-23T10:23:00+09:00"
+        },
+        "first_threshold": 19200.0,
+        "first_price": 19230.0,
+        "first_atr": 751.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 961,860원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-22T10:25:14.168342+09:00"
+        },
+        "latest_close": 18700.0,
+        "latest_date": {
+          "__date__": "2026-12-21"
+        },
+        "latest_atr": 902.0,
+        "latest_line": 18800.0,
+        "change_pct": -2.6,
+        "atr_mult": -0.67,
+        "dist_to_line": 100.0,
+        "dist_to_line_atr": 0.11,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "3e40fc3e-53fc-8190-8c8c-ca15b4fdca0a",
+      "fields": {
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 961,860원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-22T10:25:14.168342+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "3032b4eabfde4cd9b3f5c5c883bfa626",
   "deliver_cursor": "a6b51e53666945cca7b67c1637f63943",
   "excluded_events": [
     {
