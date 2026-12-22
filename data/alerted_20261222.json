@@ -195,6 +195,36 @@
       "value_avg_5": 1642992742.0,
       "vol_active_days": 3,
       "status": "진입가능"
+    },
+    "005680": {
+      "time": "09:33",
+      "name": "삼영전자",
+      "sector": "전기전자",
+      "market": "KOSPI",
+      "price": 13210.0,
+      "high20": 13140.0,
+      "atr20": 408.0,
+      "gap_atr": 0.172,
+      "unit_shares": 1225,
+      "value_avg_20": 340402746.0,
+      "value_avg_5": 443667542.0,
+      "vol_active_days": 3,
+      "status": "진입가능"
+    },
+    "099430": {
+      "time": "09:33",
+      "name": "바이오플러스",
+      "sector": "제약",
+      "market": "KOSDAQ",
+      "price": 3680.0,
+      "high20": 3655.0,
+      "atr20": 164.0,
+      "gap_atr": 0.152,
+      "unit_shares": 3048,
+      "value_avg_20": 338200095.0,
+      "value_avg_5": 235040680.0,
+      "vol_active_days": 0,
+      "status": "진입가능"
     }
   }
 }
