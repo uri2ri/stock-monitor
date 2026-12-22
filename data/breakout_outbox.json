@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "6ad3c532435543d48c74d912b05240f0",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "285490",
-          "name": "노바텍",
-          "high20": 12140.0,
-          "price": 12340.0,
-          "atr20": 560.0
-        },
-        {
-          "__datetime__": "2026-12-22T09:03:32.887614+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "b049b469129948ea858645025ba07594",
       "operation": "record_breakout",
       "args": [
@@ -87,23 +70,6 @@
       }
     },
     {
-      "id": "0b311ac517674f8b93092df278449efb",
-      "operation": "_set_outcome",
-      "args": [
-        "285490",
-        "미주문",
-        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        {
-          "__datetime__": "2026-12-22T09:03:44.632001+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "95eba2ff0fbc4024b6a24a533c99fb3e",
       "operation": "_set_outcome",
       "args": [
@@ -139,50 +105,6 @@
     }
   ],
   "plans": [
-    {
-      "id": "02c62f4dadbc4b288af0e433635b6246",
-      "owner": "50931121734:1",
-      "events": [
-        "6ad3c532435543d48c74d912b05240f0",
-        "0b311ac517674f8b93092df278449efb"
-      ],
-      "record": {
-        "event_id": "6ad3c532435543d48c74d912b05240f0",
-        "ticker": "285490",
-        "name": "노바텍",
-        "first_detected_at": {
-          "__datetime__": "2026-12-22T09:03:32.887614+09:00"
-        },
-        "first_threshold": 12140.0,
-        "first_price": 12340.0,
-        "first_atr": 560.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-22T09:03:44.632001+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "6ad3c532435543d48c74d912b05240f0",
-        "ticker": "285490",
-        "name": "노바텍",
-        "first_detected_at": {
-          "__datetime__": "2026-12-22T09:03:32.887614+09:00"
-        },
-        "first_threshold": 12140.0,
-        "first_price": 12340.0,
-        "first_atr": 560.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-22T09:03:44.632001+09:00"
-        }
-      },
-      "state": "creating"
-    },
     {
       "id": "108a1632a35241f7897ea3a0fbef110d",
       "owner": "50931121734:1",
@@ -225,7 +147,7 @@
           "__datetime__": "2026-12-22T09:03:32.887614+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "23e62863666742f7b3fd9088c9114c33",
@@ -397,7 +319,7 @@
     }
   ],
   "prepare_cursor": "0d58e6571ccd41f1b50a0278fd2a5214",
-  "deliver_cursor": "02c62f4dadbc4b288af0e433635b6246",
+  "deliver_cursor": "108a1632a35241f7897ea3a0fbef110d",
   "excluded_events": [
     {
       "event": {
