@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "9cfeee9f3d4e454e8a97331535956f16",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "004560",
-          "name": "현대비앤지스틸",
-          "high20": 11530.0,
-          "price": 13070.0,
-          "atr20": 461.0
-        },
-        {
-          "__datetime__": "2026-12-23T09:03:41.152288+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "4e9a2e27d7344934bc5f92273c658faa",
       "operation": "record_breakout",
       "args": [
@@ -34,23 +17,6 @@
         }
       ],
       "kwargs": {}
-    },
-    {
-      "id": "4e4c953a988e4bcb94a7e9019956d170",
-      "operation": "_set_outcome",
-      "args": [
-        "004560",
-        "미주문",
-        "추격 구간(+3.34N) - 매수 대상 제외",
-        {
-          "__datetime__": "2026-12-23T09:03:41.152288+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
     },
     {
       "id": "ab4a959ed9304af9bf7ae795a2ebca2a",
@@ -106,50 +72,6 @@
   ],
   "plans": [
     {
-      "id": "b7c222f89b9548bb8fb091aa857ae67d",
-      "owner": "51203967081:1",
-      "events": [
-        "9cfeee9f3d4e454e8a97331535956f16",
-        "4e4c953a988e4bcb94a7e9019956d170"
-      ],
-      "record": {
-        "event_id": "9cfeee9f3d4e454e8a97331535956f16",
-        "ticker": "004560",
-        "name": "현대비앤지스틸",
-        "first_detected_at": {
-          "__datetime__": "2026-12-23T09:03:41.152288+09:00"
-        },
-        "first_threshold": 11530.0,
-        "first_price": 13070.0,
-        "first_atr": 461.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "추격 구간(+3.34N) - 매수 대상 제외",
-        "outcome_at": {
-          "__datetime__": "2026-12-23T09:03:41.152288+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "9cfeee9f3d4e454e8a97331535956f16",
-        "ticker": "004560",
-        "name": "현대비앤지스틸",
-        "first_detected_at": {
-          "__datetime__": "2026-12-23T09:03:41.152288+09:00"
-        },
-        "first_threshold": 11530.0,
-        "first_price": 13070.0,
-        "first_atr": 461.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "추격 구간(+3.34N) - 매수 대상 제외",
-        "outcome_at": {
-          "__datetime__": "2026-12-23T09:03:41.152288+09:00"
-        }
-      },
-      "state": "creating"
-    },
-    {
       "id": "f86011ecfe1a4f9db66ae4e367afffd6",
       "owner": "51203967081:1",
       "events": [
@@ -191,7 +113,7 @@
           "__datetime__": "2026-12-23T09:03:41.152288+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "8d9dbbf504b9482dbf8037ff9abf178e",
@@ -319,7 +241,7 @@
     }
   ],
   "prepare_cursor": "2c3a205a0a724d3db0db4e4baa811030",
-  "deliver_cursor": "b7c222f89b9548bb8fb091aa857ae67d",
+  "deliver_cursor": "f86011ecfe1a4f9db66ae4e367afffd6",
   "excluded_events": [
     {
       "event": {
