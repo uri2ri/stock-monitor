@@ -1,8 +1,90 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "a9f8ed56efad461a875ec79295e8d469",
+  "events": [
+    {
+      "id": "e14912543b5a49129fd1be30a3611e32",
+      "operation": "_set_outcome",
+      "args": [
+        "141000",
+        "자금부족",
+        "현금 부족(필요 715,950원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-23T11:04:57.927658+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "be12a882a470448694fac58460a82520",
+      "owner": "51224226439:1",
+      "events": [
+        "e14912543b5a49129fd1be30a3611e32"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "6ed1eea819f7454c9a5b83e122e54d05",
+        "order_no": "",
+        "order_day": null,
+        "key": "4390fc3e-53fc-814c-9b26-c96dfae3af0a",
+        "page_id": "4390fc3e-53fc-814c-9b26-c96dfae3af0a",
+        "name": "비아트론",
+        "ticker": "141000",
+        "first_detected_at": {
+          "__datetime__": "2026-12-17T09:03:00+09:00"
+        },
+        "first_threshold": 14890.0,
+        "first_price": 15070.0,
+        "first_atr": 1060.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 715,950원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-23T11:04:57.927658+09:00"
+        },
+        "latest_close": 16280.0,
+        "latest_date": {
+          "__date__": "2026-12-22"
+        },
+        "latest_atr": 1087.0,
+        "latest_line": 16640.0,
+        "change_pct": 9.34,
+        "atr_mult": 1.31,
+        "dist_to_line": 360.0,
+        "dist_to_line_atr": 0.33,
+        "level_state": "최초선위",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4390fc3e-53fc-814c-9b26-c96dfae3af0a",
+      "fields": {
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 715,950원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-23T11:04:57.927658+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "70551a1413214588924dc73bd892a36e",
   "deliver_cursor": "0228e4e1800e4a1d937e3c332321b2cd",
   "excluded_events": [
     {
