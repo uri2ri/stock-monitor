@@ -85,6 +85,91 @@
         "order_day": null,
         "identity": null
       }
+    },
+    {
+      "id": "7db8f555db2140b2953332509c1ba9b6",
+      "operation": "_set_outcome",
+      "args": [
+        "000700",
+        "미주문",
+        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        {
+          "__datetime__": "2026-12-23T15:34:21.831985+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "844d90a897ef4649a5fb335abbd59ce6",
+      "operation": "_set_outcome",
+      "args": [
+        "161390",
+        "미주문",
+        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        {
+          "__datetime__": "2026-12-23T15:34:21.848482+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "d1b2c293486f407abd5ea71ace10a2c3",
+      "operation": "_set_outcome",
+      "args": [
+        "013120",
+        "미주문",
+        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        {
+          "__datetime__": "2026-12-23T15:34:21.865953+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "1dd7ad9875e5479d99e638811a40d26f",
+      "operation": "_set_outcome",
+      "args": [
+        "499790",
+        "미주문",
+        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        {
+          "__datetime__": "2026-12-23T15:34:21.883038+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "7de79060348e43548c0fdb02a852d72a",
+      "operation": "_set_outcome",
+      "args": [
+        "003470",
+        "미주문",
+        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        {
+          "__datetime__": "2026-12-23T15:34:21.900008+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
     }
   ],
   "plans": [
@@ -394,7 +479,7 @@
       "state": "queued"
     }
   ],
-  "prepare_cursor": "7ec257d8f0fa47e5bc08f9e28aeea8d8",
+  "prepare_cursor": "7de79060348e43548c0fdb02a852d72a",
   "deliver_cursor": "1069fdf4a10645e2bbf331badd047592",
   "excluded_events": [
     {
