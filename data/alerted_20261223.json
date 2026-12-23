@@ -75,6 +75,36 @@
       "value_avg_5": 6470471916.0,
       "vol_active_days": 1,
       "status": "추격금지"
+    },
+    "093520": {
+      "time": "09:13",
+      "name": "매커스",
+      "sector": "유통",
+      "market": "KOSDAQ",
+      "price": 34200.0,
+      "high20": 34050.0,
+      "atr20": 1721.0,
+      "gap_atr": 0.087,
+      "unit_shares": 290,
+      "value_avg_20": 925493018.0,
+      "value_avg_5": 997127340.0,
+      "vol_active_days": 3,
+      "status": "진입가능"
+    },
+    "000070": {
+      "time": "09:13",
+      "name": "삼양홀딩스",
+      "sector": "금융",
+      "market": "KOSPI",
+      "price": 62000.0,
+      "high20": 61500.0,
+      "atr20": 1665.0,
+      "gap_atr": 0.3,
+      "unit_shares": 300,
+      "value_avg_20": 602423365.0,
+      "value_avg_5": 608711560.0,
+      "vol_active_days": 2,
+      "status": "진입가능"
     }
   }
 }
