@@ -1,8 +1,88 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "59e6186c0e30496e9c3c40f99e4dce3e",
+  "events": [
+    {
+      "id": "5e165ff509784161ba764f140dfd8b5c",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "003200",
+          "name": "일신방직",
+          "high20": 11900.0,
+          "price": 11990.0,
+          "atr20": 474.0
+        },
+        {
+          "__datetime__": "2026-12-23T09:53:42.779835+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "2b53b25fec5842d2b6571103b9c0105e",
+      "operation": "_set_outcome",
+      "args": [
+        "003200",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-22 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-23T09:54:50.023705+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "854480061c864f04bd4d57f9e002d543",
+      "owner": "51212746288:1",
+      "events": [
+        "5e165ff509784161ba764f140dfd8b5c",
+        "2b53b25fec5842d2b6571103b9c0105e"
+      ],
+      "record": {
+        "event_id": "5e165ff509784161ba764f140dfd8b5c",
+        "ticker": "003200",
+        "name": "일신방직",
+        "first_detected_at": {
+          "__datetime__": "2026-12-23T09:53:42.779835+09:00"
+        },
+        "first_threshold": 11900.0,
+        "first_price": 11990.0,
+        "first_atr": 474.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-22 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-23T09:54:50.023705+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "5e165ff509784161ba764f140dfd8b5c",
+        "ticker": "003200",
+        "name": "일신방직",
+        "first_detected_at": {
+          "__datetime__": "2026-12-23T09:53:42.779835+09:00"
+        },
+        "first_threshold": 11900.0,
+        "first_price": 11990.0,
+        "first_atr": 474.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-22 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-23T09:54:50.023705+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "78b6689ca37f40938d09f8437f4cc852",
   "deliver_cursor": "059dc86563f34574ad37cb82ca8c31ce",
   "excluded_events": [
     {
