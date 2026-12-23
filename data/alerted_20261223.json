@@ -1,0 +1,80 @@
+{
+  "date": "20261223",
+  "alerted": {
+    "006040": {
+      "time": "09:03",
+      "name": "동원산업",
+      "sector": "금융",
+      "market": "KOSPI",
+      "price": 38350.0,
+      "high20": 38300.0,
+      "atr20": 1375.0,
+      "gap_atr": 0.036,
+      "unit_shares": 363,
+      "value_avg_20": 1961718755.0,
+      "value_avg_5": 2255834240.0,
+      "vol_active_days": 2,
+      "status": "진입가능"
+    },
+    "005960": {
+      "time": "09:03",
+      "name": "동부건설",
+      "sector": "건설",
+      "market": "KOSPI",
+      "price": 6720.0,
+      "high20": 6590.0,
+      "atr20": 337.0,
+      "gap_atr": 0.386,
+      "unit_shares": 1483,
+      "value_avg_20": 439352642.0,
+      "value_avg_5": 740921542.0,
+      "vol_active_days": 1,
+      "status": "진입가능"
+    },
+    "004560": {
+      "time": "09:03",
+      "name": "현대비앤지스틸",
+      "sector": "금속",
+      "market": "KOSPI",
+      "price": 13070.0,
+      "high20": 11530.0,
+      "atr20": 461.0,
+      "gap_atr": 3.341,
+      "unit_shares": 1084,
+      "value_avg_20": 286535269.0,
+      "value_avg_5": 277103110.0,
+      "vol_active_days": 1,
+      "status": "추격금지"
+    },
+    "0015G0": {
+      "time": "09:03",
+      "name": "그린광학",
+      "sector": "의료·정밀기기",
+      "market": "KOSDAQ",
+      "price": 12730.0,
+      "high20": 11500.0,
+      "atr20": 655.0,
+      "gap_atr": 1.878,
+      "unit_shares": 763,
+      "value_avg_20": 327700864.0,
+      "value_avg_5": 309994062.0,
+      "vol_active_days": 2,
+      "status": "추격금지"
+    },
+    "241520": {
+      "time": "09:03",
+      "name": "DSC인베스트먼트",
+      "sector": "금융",
+      "market": "KOSDAQ",
+      "price": 7870.0,
+      "high20": 7380.0,
+      "atr20": 461.0,
+      "gap_atr": 1.063,
+      "unit_shares": 1084,
+      "value_avg_20": 3504359744.0,
+      "value_avg_5": 6470471916.0,
+      "vol_active_days": 1,
+      "status": "추격금지"
+    }
+  }
+}
