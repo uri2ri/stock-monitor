@@ -1,91 +1,9 @@
 {
   "version": 1,
-  "events": [
-    {
-      "id": "b4bcd849ad174816ab24f48e71a4c365",
-      "operation": "_set_outcome",
-      "args": [
-        "086900",
-        "자금부족",
-        "현금 부족(필요 1,069,900원 · 가용 354,890원)",
-        {
-          "__datetime__": "2026-12-23T13:04:48.939239+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    }
-  ],
-  "plans": [
-    {
-      "id": "3c53d522307d49dd89aec81cf86180e5",
-      "owner": "51243262021:1",
-      "events": [
-        "b4bcd849ad174816ab24f48e71a4c365"
-      ],
-      "record": {
-        "account_type": "",
-        "account_key": "",
-        "order_side": "",
-        "order_qty": null,
-        "filled_qty": null,
-        "unverified_qty": null,
-        "execution_price": null,
-        "execution_state": "",
-        "execution_checked_at": null,
-        "event_id": "ae57ac43100f4ea4b5508f873011ef56",
-        "order_no": "",
-        "order_day": null,
-        "key": "3fe0fc3e-53fc-815b-9f54-d334f19410d2",
-        "page_id": "3fe0fc3e-53fc-815b-9f54-d334f19410d2",
-        "name": "메디톡스",
-        "ticker": "086900",
-        "first_detected_at": {
-          "__datetime__": "2026-10-19T14:43:00+09:00"
-        },
-        "first_threshold": 69800.0,
-        "first_price": 69900.0,
-        "first_atr": 2514.0,
-        "status": "추적중",
-        "closed_reason": "",
-        "closed_at": null,
-        "outcome": "자금부족",
-        "outcome_reason": "현금 부족(필요 1,069,900원 · 가용 354,890원)",
-        "outcome_at": {
-          "__datetime__": "2026-12-23T13:04:48.939239+09:00"
-        },
-        "latest_close": 80100.0,
-        "latest_date": {
-          "__date__": "2026-12-22"
-        },
-        "latest_atr": 3484.0,
-        "latest_line": 81600.0,
-        "change_pct": 14.76,
-        "atr_mult": 4.1,
-        "dist_to_line": 1500.0,
-        "dist_to_line_atr": 0.43,
-        "level_state": "최초선위",
-        "new_breakout": "미해당",
-        "refresh_state": "갱신됨",
-        "refresh_note": "",
-        "user_memo": ""
-      },
-      "page_id": "3fe0fc3e-53fc-815b-9f54-d334f19410d2",
-      "fields": {
-        "outcome": "자금부족",
-        "outcome_reason": "현금 부족(필요 1,069,900원 · 가용 354,890원)",
-        "outcome_at": {
-          "__datetime__": "2026-12-23T13:04:48.939239+09:00"
-        }
-      },
-      "state": "queued"
-    }
-  ],
+  "events": [],
+  "plans": [],
   "prepare_cursor": "70a06618d8684dc3ad7a433e570bd33f",
-  "deliver_cursor": "be12a882a470448694fac58460a82520",
+  "deliver_cursor": "3c53d522307d49dd89aec81cf86180e5",
   "excluded_events": [
     {
       "event": {
