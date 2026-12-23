@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "ffd7df896c664e9ab406780b57d2cf06",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "005960",
-          "name": "동부건설",
-          "high20": 6590.0,
-          "price": 6720.0,
-          "atr20": 337.0
-        },
-        {
-          "__datetime__": "2026-12-23T09:03:41.152288+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "9cfeee9f3d4e454e8a97331535956f16",
       "operation": "record_breakout",
       "args": [
@@ -119,70 +102,9 @@
         "order_day": null,
         "identity": null
       }
-    },
-    {
-      "id": "2c3a205a0a724d3db0db4e4baa811030",
-      "operation": "_set_outcome",
-      "args": [
-        "005960",
-        "미주문",
-        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        {
-          "__datetime__": "2026-12-23T09:03:52.108255+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
     }
   ],
   "plans": [
-    {
-      "id": "b9df7845d2d240f8bdd228f72ae25bb6",
-      "owner": "51203967081:1",
-      "events": [
-        "ffd7df896c664e9ab406780b57d2cf06",
-        "2c3a205a0a724d3db0db4e4baa811030"
-      ],
-      "record": {
-        "event_id": "ffd7df896c664e9ab406780b57d2cf06",
-        "ticker": "005960",
-        "name": "동부건설",
-        "first_detected_at": {
-          "__datetime__": "2026-12-23T09:03:41.152288+09:00"
-        },
-        "first_threshold": 6590.0,
-        "first_price": 6720.0,
-        "first_atr": 337.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-23T09:03:52.108255+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "ffd7df896c664e9ab406780b57d2cf06",
-        "ticker": "005960",
-        "name": "동부건설",
-        "first_detected_at": {
-          "__datetime__": "2026-12-23T09:03:41.152288+09:00"
-        },
-        "first_threshold": 6590.0,
-        "first_price": 6720.0,
-        "first_atr": 337.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-23T09:03:52.108255+09:00"
-        }
-      },
-      "state": "creating"
-    },
     {
       "id": "b7c222f89b9548bb8fb091aa857ae67d",
       "owner": "51203967081:1",
@@ -225,7 +147,7 @@
           "__datetime__": "2026-12-23T09:03:41.152288+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "f86011ecfe1a4f9db66ae4e367afffd6",
@@ -397,7 +319,7 @@
     }
   ],
   "prepare_cursor": "2c3a205a0a724d3db0db4e4baa811030",
-  "deliver_cursor": "b9df7845d2d240f8bdd228f72ae25bb6",
+  "deliver_cursor": "b7c222f89b9548bb8fb091aa857ae67d",
   "excluded_events": [
     {
       "event": {
