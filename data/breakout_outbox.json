@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "a1b3eae449214039884ea604399f0b7f",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "308430",
-          "name": "셀비온",
-          "high20": 14500.0,
-          "price": 14590.0,
-          "atr20": 969.0
-        },
-        {
-          "__datetime__": "2026-12-23T09:23:55.078590+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "0bb29db2a5294fff859e122b2f86dd6f",
       "operation": "record_breakout",
       "args": [
@@ -136,70 +119,9 @@
         "order_day": null,
         "identity": null
       }
-    },
-    {
-      "id": "9984bb8d217646918c45a6e985a85770",
-      "operation": "_set_outcome",
-      "args": [
-        "308430",
-        "자금부족",
-        "현금 부족(필요 714,910원 · 가용 354,890원)",
-        {
-          "__datetime__": "2026-12-23T09:25:12.647181+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
     }
   ],
   "plans": [
-    {
-      "id": "800dd755891b4dbcb5e28cddc735c9af",
-      "owner": "51207524501:1",
-      "events": [
-        "a1b3eae449214039884ea604399f0b7f",
-        "9984bb8d217646918c45a6e985a85770"
-      ],
-      "record": {
-        "event_id": "a1b3eae449214039884ea604399f0b7f",
-        "ticker": "308430",
-        "name": "셀비온",
-        "first_detected_at": {
-          "__datetime__": "2026-12-23T09:23:55.078590+09:00"
-        },
-        "first_threshold": 14500.0,
-        "first_price": 14590.0,
-        "first_atr": 969.0,
-        "status": "추적중",
-        "outcome": "자금부족",
-        "outcome_reason": "현금 부족(필요 714,910원 · 가용 354,890원)",
-        "outcome_at": {
-          "__datetime__": "2026-12-23T09:25:12.647181+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "a1b3eae449214039884ea604399f0b7f",
-        "ticker": "308430",
-        "name": "셀비온",
-        "first_detected_at": {
-          "__datetime__": "2026-12-23T09:23:55.078590+09:00"
-        },
-        "first_threshold": 14500.0,
-        "first_price": 14590.0,
-        "first_atr": 969.0,
-        "status": "추적중",
-        "outcome": "자금부족",
-        "outcome_reason": "현금 부족(필요 714,910원 · 가용 354,890원)",
-        "outcome_at": {
-          "__datetime__": "2026-12-23T09:25:12.647181+09:00"
-        }
-      },
-      "state": "creating"
-    },
     {
       "id": "650f7c3b94244650953c98ec5ae51f6c",
       "owner": "51207524501:1",
@@ -242,7 +164,7 @@
           "__datetime__": "2026-12-23T09:25:06.013681+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "32549a92a2464b84a89e4cb5a87f9715",
@@ -476,7 +398,7 @@
     }
   ],
   "prepare_cursor": "9984bb8d217646918c45a6e985a85770",
-  "deliver_cursor": "800dd755891b4dbcb5e28cddc735c9af",
+  "deliver_cursor": "650f7c3b94244650953c98ec5ae51f6c",
   "excluded_events": [
     {
       "event": {
