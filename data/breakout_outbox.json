@@ -1,90 +1,9 @@
 {
   "version": 1,
-  "events": [
-    {
-      "id": "986ea9a126134a6793e39e5ac7fc13e2",
-      "operation": "_set_outcome",
-      "args": [
-        "273060",
-        "자금부족",
-        "현금 부족(필요 700,350원 · 가용 354,890원)",
-        {
-          "__datetime__": "2026-12-23T10:34:50.453841+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    }
-  ],
-  "plans": [
-    {
-      "id": "e80f63d252be4f46afcd660181403088",
-      "owner": "51219426664:1",
-      "events": [
-        "986ea9a126134a6793e39e5ac7fc13e2"
-      ],
-      "record": {
-        "account_type": "",
-        "account_key": "",
-        "order_side": "",
-        "order_qty": null,
-        "filled_qty": null,
-        "unverified_qty": null,
-        "execution_price": null,
-        "execution_state": "",
-        "execution_checked_at": null,
-        "event_id": "a34a0b2528994822be8f85a54ae75423",
-        "order_no": "",
-        "order_day": null,
-        "key": "4370fc3e-53fc-817f-9e90-e93b77951efb",
-        "page_id": "4370fc3e-53fc-817f-9e90-e93b77951efb",
-        "name": "와이즈버즈",
-        "ticker": "273060",
-        "first_detected_at": {
-          "__datetime__": "2026-12-15T10:43:00+09:00"
-        },
-        "first_threshold": 6230.0,
-        "first_price": 6380.0,
-        "first_atr": 436.0,
-        "status": "추적중",
-        "closed_reason": "",
-        "closed_at": null,
-        "outcome": "자금부족",
-        "outcome_reason": "현금 부족(필요 700,350원 · 가용 354,890원)",
-        "outcome_at": {
-          "__datetime__": "2026-12-23T10:34:50.453841+09:00"
-        },
-        "latest_close": 9760.0,
-        "latest_date": {
-          "__date__": "2026-12-22"
-        },
-        "latest_atr": 679.0,
-        "latest_line": 10000.0,
-        "change_pct": 56.66,
-        "atr_mult": 8.1,
-        "dist_to_line": 240.0,
-        "dist_to_line_atr": 0.35,
-        "level_state": "최초선위",
-        "new_breakout": "미해당",
-        "refresh_state": "갱신됨",
-        "refresh_note": "",
-        "user_memo": ""
-      },
-      "page_id": "4370fc3e-53fc-817f-9e90-e93b77951efb",
-      "fields": {
-        "outcome_reason": "현금 부족(필요 700,350원 · 가용 354,890원)",
-        "outcome_at": {
-          "__datetime__": "2026-12-23T10:34:50.453841+09:00"
-        }
-      },
-      "state": "queued"
-    }
-  ],
+  "events": [],
+  "plans": [],
   "prepare_cursor": "986ea9a126134a6793e39e5ac7fc13e2",
-  "deliver_cursor": "0b77cceb8e2f416ca1df3949c3281aca",
+  "deliver_cursor": "e80f63d252be4f46afcd660181403088",
   "excluded_events": [
     {
       "event": {
