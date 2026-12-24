@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "90fb2f8c3b5c439191698062d9ac7e31",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "151860",
-          "name": "KG에코솔루션",
-          "high20": 3930.0,
-          "price": 3970.0,
-          "atr20": 187.0
-        },
-        {
-          "__datetime__": "2026-12-24T09:13:55.370735+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "e7b36eca0ae148ed89bf62983a9595de",
       "operation": "record_breakout",
       "args": [
@@ -259,41 +242,6 @@
   ],
   "plans": [
     {
-      "id": "2c9285091cd64c34a7b39fa685cc4cba",
-      "owner": "51470841907:1",
-      "events": [
-        "90fb2f8c3b5c439191698062d9ac7e31"
-      ],
-      "record": {
-        "event_id": "90fb2f8c3b5c439191698062d9ac7e31",
-        "ticker": "151860",
-        "name": "KG에코솔루션",
-        "first_detected_at": {
-          "__datetime__": "2026-12-24T09:13:55.370735+09:00"
-        },
-        "first_threshold": 3930.0,
-        "first_price": 3970.0,
-        "first_atr": 187.0,
-        "status": "추적중",
-        "outcome": ""
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "90fb2f8c3b5c439191698062d9ac7e31",
-        "ticker": "151860",
-        "name": "KG에코솔루션",
-        "first_detected_at": {
-          "__datetime__": "2026-12-24T09:13:55.370735+09:00"
-        },
-        "first_threshold": 3930.0,
-        "first_price": 3970.0,
-        "first_atr": 187.0,
-        "status": "추적중",
-        "outcome": ""
-      },
-      "state": "creating"
-    },
-    {
       "id": "60bb82e0e4f649869ce4c1ffc0fe059b",
       "owner": "51470841907:1",
       "events": [
@@ -326,7 +274,7 @@
         "status": "추적중",
         "outcome": ""
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "ca94817829874ad4ab78cc24a022e10e",
@@ -1126,7 +1074,7 @@
     }
   ],
   "prepare_cursor": "fe7d02bc3c8e4738a763b36739fd7c22",
-  "deliver_cursor": "2c9285091cd64c34a7b39fa685cc4cba",
+  "deliver_cursor": "60bb82e0e4f649869ce4c1ffc0fe059b",
   "excluded_events": [
     {
       "event": {
