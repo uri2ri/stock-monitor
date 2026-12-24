@@ -308,7 +308,7 @@
         "status": "추적중",
         "outcome": ""
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "2c9285091cd64c34a7b39fa685cc4cba",
@@ -1178,7 +1178,7 @@
     }
   ],
   "prepare_cursor": "fe7d02bc3c8e4738a763b36739fd7c22",
-  "deliver_cursor": "a4ee48b9223a482cae8cc1571017aa5c",
+  "deliver_cursor": "7a8381bbe52440afb74340f109edcf76",
   "excluded_events": [
     {
       "event": {
