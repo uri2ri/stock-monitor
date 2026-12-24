@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "62f1e82056a0401e8e243bb227379c29",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "079960",
-          "name": "동양이엔피",
-          "high20": 13970.0,
-          "price": 14080.0,
-          "atr20": 515.0
-        },
-        {
-          "__datetime__": "2026-12-24T09:03:39.012216+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "6409184e0fb8496bb2c3775e49765f17",
       "operation": "record_breakout",
       "args": [
@@ -189,23 +172,6 @@
       }
     },
     {
-      "id": "f1120c2c85784b13b26f55f07fa91a8d",
-      "operation": "_set_outcome",
-      "args": [
-        "079960",
-        "미주문",
-        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        {
-          "__datetime__": "2026-12-24T09:03:57.817230+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "5eb90439c4a144948cc66ac50036484a",
       "operation": "_set_outcome",
       "args": [
@@ -344,50 +310,6 @@
   ],
   "plans": [
     {
-      "id": "5503c97c646746e78e82273939229cd2",
-      "owner": "51469221979:1",
-      "events": [
-        "62f1e82056a0401e8e243bb227379c29",
-        "f1120c2c85784b13b26f55f07fa91a8d"
-      ],
-      "record": {
-        "event_id": "62f1e82056a0401e8e243bb227379c29",
-        "ticker": "079960",
-        "name": "동양이엔피",
-        "first_detected_at": {
-          "__datetime__": "2026-12-24T09:03:39.012216+09:00"
-        },
-        "first_threshold": 13970.0,
-        "first_price": 14080.0,
-        "first_atr": 515.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-24T09:03:57.817230+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "62f1e82056a0401e8e243bb227379c29",
-        "ticker": "079960",
-        "name": "동양이엔피",
-        "first_detected_at": {
-          "__datetime__": "2026-12-24T09:03:39.012216+09:00"
-        },
-        "first_threshold": 13970.0,
-        "first_price": 14080.0,
-        "first_atr": 515.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-24T09:03:57.817230+09:00"
-        }
-      },
-      "state": "creating"
-    },
-    {
       "id": "3f488319ea3e41b6a68d0eb45dea143d",
       "owner": "51469221979:1",
       "events": [
@@ -429,7 +351,7 @@
           "__datetime__": "2026-12-24T09:03:57.836901+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "3c972ed3a7a240638177afac71dcb925",
@@ -865,7 +787,7 @@
     }
   ],
   "prepare_cursor": "97f5a03ffa514c6d9b322e94cb7fb614",
-  "deliver_cursor": "5503c97c646746e78e82273939229cd2",
+  "deliver_cursor": "3f488319ea3e41b6a68d0eb45dea143d",
   "excluded_events": [
     {
       "event": {
