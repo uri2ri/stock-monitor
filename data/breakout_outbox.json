@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "6409184e0fb8496bb2c3775e49765f17",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "179290",
-          "name": "엠아이텍",
-          "high20": 4300.0,
-          "price": 4315.0,
-          "atr20": 172.0
-        },
-        {
-          "__datetime__": "2026-12-24T09:03:39.012216+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "69703c46ba1240f5bf7644b9042c9170",
       "operation": "record_breakout",
       "args": [
@@ -172,23 +155,6 @@
       }
     },
     {
-      "id": "5eb90439c4a144948cc66ac50036484a",
-      "operation": "_set_outcome",
-      "args": [
-        "179290",
-        "미주문",
-        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        {
-          "__datetime__": "2026-12-24T09:03:57.836901+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "1dfe0c78d79f4185801346c0aa451856",
       "operation": "_set_outcome",
       "args": [
@@ -310,50 +276,6 @@
   ],
   "plans": [
     {
-      "id": "3f488319ea3e41b6a68d0eb45dea143d",
-      "owner": "51469221979:1",
-      "events": [
-        "6409184e0fb8496bb2c3775e49765f17",
-        "5eb90439c4a144948cc66ac50036484a"
-      ],
-      "record": {
-        "event_id": "6409184e0fb8496bb2c3775e49765f17",
-        "ticker": "179290",
-        "name": "엠아이텍",
-        "first_detected_at": {
-          "__datetime__": "2026-12-24T09:03:39.012216+09:00"
-        },
-        "first_threshold": 4300.0,
-        "first_price": 4315.0,
-        "first_atr": 172.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-24T09:03:57.836901+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "6409184e0fb8496bb2c3775e49765f17",
-        "ticker": "179290",
-        "name": "엠아이텍",
-        "first_detected_at": {
-          "__datetime__": "2026-12-24T09:03:39.012216+09:00"
-        },
-        "first_threshold": 4300.0,
-        "first_price": 4315.0,
-        "first_atr": 172.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-24T09:03:57.836901+09:00"
-        }
-      },
-      "state": "creating"
-    },
-    {
       "id": "3c972ed3a7a240638177afac71dcb925",
       "owner": "51469221979:1",
       "events": [
@@ -395,7 +317,7 @@
           "__datetime__": "2026-12-24T09:03:57.875568+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "cc17c5abb7254a2a8df4ea22c8139ef0",
@@ -787,7 +709,7 @@
     }
   ],
   "prepare_cursor": "97f5a03ffa514c6d9b322e94cb7fb614",
-  "deliver_cursor": "3f488319ea3e41b6a68d0eb45dea143d",
+  "deliver_cursor": "3c972ed3a7a240638177afac71dcb925",
   "excluded_events": [
     {
       "event": {
