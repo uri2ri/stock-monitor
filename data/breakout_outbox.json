@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "37ebe812d690490e9ec3601512d4ac62",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "00088K",
-          "name": "한화3우B",
-          "high20": 30100.0,
-          "price": 30250.0,
-          "atr20": 1779.0
-        },
-        {
-          "__datetime__": "2026-12-24T09:03:39.012216+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "6226db7b5cd14f4c90f6dede34aafeb1",
       "operation": "record_breakout",
       "args": [
@@ -104,23 +87,6 @@
       }
     },
     {
-      "id": "79c7b3ceac4142d5aa173e2d2672893d",
-      "operation": "_set_outcome",
-      "args": [
-        "00088K",
-        "미주문",
-        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        {
-          "__datetime__": "2026-12-24T09:03:57.973134+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "9d2aff93483a4d709a4459e4fa19e440",
       "operation": "_set_outcome",
       "args": [
@@ -174,50 +140,6 @@
   ],
   "plans": [
     {
-      "id": "662fbad9d11a4fa68311b31c1b692565",
-      "owner": "51469221979:1",
-      "events": [
-        "37ebe812d690490e9ec3601512d4ac62",
-        "79c7b3ceac4142d5aa173e2d2672893d"
-      ],
-      "record": {
-        "event_id": "37ebe812d690490e9ec3601512d4ac62",
-        "ticker": "00088K",
-        "name": "한화3우B",
-        "first_detected_at": {
-          "__datetime__": "2026-12-24T09:03:39.012216+09:00"
-        },
-        "first_threshold": 30100.0,
-        "first_price": 30250.0,
-        "first_atr": 1779.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-24T09:03:57.973134+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "37ebe812d690490e9ec3601512d4ac62",
-        "ticker": "00088K",
-        "name": "한화3우B",
-        "first_detected_at": {
-          "__datetime__": "2026-12-24T09:03:39.012216+09:00"
-        },
-        "first_threshold": 30100.0,
-        "first_price": 30250.0,
-        "first_atr": 1779.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-24T09:03:57.973134+09:00"
-        }
-      },
-      "state": "creating"
-    },
-    {
       "id": "4bc152ce4b674956812c9839bd3947ac",
       "owner": "51469221979:1",
       "events": [
@@ -259,7 +181,7 @@
           "__datetime__": "2026-12-24T09:03:57.993190+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "5c9259280299410cbd1251b783ab812e",
@@ -475,7 +397,7 @@
     }
   ],
   "prepare_cursor": "97f5a03ffa514c6d9b322e94cb7fb614",
-  "deliver_cursor": "662fbad9d11a4fa68311b31c1b692565",
+  "deliver_cursor": "4bc152ce4b674956812c9839bd3947ac",
   "excluded_events": [
     {
       "event": {
