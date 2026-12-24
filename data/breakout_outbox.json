@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "6226db7b5cd14f4c90f6dede34aafeb1",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "452430",
-          "name": "사피엔반도체",
-          "high20": 34300.0,
-          "price": 34650.0,
-          "atr20": 2462.0
-        },
-        {
-          "__datetime__": "2026-12-24T09:03:39.012216+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "ae6bf1760935468eb358cb87a7a0ddf0",
       "operation": "record_breakout",
       "args": [
@@ -87,23 +70,6 @@
       }
     },
     {
-      "id": "9d2aff93483a4d709a4459e4fa19e440",
-      "operation": "_set_outcome",
-      "args": [
-        "452430",
-        "미주문",
-        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        {
-          "__datetime__": "2026-12-24T09:03:57.993190+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "a51d087f588c4d35a2c086f1ccedf296",
       "operation": "_set_outcome",
       "args": [
@@ -139,50 +105,6 @@
     }
   ],
   "plans": [
-    {
-      "id": "4bc152ce4b674956812c9839bd3947ac",
-      "owner": "51469221979:1",
-      "events": [
-        "6226db7b5cd14f4c90f6dede34aafeb1",
-        "9d2aff93483a4d709a4459e4fa19e440"
-      ],
-      "record": {
-        "event_id": "6226db7b5cd14f4c90f6dede34aafeb1",
-        "ticker": "452430",
-        "name": "사피엔반도체",
-        "first_detected_at": {
-          "__datetime__": "2026-12-24T09:03:39.012216+09:00"
-        },
-        "first_threshold": 34300.0,
-        "first_price": 34650.0,
-        "first_atr": 2462.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-24T09:03:57.993190+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "6226db7b5cd14f4c90f6dede34aafeb1",
-        "ticker": "452430",
-        "name": "사피엔반도체",
-        "first_detected_at": {
-          "__datetime__": "2026-12-24T09:03:39.012216+09:00"
-        },
-        "first_threshold": 34300.0,
-        "first_price": 34650.0,
-        "first_atr": 2462.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-24T09:03:57.993190+09:00"
-        }
-      },
-      "state": "creating"
-    },
     {
       "id": "5c9259280299410cbd1251b783ab812e",
       "owner": "51469221979:1",
@@ -225,7 +147,7 @@
           "__datetime__": "2026-12-24T09:03:58.068631+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "63d856ac92b740a3ae098b8f221cc4b1",
@@ -397,7 +319,7 @@
     }
   ],
   "prepare_cursor": "97f5a03ffa514c6d9b322e94cb7fb614",
-  "deliver_cursor": "4bc152ce4b674956812c9839bd3947ac",
+  "deliver_cursor": "5c9259280299410cbd1251b783ab812e",
   "excluded_events": [
     {
       "event": {
