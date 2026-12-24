@@ -1,8 +1,89 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "8f8745fe46764750a587762d88894df4",
+  "events": [
+    {
+      "id": "acf3c6ce8e61490e9892ecca3b5aac79",
+      "operation": "_set_outcome",
+      "args": [
+        "297890",
+        "자금부족",
+        "현금 부족(필요 827,057원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-24T12:24:54.989722+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "a0565ba8bfd249a891e7bc8a1243dcb1",
+      "owner": "51499859353:1",
+      "events": [
+        "acf3c6ce8e61490e9892ecca3b5aac79"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "69e880ae9876474992c674b66b179bdb",
+        "order_no": "",
+        "order_day": null,
+        "key": "4300fc3e-53fc-81f9-9609-fa6bbf269100",
+        "page_id": "4300fc3e-53fc-81f9-9609-fa6bbf269100",
+        "name": "HB솔루션",
+        "ticker": "297890",
+        "first_detected_at": {
+          "__datetime__": "2026-12-08T14:43:00+09:00"
+        },
+        "first_threshold": 1650.0,
+        "first_price": 1653.0,
+        "first_atr": 90.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 827,057원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-24T12:24:54.989722+09:00"
+        },
+        "latest_close": 1719.0,
+        "latest_date": {
+          "__date__": "2026-12-23"
+        },
+        "latest_atr": 101.0,
+        "latest_line": 1770.0,
+        "change_pct": 4.18,
+        "atr_mult": 0.77,
+        "dist_to_line": 51.0,
+        "dist_to_line_atr": 0.5,
+        "level_state": "최초선위",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4300fc3e-53fc-81f9-9609-fa6bbf269100",
+      "fields": {
+        "outcome_reason": "현금 부족(필요 827,057원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-24T12:24:54.989722+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "47c7730785c04d7bbcdb18dd31ef8f45",
   "deliver_cursor": "7f3b696e09074f77afe9acdc51fe2c16",
   "excluded_events": [
     {
