@@ -187,6 +187,193 @@
         "order_day": null,
         "identity": null
       }
+    },
+    {
+      "id": "393b1fa3307b424d807c8ec2e359ed71",
+      "operation": "_set_outcome",
+      "args": [
+        "001450",
+        "미주문",
+        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        {
+          "__datetime__": "2026-12-24T15:33:52.605216+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "3a7806801cb64c09af854335050de518",
+      "operation": "_set_outcome",
+      "args": [
+        "297890",
+        "미주문",
+        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        {
+          "__datetime__": "2026-12-24T15:33:52.624550+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "5fd53394d6854d708a4aac2e81f06ba6",
+      "operation": "_set_outcome",
+      "args": [
+        "073490",
+        "미주문",
+        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        {
+          "__datetime__": "2026-12-24T15:33:52.649057+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "7347b0b961934e69a00500704d058a8e",
+      "operation": "_set_outcome",
+      "args": [
+        "082800",
+        "미주문",
+        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        {
+          "__datetime__": "2026-12-24T15:33:52.703413+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "eafff451150f4a3b84cd3771ff80a8a5",
+      "operation": "_set_outcome",
+      "args": [
+        "181710",
+        "미주문",
+        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        {
+          "__datetime__": "2026-12-24T15:33:52.723445+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "48e9cde5e7cd47f88f7c97440b4ab4de",
+      "operation": "_set_outcome",
+      "args": [
+        "000240",
+        "미주문",
+        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        {
+          "__datetime__": "2026-12-24T15:33:52.743376+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "eea440b2414a4534ab9114959f80b038",
+      "operation": "_set_outcome",
+      "args": [
+        "023590",
+        "미주문",
+        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        {
+          "__datetime__": "2026-12-24T15:33:52.762907+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "f23ea8d46ecd40e9961af9aaddc37302",
+      "operation": "_set_outcome",
+      "args": [
+        "002380",
+        "미주문",
+        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        {
+          "__datetime__": "2026-12-24T15:33:52.784759+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "df233fe6287c4c268ca7117d3723de09",
+      "operation": "_set_outcome",
+      "args": [
+        "039490",
+        "미주문",
+        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        {
+          "__datetime__": "2026-12-24T15:33:52.804545+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "03899c83a95a48bf9ca48119e8074c63",
+      "operation": "_set_outcome",
+      "args": [
+        "340570",
+        "미주문",
+        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        {
+          "__datetime__": "2026-12-24T15:33:52.824217+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "18cf544a3a454126a9e0999d34395f3c",
+      "operation": "_set_outcome",
+      "args": [
+        "058850",
+        "미주문",
+        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        {
+          "__datetime__": "2026-12-24T15:33:52.906967+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
     }
   ],
   "plans": [
@@ -875,7 +1062,7 @@
       "state": "queued"
     }
   ],
-  "prepare_cursor": "65852ae335ed46a1a430b05b4b173160",
+  "prepare_cursor": "18cf544a3a454126a9e0999d34395f3c",
   "deliver_cursor": "f0460e5a0eda408f8900bbecbc1a6e64",
   "excluded_events": [
     {
