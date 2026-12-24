@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "69703c46ba1240f5bf7644b9042c9170",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "088980",
-          "name": "맥쿼리인프라",
-          "high20": 9750.0,
-          "price": 9760.0,
-          "atr20": 138.0
-        },
-        {
-          "__datetime__": "2026-12-24T09:03:39.012216+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "9646f347af624a09b66c26efc250bfc3",
       "operation": "record_breakout",
       "args": [
@@ -155,23 +138,6 @@
       }
     },
     {
-      "id": "1dfe0c78d79f4185801346c0aa451856",
-      "operation": "_set_outcome",
-      "args": [
-        "088980",
-        "미주문",
-        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        {
-          "__datetime__": "2026-12-24T09:03:57.875568+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "6a52870c776440f9b93e6c393064e73a",
       "operation": "_set_outcome",
       "args": [
@@ -276,50 +242,6 @@
   ],
   "plans": [
     {
-      "id": "3c972ed3a7a240638177afac71dcb925",
-      "owner": "51469221979:1",
-      "events": [
-        "69703c46ba1240f5bf7644b9042c9170",
-        "1dfe0c78d79f4185801346c0aa451856"
-      ],
-      "record": {
-        "event_id": "69703c46ba1240f5bf7644b9042c9170",
-        "ticker": "088980",
-        "name": "맥쿼리인프라",
-        "first_detected_at": {
-          "__datetime__": "2026-12-24T09:03:39.012216+09:00"
-        },
-        "first_threshold": 9750.0,
-        "first_price": 9760.0,
-        "first_atr": 138.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-24T09:03:57.875568+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "69703c46ba1240f5bf7644b9042c9170",
-        "ticker": "088980",
-        "name": "맥쿼리인프라",
-        "first_detected_at": {
-          "__datetime__": "2026-12-24T09:03:39.012216+09:00"
-        },
-        "first_threshold": 9750.0,
-        "first_price": 9760.0,
-        "first_atr": 138.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-24T09:03:57.875568+09:00"
-        }
-      },
-      "state": "creating"
-    },
-    {
       "id": "cc17c5abb7254a2a8df4ea22c8139ef0",
       "owner": "51469221979:1",
       "events": [
@@ -361,7 +283,7 @@
           "__datetime__": "2026-12-24T09:03:57.914632+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "c96348d4de944876b3f46a535965a8bb",
@@ -709,7 +631,7 @@
     }
   ],
   "prepare_cursor": "97f5a03ffa514c6d9b322e94cb7fb614",
-  "deliver_cursor": "3c972ed3a7a240638177afac71dcb925",
+  "deliver_cursor": "cc17c5abb7254a2a8df4ea22c8139ef0",
   "excluded_events": [
     {
       "event": {
