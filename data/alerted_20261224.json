@@ -390,6 +390,36 @@
       "value_avg_5": 8221037098.0,
       "vol_active_days": 0,
       "status": "진입가능"
+    },
+    "001450": {
+      "time": "09:43",
+      "name": "현대해상",
+      "sector": "보험",
+      "market": "KOSPI",
+      "price": 46600.0,
+      "high20": 46350.0,
+      "atr20": 2425.0,
+      "gap_atr": 0.103,
+      "unit_shares": 206,
+      "value_avg_20": 18378744352.0,
+      "value_avg_5": 31602210110.0,
+      "vol_active_days": 4,
+      "status": "진입가능"
+    },
+    "297890": {
+      "time": "09:43",
+      "name": "HB솔루션",
+      "sector": "기계·장비",
+      "market": "KOSDAQ",
+      "price": 1771.0,
+      "high20": 1770.0,
+      "atr20": 101.0,
+      "gap_atr": 0.01,
+      "unit_shares": 4950,
+      "value_avg_20": 697055464.0,
+      "value_avg_5": 1465140042.0,
+      "vol_active_days": 2,
+      "status": "진입가능"
     }
   }
 }
