@@ -574,6 +574,51 @@
       "value_avg_5": 2270605410.0,
       "vol_active_days": 0,
       "status": "진입가능"
+    },
+    "037440": {
+      "time": "10:13",
+      "name": "희림",
+      "sector": "일반서비스",
+      "market": "KOSDAQ",
+      "price": 4365.0,
+      "high20": 4360.0,
+      "atr20": 171.0,
+      "gap_atr": 0.029,
+      "unit_shares": 2923,
+      "value_avg_20": 366204877.0,
+      "value_avg_5": 491366282.0,
+      "vol_active_days": 3,
+      "status": "진입가능"
+    },
+    "023590": {
+      "time": "10:13",
+      "name": "다우기술",
+      "sector": "IT 서비스",
+      "market": "KOSPI",
+      "price": 41800.0,
+      "high20": 41650.0,
+      "atr20": 1978.0,
+      "gap_atr": 0.076,
+      "unit_shares": 252,
+      "value_avg_20": 3195869655.0,
+      "value_avg_5": 6865097840.0,
+      "vol_active_days": 4,
+      "status": "진입가능"
+    },
+    "002380": {
+      "time": "10:13",
+      "name": "KCC",
+      "sector": "화학",
+      "market": "KOSPI",
+      "price": 469000.0,
+      "high20": 468500.0,
+      "atr20": 20400.0,
+      "gap_atr": 0.025,
+      "unit_shares": 24,
+      "value_avg_20": 8215489375.0,
+      "value_avg_5": 9115475400.0,
+      "vol_active_days": 2,
+      "status": "진입가능"
     }
   }
 }
