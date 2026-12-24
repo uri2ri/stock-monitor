@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "96940cf151f44182bd50dee14180c298",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "046440",
-          "name": "KG파이낸셜",
-          "high20": 4445.0,
-          "price": 4460.0,
-          "atr20": 111.0
-        },
-        {
-          "__datetime__": "2026-12-24T09:13:55.370735+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "90fb2f8c3b5c439191698062d9ac7e31",
       "operation": "record_breakout",
       "args": [
@@ -276,41 +259,6 @@
   ],
   "plans": [
     {
-      "id": "7a8381bbe52440afb74340f109edcf76",
-      "owner": "51470841907:1",
-      "events": [
-        "96940cf151f44182bd50dee14180c298"
-      ],
-      "record": {
-        "event_id": "96940cf151f44182bd50dee14180c298",
-        "ticker": "046440",
-        "name": "KG파이낸셜",
-        "first_detected_at": {
-          "__datetime__": "2026-12-24T09:13:55.370735+09:00"
-        },
-        "first_threshold": 4445.0,
-        "first_price": 4460.0,
-        "first_atr": 111.0,
-        "status": "추적중",
-        "outcome": ""
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "96940cf151f44182bd50dee14180c298",
-        "ticker": "046440",
-        "name": "KG파이낸셜",
-        "first_detected_at": {
-          "__datetime__": "2026-12-24T09:13:55.370735+09:00"
-        },
-        "first_threshold": 4445.0,
-        "first_price": 4460.0,
-        "first_atr": 111.0,
-        "status": "추적중",
-        "outcome": ""
-      },
-      "state": "creating"
-    },
-    {
       "id": "2c9285091cd64c34a7b39fa685cc4cba",
       "owner": "51470841907:1",
       "events": [
@@ -343,7 +291,7 @@
         "status": "추적중",
         "outcome": ""
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "60bb82e0e4f649869ce4c1ffc0fe059b",
@@ -1178,7 +1126,7 @@
     }
   ],
   "prepare_cursor": "fe7d02bc3c8e4738a763b36739fd7c22",
-  "deliver_cursor": "7a8381bbe52440afb74340f109edcf76",
+  "deliver_cursor": "2c9285091cd64c34a7b39fa685cc4cba",
   "excluded_events": [
     {
       "event": {
