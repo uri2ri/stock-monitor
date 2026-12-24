@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "ae6bf1760935468eb358cb87a7a0ddf0",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "000880",
-          "name": "한화",
-          "high20": 99700.0,
-          "price": 99800.0,
-          "atr20": 5650.0
-        },
-        {
-          "__datetime__": "2026-12-24T09:03:39.012216+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "757a685873e545ff8fb385568e2266f7",
       "operation": "record_breakout",
       "args": [
@@ -70,23 +53,6 @@
       }
     },
     {
-      "id": "a51d087f588c4d35a2c086f1ccedf296",
-      "operation": "_set_outcome",
-      "args": [
-        "000880",
-        "미주문",
-        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        {
-          "__datetime__": "2026-12-24T09:03:58.068631+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "9002a85783d54ad5a59f4b4716e10b71",
       "operation": "_set_outcome",
       "args": [
@@ -105,50 +71,6 @@
     }
   ],
   "plans": [
-    {
-      "id": "5c9259280299410cbd1251b783ab812e",
-      "owner": "51469221979:1",
-      "events": [
-        "ae6bf1760935468eb358cb87a7a0ddf0",
-        "a51d087f588c4d35a2c086f1ccedf296"
-      ],
-      "record": {
-        "event_id": "ae6bf1760935468eb358cb87a7a0ddf0",
-        "ticker": "000880",
-        "name": "한화",
-        "first_detected_at": {
-          "__datetime__": "2026-12-24T09:03:39.012216+09:00"
-        },
-        "first_threshold": 99700.0,
-        "first_price": 99800.0,
-        "first_atr": 5650.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-24T09:03:58.068631+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "ae6bf1760935468eb358cb87a7a0ddf0",
-        "ticker": "000880",
-        "name": "한화",
-        "first_detected_at": {
-          "__datetime__": "2026-12-24T09:03:39.012216+09:00"
-        },
-        "first_threshold": 99700.0,
-        "first_price": 99800.0,
-        "first_atr": 5650.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-24T09:03:58.068631+09:00"
-        }
-      },
-      "state": "creating"
-    },
     {
       "id": "63d856ac92b740a3ae098b8f221cc4b1",
       "owner": "51469221979:1",
@@ -191,7 +113,7 @@
           "__datetime__": "2026-12-24T09:03:58.089312+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "131c4a2a0c674ce7b4c936b4d670bbba",
@@ -319,7 +241,7 @@
     }
   ],
   "prepare_cursor": "97f5a03ffa514c6d9b322e94cb7fb614",
-  "deliver_cursor": "5c9259280299410cbd1251b783ab812e",
+  "deliver_cursor": "63d856ac92b740a3ae098b8f221cc4b1",
   "excluded_events": [
     {
       "event": {
