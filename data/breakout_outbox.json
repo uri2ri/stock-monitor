@@ -1,8 +1,89 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "c145e4b7272a465697f0eb4fed82ecdd",
+  "events": [
+    {
+      "id": "d83bee96727e48b1903be6068bf6982b",
+      "operation": "_set_outcome",
+      "args": [
+        "082800",
+        "자금부족",
+        "현금 부족(필요 892,160원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-24T12:45:16.546006+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "cd10f7f152cf440d824fb79bb79c70b4",
+      "owner": "51502794594:1",
+      "events": [
+        "d83bee96727e48b1903be6068bf6982b"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "509a72fdbf1f422da85864a3d7d9a832",
+        "order_no": "",
+        "order_day": null,
+        "key": "3fb0fc3e-53fc-8176-89de-d396f0764e97",
+        "page_id": "3fb0fc3e-53fc-8176-89de-d396f0764e97",
+        "name": "비보존 제약",
+        "ticker": "082800",
+        "first_detected_at": {
+          "__datetime__": "2026-10-16T09:33:00+09:00"
+        },
+        "first_threshold": 3105.0,
+        "first_price": 3125.0,
+        "first_atr": 175.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 892,160원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-24T12:45:16.546006+09:00"
+        },
+        "latest_close": 3365.0,
+        "latest_date": {
+          "__date__": "2026-12-23"
+        },
+        "latest_atr": 184.0,
+        "latest_line": 3450.0,
+        "change_pct": 8.37,
+        "atr_mult": 1.49,
+        "dist_to_line": 85.0,
+        "dist_to_line_atr": 0.46,
+        "level_state": "최초선위",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "3fb0fc3e-53fc-8176-89de-d396f0764e97",
+      "fields": {
+        "outcome_reason": "현금 부족(필요 892,160원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-24T12:45:16.546006+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "2338cac9a6094eeea757251ca39756cc",
   "deliver_cursor": "38c3d0ae47f2467f821366cc88da8090",
   "excluded_events": [
     {
