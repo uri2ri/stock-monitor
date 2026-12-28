@@ -1,8 +1,89 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "1569c8dc5b7f46f39f4663f8c730fab7",
+  "events": [
+    {
+      "id": "28549671bc7e446eaccf366bd38d09ea",
+      "operation": "_set_outcome",
+      "args": [
+        "140410",
+        "자금부족",
+        "현금 부족(필요 821,700원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-28T14:45:17.572767+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "a3e3b5ebdab74a86a0095c741c5989f6",
+      "owner": "52233731572:1",
+      "events": [
+        "28549671bc7e446eaccf366bd38d09ea"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "c287587c5d3f4ea2b9f164f9c55139b9",
+        "order_no": "",
+        "order_day": null,
+        "key": "3e40fc3e-53fc-819a-8276-e0a9d903489b",
+        "page_id": "3e40fc3e-53fc-819a-8276-e0a9d903489b",
+        "name": "메지온",
+        "ticker": "140410",
+        "first_detected_at": {
+          "__datetime__": "2026-09-23T10:03:00+09:00"
+        },
+        "first_threshold": 82000.0,
+        "first_price": 82900.0,
+        "first_atr": 4474.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 821,700원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-28T14:45:17.572767+09:00"
+        },
+        "latest_close": 72800.0,
+        "latest_date": {
+          "__date__": "2026-12-24"
+        },
+        "latest_atr": 4337.0,
+        "latest_line": 74400.0,
+        "change_pct": -11.22,
+        "atr_mult": -2.06,
+        "dist_to_line": 1600.0,
+        "dist_to_line_atr": 0.37,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "3e40fc3e-53fc-819a-8276-e0a9d903489b",
+      "fields": {
+        "outcome_reason": "현금 부족(필요 821,700원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-28T14:45:17.572767+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "f81c37621b9f4494b18fcd31042e069d",
   "deliver_cursor": "776e603125cc472086c27958a6b7a08e",
   "excluded_events": [
     {
