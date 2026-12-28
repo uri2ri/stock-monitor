@@ -1,8 +1,167 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "235265c876ba4ecab323632b2fb21a47",
+  "events": [
+    {
+      "id": "b60773d45b394b0493694a60b3ccde7a",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "011780",
+          "name": "금호석유화학",
+          "high20": 106200.0,
+          "price": 106900.0,
+          "atr20": 3883.0
+        },
+        {
+          "__datetime__": "2026-12-28T09:03:38.660802+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "ff0e15cafcd2448c8d545b5bcfb66a05",
+      "operation": "_set_outcome",
+      "args": [
+        "011780",
+        "미주문",
+        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        {
+          "__datetime__": "2026-12-28T09:03:46.233276+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "a0398f9a07f249f880b125acab6e44ae",
+      "operation": "_set_outcome",
+      "args": [
+        "009970",
+        "미주문",
+        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        {
+          "__datetime__": "2026-12-28T09:03:46.255510+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "53d524cd491a4c65b7ff5963c4d8db88",
+      "owner": "52192041681:1",
+      "events": [
+        "b60773d45b394b0493694a60b3ccde7a",
+        "ff0e15cafcd2448c8d545b5bcfb66a05"
+      ],
+      "record": {
+        "event_id": "b60773d45b394b0493694a60b3ccde7a",
+        "ticker": "011780",
+        "name": "금호석유화학",
+        "first_detected_at": {
+          "__datetime__": "2026-12-28T09:03:38.660802+09:00"
+        },
+        "first_threshold": 106200.0,
+        "first_price": 106900.0,
+        "first_atr": 3883.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        "outcome_at": {
+          "__datetime__": "2026-12-28T09:03:46.233276+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "b60773d45b394b0493694a60b3ccde7a",
+        "ticker": "011780",
+        "name": "금호석유화학",
+        "first_detected_at": {
+          "__datetime__": "2026-12-28T09:03:38.660802+09:00"
+        },
+        "first_threshold": 106200.0,
+        "first_price": 106900.0,
+        "first_atr": 3883.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        "outcome_at": {
+          "__datetime__": "2026-12-28T09:03:46.233276+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "3d2baa0bbc4949ed9dbe81c8faccab57",
+      "owner": "52192041681:1",
+      "events": [
+        "a0398f9a07f249f880b125acab6e44ae"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "0922038a32be4f3aad45c7fa046c3e2e",
+        "order_no": "",
+        "order_day": null,
+        "key": "3f70fc3e-53fc-81a3-88c6-f6fcce079938",
+        "page_id": "3f70fc3e-53fc-81a3-88c6-f6fcce079938",
+        "name": "영원무역홀딩스",
+        "ticker": "009970",
+        "first_detected_at": {
+          "__datetime__": "2026-10-12T14:23:00+09:00"
+        },
+        "first_threshold": 174400.0,
+        "first_price": 174500.0,
+        "first_atr": 7367.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        "outcome_at": {
+          "__datetime__": "2026-12-28T09:03:46.255510+09:00"
+        },
+        "latest_close": 184400.0,
+        "latest_date": {
+          "__date__": "2026-12-24"
+        },
+        "latest_atr": 8726.0,
+        "latest_line": 188800.0,
+        "change_pct": 5.73,
+        "atr_mult": 1.36,
+        "dist_to_line": 4400.0,
+        "dist_to_line_atr": 0.5,
+        "level_state": "최초선위",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "3f70fc3e-53fc-81a3-88c6-f6fcce079938",
+      "fields": {
+        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        "outcome_at": {
+          "__datetime__": "2026-12-28T09:03:46.255510+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "a0398f9a07f249f880b125acab6e44ae",
   "deliver_cursor": "c2f117baa0534f2ab8a96acca56dd862",
   "excluded_events": [
     {
