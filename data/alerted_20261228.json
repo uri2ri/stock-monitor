@@ -14,7 +14,9 @@
       "value_avg_20": 5600111250.0,
       "value_avg_5": 5396994160.0,
       "vol_active_days": 1,
-      "status": "진입가능"
+      "status": "진입가능",
+      "price_10am": 111700.0,
+      "time_10am": "10:03"
     },
     "009970": {
       "time": "09:03",
@@ -29,7 +31,9 @@
       "value_avg_20": 2505065790.0,
       "value_avg_5": 2980607880.0,
       "vol_active_days": 4,
-      "status": "진입가능"
+      "status": "진입가능",
+      "price_10am": 184600.0,
+      "time_10am": "10:03"
     },
     "138080": {
       "time": "09:13",
@@ -44,7 +48,9 @@
       "value_avg_20": 5652910380.0,
       "value_avg_5": 8036248090.0,
       "vol_active_days": 4,
-      "status": "진입가능"
+      "status": "진입가능",
+      "price_10am": 28450.0,
+      "time_10am": "10:03"
     },
     "170790": {
       "time": "09:13",
@@ -59,7 +65,9 @@
       "value_avg_20": 8158475234.0,
       "value_avg_5": 6454583510.0,
       "vol_active_days": 1,
-      "status": "추격금지"
+      "status": "추격금지",
+      "price_10am": 29300.0,
+      "time_10am": "10:03"
     },
     "000700": {
       "time": "09:23",
@@ -74,7 +82,9 @@
       "value_avg_20": 4143955810.0,
       "value_avg_5": 3081997514.0,
       "vol_active_days": 1,
-      "status": "진입가능"
+      "status": "진입가능",
+      "price_10am": 12865.0,
+      "time_10am": "10:03"
     },
     "035510": {
       "time": "09:33",
@@ -89,7 +99,9 @@
       "value_avg_20": 1779344458.0,
       "value_avg_5": 1433469974.0,
       "vol_active_days": 1,
-      "status": "진입가능"
+      "status": "진입가능",
+      "price_10am": 17380.0,
+      "time_10am": "10:03"
     },
     "000640": {
       "time": "09:33",
@@ -104,7 +116,9 @@
       "value_avg_20": 2090478175.0,
       "value_avg_5": 2322756960.0,
       "vol_active_days": 2,
-      "status": "진입가능"
+      "status": "진입가능",
+      "price_10am": 115100.0,
+      "time_10am": "10:03"
     },
     "317450": {
       "time": "09:43",
@@ -118,6 +132,53 @@
       "unit_shares": 467,
       "value_avg_20": 459966612.0,
       "value_avg_5": 503509810.0,
+      "vol_active_days": 3,
+      "status": "진입가능",
+      "price_10am": 43850.0,
+      "time_10am": "10:03"
+    },
+    "100790": {
+      "time": "10:03",
+      "name": "미래에셋벤처투자",
+      "sector": "금융",
+      "market": "KOSDAQ",
+      "price": 24900.0,
+      "high20": 24800.0,
+      "atr20": 1931.0,
+      "gap_atr": 0.052,
+      "unit_shares": 258,
+      "value_avg_20": 61781587255.0,
+      "value_avg_5": 68614514180.0,
+      "vol_active_days": 1,
+      "status": "진입가능"
+    },
+    "086670": {
+      "time": "10:03",
+      "name": "비엠티",
+      "sector": "기계·장비",
+      "market": "KOSDAQ",
+      "price": 18980.0,
+      "high20": 18970.0,
+      "atr20": 857.0,
+      "gap_atr": 0.012,
+      "unit_shares": 583,
+      "value_avg_20": 904873863.0,
+      "value_avg_5": 708829070.0,
+      "vol_active_days": 1,
+      "status": "진입가능"
+    },
+    "036810": {
+      "time": "10:03",
+      "name": "에프에스티",
+      "sector": "전기전자",
+      "market": "KOSDAQ",
+      "price": 30850.0,
+      "high20": 30500.0,
+      "atr20": 1933.0,
+      "gap_atr": 0.181,
+      "unit_shares": 258,
+      "value_avg_20": 3062045460.0,
+      "value_avg_5": 3420379530.0,
       "vol_active_days": 3,
       "status": "진입가능"
     }
