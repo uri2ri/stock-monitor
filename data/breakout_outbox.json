@@ -1,8 +1,89 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "4b73c9024f7b4753940046f9f8894e0a",
+  "events": [
+    {
+      "id": "f626c11dcddb42dabe13b14faeac5898",
+      "operation": "_set_outcome",
+      "args": [
+        "000700",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-24 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-28T09:24:36.229344+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "edc30570a5f74051a9817c6f550215a3",
+      "owner": "52194474503:1",
+      "events": [
+        "f626c11dcddb42dabe13b14faeac5898"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "572c1a99f1994e59becd765739223c25",
+        "order_no": "",
+        "order_day": null,
+        "key": "43f0fc3e-53fc-8134-b499-cd5748f1f338",
+        "page_id": "43f0fc3e-53fc-8134-b499-cd5748f1f338",
+        "name": "유수홀딩스",
+        "ticker": "000700",
+        "first_detected_at": {
+          "__datetime__": "2026-12-23T13:53:00+09:00"
+        },
+        "first_threshold": 12850.0,
+        "first_price": 12860.0,
+        "first_atr": 410.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-24 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-28T09:24:36.229344+09:00"
+        },
+        "latest_close": 12850.0,
+        "latest_date": {
+          "__date__": "2026-12-24"
+        },
+        "latest_atr": 372.0,
+        "latest_line": 12860.0,
+        "change_pct": 0.0,
+        "atr_mult": 0.0,
+        "dist_to_line": 10.0,
+        "dist_to_line_atr": 0.03,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "43f0fc3e-53fc-8134-b499-cd5748f1f338",
+      "fields": {
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-24 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-28T09:24:36.229344+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "edc602c10dbb40cb802567fad2c9d1db",
   "deliver_cursor": "8ad270b49679435babc4d1aef4259a1d",
   "excluded_events": [
     {
