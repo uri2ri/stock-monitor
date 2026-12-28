@@ -1,0 +1,35 @@
+{
+  "date": "20261228",
+  "alerted": {
+    "011780": {
+      "time": "09:03",
+      "name": "금호석유화학",
+      "sector": "화학",
+      "market": "KOSPI",
+      "price": 106900.0,
+      "high20": 106200.0,
+      "atr20": 3883.0,
+      "gap_atr": 0.18,
+      "unit_shares": 128,
+      "value_avg_20": 5600111250.0,
+      "value_avg_5": 5396994160.0,
+      "vol_active_days": 1,
+      "status": "진입가능"
+    },
+    "009970": {
+      "time": "09:03",
+      "name": "영원무역홀딩스",
+      "sector": "금융",
+      "market": "KOSPI",
+      "price": 189800.0,
+      "high20": 188800.0,
+      "atr20": 8726.0,
+      "gap_atr": 0.115,
+      "unit_shares": 57,
+      "value_avg_20": 2505065790.0,
+      "value_avg_5": 2980607880.0,
+      "vol_active_days": 4,
+      "status": "진입가능"
+    }
+  }
+}
