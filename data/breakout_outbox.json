@@ -1,8 +1,89 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "8ef20ba6e8454f31b18325c595393126",
+  "events": [
+    {
+      "id": "37466e2d9e144245ba7f7a2b51c837b3",
+      "operation": "_set_outcome",
+      "args": [
+        "317450",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-24 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-28T09:44:48.285641+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "527efea841e84cc79f24e7626b2a0983",
+      "owner": "52196915979:1",
+      "events": [
+        "37466e2d9e144245ba7f7a2b51c837b3"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "b79b16e275aa4ebdb444c293299f7d1d",
+        "order_no": "",
+        "order_day": null,
+        "key": "4320fc3e-53fc-8167-a29e-dd198335430f",
+        "page_id": "4320fc3e-53fc-8167-a29e-dd198335430f",
+        "name": "명인제약",
+        "ticker": "317450",
+        "first_detected_at": {
+          "__datetime__": "2026-12-10T13:03:00+09:00"
+        },
+        "first_threshold": 43150.0,
+        "first_price": 43200.0,
+        "first_atr": 1174.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-24 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-28T09:44:48.285641+09:00"
+        },
+        "latest_close": 43300.0,
+        "latest_date": {
+          "__date__": "2026-12-24"
+        },
+        "latest_atr": 1070.0,
+        "latest_line": 43750.0,
+        "change_pct": 0.35,
+        "atr_mult": 0.13,
+        "dist_to_line": 450.0,
+        "dist_to_line_atr": 0.42,
+        "level_state": "최초선위",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4320fc3e-53fc-8167-a29e-dd198335430f",
+      "fields": {
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-24 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-28T09:44:48.285641+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "ece8050f750d46fe82ef84423d8f3dfc",
   "deliver_cursor": "ea2bbed78ff34c1998a3fe786ad10e7e",
   "excluded_events": [
     {
