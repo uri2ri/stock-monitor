@@ -75,6 +75,36 @@
       "value_avg_5": 3081997514.0,
       "vol_active_days": 1,
       "status": "진입가능"
+    },
+    "035510": {
+      "time": "09:33",
+      "name": "신세계 I&C",
+      "sector": "IT 서비스",
+      "market": "KOSPI",
+      "price": 17650.0,
+      "high20": 17620.0,
+      "atr20": 740.0,
+      "gap_atr": 0.041,
+      "unit_shares": 675,
+      "value_avg_20": 1779344458.0,
+      "value_avg_5": 1433469974.0,
+      "vol_active_days": 1,
+      "status": "진입가능"
+    },
+    "000640": {
+      "time": "09:33",
+      "name": "동아제약",
+      "sector": "금융",
+      "market": "KOSPI",
+      "price": 115800.0,
+      "high20": 114700.0,
+      "atr20": 3553.0,
+      "gap_atr": 0.31,
+      "unit_shares": 140,
+      "value_avg_20": 2090478175.0,
+      "value_avg_5": 2322756960.0,
+      "vol_active_days": 2,
+      "status": "진입가능"
     }
   }
 }
