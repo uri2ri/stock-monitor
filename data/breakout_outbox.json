@@ -1,90 +1,9 @@
 {
   "version": 1,
-  "events": [
-    {
-      "id": "c059e730b64744b79b8c4cae54dbde27",
-      "operation": "_set_outcome",
-      "args": [
-        "041920",
-        "자금부족",
-        "현금 부족(필요 823,050원 · 가용 354,890원)",
-        {
-          "__datetime__": "2026-12-28T12:54:53.289456+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    }
-  ],
-  "plans": [
-    {
-      "id": "d1feae5b399b4558b2d19207dfc824a6",
-      "owner": "52220071664:1",
-      "events": [
-        "c059e730b64744b79b8c4cae54dbde27"
-      ],
-      "record": {
-        "account_type": "",
-        "account_key": "",
-        "order_side": "",
-        "order_qty": null,
-        "filled_qty": null,
-        "unverified_qty": null,
-        "execution_price": null,
-        "execution_state": "",
-        "execution_checked_at": null,
-        "event_id": "f5b2b8922400404d93c2203c66966119",
-        "order_no": "",
-        "order_day": null,
-        "key": "3ec0fc3e-53fc-81dc-8009-f3dad8b75ba2",
-        "page_id": "3ec0fc3e-53fc-81dc-8009-f3dad8b75ba2",
-        "name": "메디아나",
-        "ticker": "041920",
-        "first_detected_at": {
-          "__datetime__": "2026-10-01T10:13:00+09:00"
-        },
-        "first_threshold": 10030.0,
-        "first_price": 10090.0,
-        "first_atr": 529.0,
-        "status": "추적중",
-        "closed_reason": "",
-        "closed_at": null,
-        "outcome": "자금부족",
-        "outcome_reason": "현금 부족(필요 823,050원 · 가용 354,890원)",
-        "outcome_at": {
-          "__datetime__": "2026-12-28T12:54:53.289456+09:00"
-        },
-        "latest_close": 8430.0,
-        "latest_date": {
-          "__date__": "2026-12-24"
-        },
-        "latest_atr": 511.0,
-        "latest_line": 8730.0,
-        "change_pct": -15.95,
-        "atr_mult": -3.02,
-        "dist_to_line": 300.0,
-        "dist_to_line_atr": 0.59,
-        "level_state": "최초선아래",
-        "new_breakout": "미해당",
-        "refresh_state": "갱신됨",
-        "refresh_note": "",
-        "user_memo": ""
-      },
-      "page_id": "3ec0fc3e-53fc-81dc-8009-f3dad8b75ba2",
-      "fields": {
-        "outcome_reason": "현금 부족(필요 823,050원 · 가용 354,890원)",
-        "outcome_at": {
-          "__datetime__": "2026-12-28T12:54:53.289456+09:00"
-        }
-      },
-      "state": "queued"
-    }
-  ],
+  "events": [],
+  "plans": [],
   "prepare_cursor": "c059e730b64744b79b8c4cae54dbde27",
-  "deliver_cursor": "0b0ef1af644e461e941ca86125c92469",
+  "deliver_cursor": "d1feae5b399b4558b2d19207dfc824a6",
   "excluded_events": [
     {
       "event": {
