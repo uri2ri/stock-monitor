@@ -1,8 +1,166 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "a82b72cb9cd24a5ca6471da504451599",
+  "events": [
+    {
+      "id": "95aad2ec05fd4750b4a335c6c6348004",
+      "operation": "_set_outcome",
+      "args": [
+        "356890",
+        "자금부족",
+        "현금 부족(필요 608,025원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-29T10:14:56.464459+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "87173da02bb44645927f4551bb83ad02",
+      "operation": "_set_outcome",
+      "args": [
+        "101730",
+        "자금부족",
+        "현금 부족(필요 823,620원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-29T10:14:56.489468+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "b9957f59e7144030a7e7f691312cb5e1",
+      "owner": "52423273494:1",
+      "events": [
+        "95aad2ec05fd4750b4a335c6c6348004"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "99757273f58f4469a1fccda716d7e27f",
+        "order_no": "",
+        "order_day": null,
+        "key": "4450fc3e-53fc-8115-8d2e-cee54a4c635a",
+        "page_id": "4450fc3e-53fc-8115-8d2e-cee54a4c635a",
+        "name": "싸이버원",
+        "ticker": "356890",
+        "first_detected_at": {
+          "__datetime__": "2026-12-29T09:13:00+09:00"
+        },
+        "first_threshold": 3640.0,
+        "first_price": 3685.0,
+        "first_atr": 289.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 608,025원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-29T10:14:56.464459+09:00"
+        },
+        "latest_close": null,
+        "latest_date": null,
+        "latest_atr": null,
+        "latest_line": null,
+        "change_pct": null,
+        "atr_mult": null,
+        "dist_to_line": null,
+        "dist_to_line_atr": null,
+        "level_state": "",
+        "new_breakout": "",
+        "refresh_state": "",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4450fc3e-53fc-8115-8d2e-cee54a4c635a",
+      "fields": {
+        "outcome_reason": "현금 부족(필요 608,025원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-29T10:14:56.464459+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "4f20a8c8b2ff48718b4b3d55d7379d1a",
+      "owner": "52423273494:1",
+      "events": [
+        "87173da02bb44645927f4551bb83ad02"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "2d40ada3bdce41a2b647d2b653f29c3d",
+        "order_no": "",
+        "order_day": null,
+        "key": "4380fc3e-53fc-8121-87b4-c156638a5017",
+        "page_id": "4380fc3e-53fc-8121-87b4-c156638a5017",
+        "name": "위메이드맥스",
+        "ticker": "101730",
+        "first_detected_at": {
+          "__datetime__": "2026-12-16T09:03:00+09:00"
+        },
+        "first_threshold": 4490.0,
+        "first_price": 4965.0,
+        "first_atr": 278.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 823,620원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-29T10:14:56.489468+09:00"
+        },
+        "latest_close": 5000.0,
+        "latest_date": {
+          "__date__": "2026-12-28"
+        },
+        "latest_atr": 300.0,
+        "latest_line": 5110.0,
+        "change_pct": 11.36,
+        "atr_mult": 1.83,
+        "dist_to_line": 110.0,
+        "dist_to_line_atr": 0.37,
+        "level_state": "최초선위",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4380fc3e-53fc-8121-87b4-c156638a5017",
+      "fields": {
+        "outcome_reason": "현금 부족(필요 823,620원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-29T10:14:56.489468+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "6ab8920923cc493a8f1769d2d644da4f",
   "deliver_cursor": "927e21685563471ebb2536575e152904",
   "excluded_events": [
     {
