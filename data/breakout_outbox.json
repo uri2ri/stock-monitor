@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "4dab31499fe24879bb3a7db830c3908f",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "263860",
-          "name": "지니언스",
-          "high20": 80700.0,
-          "price": 81500.0,
-          "atr20": 7682.0
-        },
-        {
-          "__datetime__": "2026-12-29T09:13:50.193968+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "99757273f58f4469a1fccda716d7e27f",
       "operation": "record_breakout",
       "args": [
@@ -34,23 +17,6 @@
         }
       ],
       "kwargs": {}
-    },
-    {
-      "id": "9a281315619f41a1a6ecab119487555e",
-      "operation": "_set_outcome",
-      "args": [
-        "263860",
-        "자금부족",
-        "현금 부족(필요 489,000원 · 가용 354,890원)",
-        {
-          "__datetime__": "2026-12-29T09:14:47.165175+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
     },
     {
       "id": "c3e6b8a9feb1426db35b72b3502ecca4",
@@ -88,50 +54,6 @@
     }
   ],
   "plans": [
-    {
-      "id": "f2086dac18a448e29aab35c2d9ba4864",
-      "owner": "52414963670:1",
-      "events": [
-        "4dab31499fe24879bb3a7db830c3908f",
-        "9a281315619f41a1a6ecab119487555e"
-      ],
-      "record": {
-        "event_id": "4dab31499fe24879bb3a7db830c3908f",
-        "ticker": "263860",
-        "name": "지니언스",
-        "first_detected_at": {
-          "__datetime__": "2026-12-29T09:13:50.193968+09:00"
-        },
-        "first_threshold": 80700.0,
-        "first_price": 81500.0,
-        "first_atr": 7682.0,
-        "status": "추적중",
-        "outcome": "자금부족",
-        "outcome_reason": "현금 부족(필요 489,000원 · 가용 354,890원)",
-        "outcome_at": {
-          "__datetime__": "2026-12-29T09:14:47.165175+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "4dab31499fe24879bb3a7db830c3908f",
-        "ticker": "263860",
-        "name": "지니언스",
-        "first_detected_at": {
-          "__datetime__": "2026-12-29T09:13:50.193968+09:00"
-        },
-        "first_threshold": 80700.0,
-        "first_price": 81500.0,
-        "first_atr": 7682.0,
-        "status": "추적중",
-        "outcome": "자금부족",
-        "outcome_reason": "현금 부족(필요 489,000원 · 가용 354,890원)",
-        "outcome_at": {
-          "__datetime__": "2026-12-29T09:14:47.165175+09:00"
-        }
-      },
-      "state": "creating"
-    },
     {
       "id": "fdaeb81c55fc463eb9322b7f36384049",
       "owner": "52414963670:1",
@@ -174,7 +96,7 @@
           "__datetime__": "2026-12-29T09:14:47.189712+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "de6d86995c0a4f929d5e9ecae67c15d2",
@@ -239,7 +161,7 @@
     }
   ],
   "prepare_cursor": "077f2a0c2871445e9d155cff47e330e8",
-  "deliver_cursor": "f2086dac18a448e29aab35c2d9ba4864",
+  "deliver_cursor": "fdaeb81c55fc463eb9322b7f36384049",
   "excluded_events": [
     {
       "event": {
