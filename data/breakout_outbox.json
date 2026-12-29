@@ -1,8 +1,167 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "e72a2827684b4c2689bcf256b0d6a682",
+  "events": [
+    {
+      "id": "4e0d9cde9b274a8f9f874fbb99eb0a39",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "382150",
+          "name": "온코크로스",
+          "high20": 5740.0,
+          "price": 5750.0,
+          "atr20": 398.0
+        },
+        {
+          "__datetime__": "2026-12-29T12:03:38.636498+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "6e402f7635d3471cb0f5a1615684144d",
+      "operation": "_set_outcome",
+      "args": [
+        "382150",
+        "자금부족",
+        "현금 부족(필요 695,750원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-29T12:05:11.498173+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "dd316d15349046ee895ad444b9685f22",
+      "operation": "_set_outcome",
+      "args": [
+        "101730",
+        "자금부족",
+        "현금 부족(필요 833,980원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-29T12:05:11.751577+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "44beabe5136e4f05ba85fb29e4ebea81",
+      "owner": "52437865151:1",
+      "events": [
+        "4e0d9cde9b274a8f9f874fbb99eb0a39",
+        "6e402f7635d3471cb0f5a1615684144d"
+      ],
+      "record": {
+        "event_id": "4e0d9cde9b274a8f9f874fbb99eb0a39",
+        "ticker": "382150",
+        "name": "온코크로스",
+        "first_detected_at": {
+          "__datetime__": "2026-12-29T12:03:38.636498+09:00"
+        },
+        "first_threshold": 5740.0,
+        "first_price": 5750.0,
+        "first_atr": 398.0,
+        "status": "추적중",
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 695,750원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-29T12:05:11.498173+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "4e0d9cde9b274a8f9f874fbb99eb0a39",
+        "ticker": "382150",
+        "name": "온코크로스",
+        "first_detected_at": {
+          "__datetime__": "2026-12-29T12:03:38.636498+09:00"
+        },
+        "first_threshold": 5740.0,
+        "first_price": 5750.0,
+        "first_atr": 398.0,
+        "status": "추적중",
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 695,750원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-29T12:05:11.498173+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "6a84abc6a0d843eeb7e604456cbfdbc9",
+      "owner": "52437865151:1",
+      "events": [
+        "dd316d15349046ee895ad444b9685f22"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "2d40ada3bdce41a2b647d2b653f29c3d",
+        "order_no": "",
+        "order_day": null,
+        "key": "4380fc3e-53fc-8121-87b4-c156638a5017",
+        "page_id": "4380fc3e-53fc-8121-87b4-c156638a5017",
+        "name": "위메이드맥스",
+        "ticker": "101730",
+        "first_detected_at": {
+          "__datetime__": "2026-12-16T09:03:00+09:00"
+        },
+        "first_threshold": 4490.0,
+        "first_price": 4965.0,
+        "first_atr": 278.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 833,980원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-29T12:05:11.751577+09:00"
+        },
+        "latest_close": 5000.0,
+        "latest_date": {
+          "__date__": "2026-12-28"
+        },
+        "latest_atr": 300.0,
+        "latest_line": 5110.0,
+        "change_pct": 11.36,
+        "atr_mult": 1.83,
+        "dist_to_line": 110.0,
+        "dist_to_line_atr": 0.37,
+        "level_state": "최초선위",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4380fc3e-53fc-8121-87b4-c156638a5017",
+      "fields": {
+        "outcome_reason": "현금 부족(필요 833,980원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-29T12:05:11.751577+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "55e75b59c13c4087bde76b4dad581ea0",
   "deliver_cursor": "af51c0f7562f4df5a9e830afc856efb8",
   "excluded_events": [
     {
