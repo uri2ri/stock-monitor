@@ -145,6 +145,36 @@
       "value_avg_5": 434911532.0,
       "vol_active_days": 1,
       "status": "진입가능"
+    },
+    "051910": {
+      "time": "11:04",
+      "name": "LG화학",
+      "sector": "화학",
+      "market": "KOSPI",
+      "price": 277000.0,
+      "high20": 276000.0,
+      "atr20": 13330.0,
+      "gap_atr": 0.075,
+      "unit_shares": 37,
+      "value_avg_20": 45103288475.0,
+      "value_avg_5": 30707475400.0,
+      "vol_active_days": 0,
+      "status": "진입가능"
+    },
+    "099320": {
+      "time": "11:04",
+      "name": "쎄트렉아이",
+      "sector": "운송장비·부품",
+      "market": "KOSDAQ",
+      "price": 103400.0,
+      "high20": 101900.0,
+      "atr20": 6314.0,
+      "gap_atr": 0.238,
+      "unit_shares": 79,
+      "value_avg_20": 7670373560.0,
+      "value_avg_5": 5761886660.0,
+      "vol_active_days": 0,
+      "status": "진입가능"
     }
   }
 }
