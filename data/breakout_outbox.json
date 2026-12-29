@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "bfd695d2dc22439f8ba714c8853872af",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "389030",
-          "name": "지니너스",
-          "high20": 2970.0,
-          "price": 3015.0,
-          "atr20": 256.0
-        },
-        {
-          "__datetime__": "2026-12-29T11:13:45.705376+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "4a34763a145e44a2866366c948d4a82b",
       "operation": "record_breakout",
       "args": [
@@ -87,23 +70,6 @@
       }
     },
     {
-      "id": "45dc780343504e1b96aebd1ce20fbea5",
-      "operation": "_set_outcome",
-      "args": [
-        "389030",
-        "자금부족",
-        "현금 부족(필요 566,820원 · 가용 354,890원)",
-        {
-          "__datetime__": "2026-12-29T11:15:00.324840+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "ee260485f1274f5f8728fec171736d7d",
       "operation": "_set_outcome",
       "args": [
@@ -122,50 +88,6 @@
     }
   ],
   "plans": [
-    {
-      "id": "e58611e2d3924c88a93b7e54fd09f90b",
-      "owner": "52431303774:1",
-      "events": [
-        "bfd695d2dc22439f8ba714c8853872af",
-        "45dc780343504e1b96aebd1ce20fbea5"
-      ],
-      "record": {
-        "event_id": "bfd695d2dc22439f8ba714c8853872af",
-        "ticker": "389030",
-        "name": "지니너스",
-        "first_detected_at": {
-          "__datetime__": "2026-12-29T11:13:45.705376+09:00"
-        },
-        "first_threshold": 2970.0,
-        "first_price": 3015.0,
-        "first_atr": 256.0,
-        "status": "추적중",
-        "outcome": "자금부족",
-        "outcome_reason": "현금 부족(필요 566,820원 · 가용 354,890원)",
-        "outcome_at": {
-          "__datetime__": "2026-12-29T11:15:00.324840+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "bfd695d2dc22439f8ba714c8853872af",
-        "ticker": "389030",
-        "name": "지니너스",
-        "first_detected_at": {
-          "__datetime__": "2026-12-29T11:13:45.705376+09:00"
-        },
-        "first_threshold": 2970.0,
-        "first_price": 3015.0,
-        "first_atr": 256.0,
-        "status": "추적중",
-        "outcome": "자금부족",
-        "outcome_reason": "현금 부족(필요 566,820원 · 가용 354,890원)",
-        "outcome_at": {
-          "__datetime__": "2026-12-29T11:15:00.324840+09:00"
-        }
-      },
-      "state": "creating"
-    },
     {
       "id": "e3e3433a9b83472f877bb06f05d5133d",
       "owner": "52431303774:1",
@@ -208,7 +130,7 @@
           "__datetime__": "2026-12-29T11:14:52.347922+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "b3946155764a40b897c9fb5f5dbb9bf7",
@@ -401,7 +323,7 @@
     }
   ],
   "prepare_cursor": "e31a8263eae142d1aa76070a28a736c3",
-  "deliver_cursor": "e58611e2d3924c88a93b7e54fd09f90b",
+  "deliver_cursor": "e3e3433a9b83472f877bb06f05d5133d",
   "excluded_events": [
     {
       "event": {
