@@ -1,8 +1,167 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "e11084bdae154605ba18eb63b943ee3d",
+  "events": [
+    {
+      "id": "badcfeada5b94635bc7c693a882d2093",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "073240",
+          "name": "금호타이어",
+          "high20": 5350.0,
+          "price": 5380.0,
+          "atr20": 192.0
+        },
+        {
+          "__datetime__": "2026-12-29T13:03:39.151664+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "6339c2fdefe24f79a3615a3f29ef83dc",
+      "operation": "_set_outcome",
+      "args": [
+        "073240",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-28 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-29T13:04:53.021495+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "5776388e42ff4f6bac84c3090fcb6bc0",
+      "operation": "_set_outcome",
+      "args": [
+        "206640",
+        "자금부족",
+        "현금 부족(필요 1,513,750원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-29T13:04:59.715074+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "b20ad5d02a5848a5b5591aaab7b911f6",
+      "owner": "52445680287:1",
+      "events": [
+        "badcfeada5b94635bc7c693a882d2093",
+        "6339c2fdefe24f79a3615a3f29ef83dc"
+      ],
+      "record": {
+        "event_id": "badcfeada5b94635bc7c693a882d2093",
+        "ticker": "073240",
+        "name": "금호타이어",
+        "first_detected_at": {
+          "__datetime__": "2026-12-29T13:03:39.151664+09:00"
+        },
+        "first_threshold": 5350.0,
+        "first_price": 5380.0,
+        "first_atr": 192.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-28 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-29T13:04:53.021495+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "badcfeada5b94635bc7c693a882d2093",
+        "ticker": "073240",
+        "name": "금호타이어",
+        "first_detected_at": {
+          "__datetime__": "2026-12-29T13:03:39.151664+09:00"
+        },
+        "first_threshold": 5350.0,
+        "first_price": 5380.0,
+        "first_atr": 192.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-28 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-29T13:04:53.021495+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "5275bf6a25b242abb4f2d5aa6219348d",
+      "owner": "52445680287:1",
+      "events": [
+        "5776388e42ff4f6bac84c3090fcb6bc0"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "33cc18237c6c4b0b9c0c4e0c2233aeec",
+        "order_no": "",
+        "order_day": null,
+        "key": "4300fc3e-53fc-81b9-a832-eb976fef1153",
+        "page_id": "4300fc3e-53fc-81b9-a832-eb976fef1153",
+        "name": "바디텍메드",
+        "ticker": "206640",
+        "first_detected_at": {
+          "__datetime__": "2026-12-08T15:03:00+09:00"
+        },
+        "first_threshold": 11070.0,
+        "first_price": 11080.0,
+        "first_atr": 427.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 1,513,750원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-29T13:04:59.715074+09:00"
+        },
+        "latest_close": 11870.0,
+        "latest_date": {
+          "__date__": "2026-12-28"
+        },
+        "latest_atr": 388.0,
+        "latest_line": 12100.0,
+        "change_pct": 7.23,
+        "atr_mult": 1.87,
+        "dist_to_line": 230.0,
+        "dist_to_line_atr": 0.59,
+        "level_state": "최초선위",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4300fc3e-53fc-81b9-a832-eb976fef1153",
+      "fields": {
+        "outcome_reason": "현금 부족(필요 1,513,750원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-29T13:04:59.715074+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "e7ef80d0790643a7bb08ace121f47135",
   "deliver_cursor": "afed5d8584b74ba8951c026000376dc1",
   "excluded_events": [
     {
