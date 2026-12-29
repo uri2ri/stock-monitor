@@ -1,8 +1,88 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "a2faff96675d4ba4ac7658940b782aaf",
+  "events": [
+    {
+      "id": "f1ebde7e471a450ea322e9928193356a",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "0015S0",
+          "name": "페스카로",
+          "high20": 13190.0,
+          "price": 13500.0,
+          "atr20": 965.0
+        },
+        {
+          "__datetime__": "2026-12-29T09:03:49.129765+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "cdfc299f9ba948a9a9749401a94bd47f",
+      "operation": "_set_outcome",
+      "args": [
+        "0015S0",
+        "미주문",
+        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        {
+          "__datetime__": "2026-12-29T09:03:56.106729+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "01d6c290aa5341fcaae6c85465d5f9cb",
+      "owner": "52413509752:1",
+      "events": [
+        "f1ebde7e471a450ea322e9928193356a",
+        "cdfc299f9ba948a9a9749401a94bd47f"
+      ],
+      "record": {
+        "event_id": "f1ebde7e471a450ea322e9928193356a",
+        "ticker": "0015S0",
+        "name": "페스카로",
+        "first_detected_at": {
+          "__datetime__": "2026-12-29T09:03:49.129765+09:00"
+        },
+        "first_threshold": 13190.0,
+        "first_price": 13500.0,
+        "first_atr": 965.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        "outcome_at": {
+          "__datetime__": "2026-12-29T09:03:56.106729+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "f1ebde7e471a450ea322e9928193356a",
+        "ticker": "0015S0",
+        "name": "페스카로",
+        "first_detected_at": {
+          "__datetime__": "2026-12-29T09:03:49.129765+09:00"
+        },
+        "first_threshold": 13190.0,
+        "first_price": 13500.0,
+        "first_atr": 965.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        "outcome_at": {
+          "__datetime__": "2026-12-29T09:03:56.106729+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "cdfc299f9ba948a9a9749401a94bd47f",
   "deliver_cursor": "db8c37c265ff45be8718906033528b31",
   "excluded_events": [
     {
