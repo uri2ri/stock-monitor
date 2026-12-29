@@ -1,8 +1,90 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "89a93626dae74eb49b39258fcbf6f9e4",
+  "events": [
+    {
+      "id": "5831c20563d346d09fff29cb16bc45bb",
+      "operation": "_set_outcome",
+      "args": [
+        "240550",
+        "자금부족",
+        "현금 부족(필요 1,058,500원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-29T10:44:56.801020+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "16fb0e3749ca4fc4bcf8627a17af99eb",
+      "owner": "52427298336:1",
+      "events": [
+        "5831c20563d346d09fff29cb16bc45bb"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "94e21960dc2f40e1a9322297b3aa7a3e",
+        "order_no": "",
+        "order_day": null,
+        "key": "43a0fc3e-53fc-812e-a34b-c9b269f083f2",
+        "page_id": "43a0fc3e-53fc-812e-a34b-c9b269f083f2",
+        "name": "동방메디컬",
+        "ticker": "240550",
+        "first_detected_at": {
+          "__datetime__": "2026-12-18T14:23:00+09:00"
+        },
+        "first_threshold": 7070.0,
+        "first_price": 7090.0,
+        "first_atr": 348.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 1,058,500원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-29T10:44:56.801020+09:00"
+        },
+        "latest_close": 6950.0,
+        "latest_date": {
+          "__date__": "2026-12-28"
+        },
+        "latest_atr": 329.0,
+        "latest_line": 7190.0,
+        "change_pct": -1.7,
+        "atr_mult": -0.34,
+        "dist_to_line": 240.0,
+        "dist_to_line_atr": 0.73,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "43a0fc3e-53fc-812e-a34b-c9b269f083f2",
+      "fields": {
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 1,058,500원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-29T10:44:56.801020+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "cf549d3d354745808754643c9c9d0854",
   "deliver_cursor": "401c13330f3b4197845552e5ca46f918",
   "excluded_events": [
     {
