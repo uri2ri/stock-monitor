@@ -1,8 +1,326 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "434cd5f0782b4115aed0a05b9591b5c1",
+  "events": [
+    {
+      "id": "b475be11b45a457981f71b38e642a3ff",
+      "operation": "_set_outcome",
+      "args": [
+        "395400",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-28 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-29T10:04:38.591467+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "89486ce970134bd79dae370506ee1cdc",
+      "operation": "_set_outcome",
+      "args": [
+        "100790",
+        "자금부족",
+        "현금 부족(필요 616,800원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-29T10:04:44.925656+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "fef82ab934414df092d5ebc6d1da55fa",
+      "operation": "_set_outcome",
+      "args": [
+        "356890",
+        "자금부족",
+        "현금 부족(필요 604,340원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-29T10:04:44.969365+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "8d96aa0834c74c2aae6be1dfb843f3f6",
+      "operation": "_set_outcome",
+      "args": [
+        "101730",
+        "자금부족",
+        "현금 부족(필요 818,440원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-29T10:04:44.991986+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "78c2f2f8fcc7492180c7c438604126b5",
+      "owner": "52421880857:1",
+      "events": [
+        "b475be11b45a457981f71b38e642a3ff"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "72a0dd089080443fad5627129c481fc7",
+        "order_no": "",
+        "order_day": null,
+        "key": "4020fc3e-53fc-81a3-bdac-f1ad0338cefb",
+        "page_id": "4020fc3e-53fc-81a3-bdac-f1ad0338cefb",
+        "name": "SK리츠",
+        "ticker": "395400",
+        "first_detected_at": {
+          "__datetime__": "2026-10-23T14:53:00+09:00"
+        },
+        "first_threshold": 5400.0,
+        "first_price": 5420.0,
+        "first_atr": 142.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-28 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-29T10:04:38.591467+09:00"
+        },
+        "latest_close": 5340.0,
+        "latest_date": {
+          "__date__": "2026-12-28"
+        },
+        "latest_atr": 188.0,
+        "latest_line": 5380.0,
+        "change_pct": -1.11,
+        "atr_mult": -0.42,
+        "dist_to_line": 40.0,
+        "dist_to_line_atr": 0.21,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4020fc3e-53fc-81a3-bdac-f1ad0338cefb",
+      "fields": {
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-28 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-29T10:04:38.591467+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "50bcd2fa7583410d8fb4eb48766b8107",
+      "owner": "52421880857:1",
+      "events": [
+        "89486ce970134bd79dae370506ee1cdc"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "7bc7785214a144f5bb0d3ca7fea45dc0",
+        "order_no": "",
+        "order_day": null,
+        "key": "3f10fc3e-53fc-8197-891a-c438197047c8",
+        "page_id": "3f10fc3e-53fc-8197-891a-c438197047c8",
+        "name": "미래에셋벤처투자",
+        "ticker": "100790",
+        "first_detected_at": {
+          "__datetime__": "2026-10-06T09:03:00+09:00"
+        },
+        "first_threshold": 18330.0,
+        "first_price": 19600.0,
+        "first_atr": 1307.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 616,800원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-29T10:04:44.925656+09:00"
+        },
+        "latest_close": 24400.0,
+        "latest_date": {
+          "__date__": "2026-12-28"
+        },
+        "latest_atr": 1979.0,
+        "latest_line": 25500.0,
+        "change_pct": 33.12,
+        "atr_mult": 4.64,
+        "dist_to_line": 1100.0,
+        "dist_to_line_atr": 0.56,
+        "level_state": "최초선위",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "3f10fc3e-53fc-8197-891a-c438197047c8",
+      "fields": {
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 616,800원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-29T10:04:44.925656+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "317755c207144876afa00011aa6668fd",
+      "owner": "52421880857:1",
+      "events": [
+        "fef82ab934414df092d5ebc6d1da55fa"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "99757273f58f4469a1fccda716d7e27f",
+        "order_no": "",
+        "order_day": null,
+        "key": "4450fc3e-53fc-8115-8d2e-cee54a4c635a",
+        "page_id": "4450fc3e-53fc-8115-8d2e-cee54a4c635a",
+        "name": "싸이버원",
+        "ticker": "356890",
+        "first_detected_at": {
+          "__datetime__": "2026-12-29T09:13:00+09:00"
+        },
+        "first_threshold": 3640.0,
+        "first_price": 3685.0,
+        "first_atr": 289.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 604,340원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-29T10:04:44.969365+09:00"
+        },
+        "latest_close": null,
+        "latest_date": null,
+        "latest_atr": null,
+        "latest_line": null,
+        "change_pct": null,
+        "atr_mult": null,
+        "dist_to_line": null,
+        "dist_to_line_atr": null,
+        "level_state": "",
+        "new_breakout": "",
+        "refresh_state": "",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4450fc3e-53fc-8115-8d2e-cee54a4c635a",
+      "fields": {
+        "outcome_reason": "현금 부족(필요 604,340원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-29T10:04:44.969365+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "927e21685563471ebb2536575e152904",
+      "owner": "52421880857:1",
+      "events": [
+        "8d96aa0834c74c2aae6be1dfb843f3f6"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "2d40ada3bdce41a2b647d2b653f29c3d",
+        "order_no": "",
+        "order_day": null,
+        "key": "4380fc3e-53fc-8121-87b4-c156638a5017",
+        "page_id": "4380fc3e-53fc-8121-87b4-c156638a5017",
+        "name": "위메이드맥스",
+        "ticker": "101730",
+        "first_detected_at": {
+          "__datetime__": "2026-12-16T09:03:00+09:00"
+        },
+        "first_threshold": 4490.0,
+        "first_price": 4965.0,
+        "first_atr": 278.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 818,440원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-29T10:04:44.991986+09:00"
+        },
+        "latest_close": 5000.0,
+        "latest_date": {
+          "__date__": "2026-12-28"
+        },
+        "latest_atr": 300.0,
+        "latest_line": 5110.0,
+        "change_pct": 11.36,
+        "atr_mult": 1.83,
+        "dist_to_line": 110.0,
+        "dist_to_line_atr": 0.37,
+        "level_state": "최초선위",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4380fc3e-53fc-8121-87b4-c156638a5017",
+      "fields": {
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 818,440원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-29T10:04:44.991986+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "a82b72cb9cd24a5ca6471da504451599",
   "deliver_cursor": "f844465bf38443f1893002d2bb6303c2",
   "excluded_events": [
     {
