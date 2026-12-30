@@ -583,6 +583,36 @@
       "value_avg_5": 509869317.0,
       "vol_active_days": 1,
       "status": "진입가능"
+    },
+    "047920": {
+      "time": "12:23",
+      "name": "HLB제약",
+      "sector": "일반서비스",
+      "market": "KOSDAQ",
+      "price": 7530.0,
+      "high20": 7480.0,
+      "atr20": 417.0,
+      "gap_atr": 0.12,
+      "unit_shares": 1199,
+      "value_avg_20": 1167879925.0,
+      "value_avg_5": 611471054.0,
+      "vol_active_days": 0,
+      "status": "진입가능"
+    },
+    "308430": {
+      "time": "12:23",
+      "name": "셀비온",
+      "sector": "제약",
+      "market": "KOSDAQ",
+      "price": 15500.0,
+      "high20": 15480.0,
+      "atr20": 960.0,
+      "gap_atr": 0.021,
+      "unit_shares": 520,
+      "value_avg_20": 481541512.0,
+      "value_avg_5": 951066618.0,
+      "vol_active_days": 3,
+      "status": "진입가능"
     }
   }
 }
