@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "18c6cd1b9ee1408bbda23bd490da1d8e",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "042000",
-          "name": "카페24",
-          "high20": 25600.0,
-          "price": 25700.0,
-          "atr20": 1950.0
-        },
-        {
-          "__datetime__": "2026-12-30T09:04:02.469721+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "427548b3b0184925b75bc7bae174ac2b",
       "operation": "record_breakout",
       "args": [
@@ -53,23 +36,6 @@
       }
     },
     {
-      "id": "ab11fbf7d26647ac85a89d0f11e1d8be",
-      "operation": "_set_outcome",
-      "args": [
-        "042000",
-        "미주문",
-        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        {
-          "__datetime__": "2026-12-30T09:04:15.806902+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "c316828faf5c485490758effbc4a6f1a",
       "operation": "_set_outcome",
       "args": [
@@ -88,50 +54,6 @@
     }
   ],
   "plans": [
-    {
-      "id": "e1b55e41ee6c4544afedc90231bbd0d9",
-      "owner": "52642143341:1",
-      "events": [
-        "18c6cd1b9ee1408bbda23bd490da1d8e",
-        "ab11fbf7d26647ac85a89d0f11e1d8be"
-      ],
-      "record": {
-        "event_id": "18c6cd1b9ee1408bbda23bd490da1d8e",
-        "ticker": "042000",
-        "name": "카페24",
-        "first_detected_at": {
-          "__datetime__": "2026-12-30T09:04:02.469721+09:00"
-        },
-        "first_threshold": 25600.0,
-        "first_price": 25700.0,
-        "first_atr": 1950.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-30T09:04:15.806902+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "18c6cd1b9ee1408bbda23bd490da1d8e",
-        "ticker": "042000",
-        "name": "카페24",
-        "first_detected_at": {
-          "__datetime__": "2026-12-30T09:04:02.469721+09:00"
-        },
-        "first_threshold": 25600.0,
-        "first_price": 25700.0,
-        "first_atr": 1950.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-30T09:04:15.806902+09:00"
-        }
-      },
-      "state": "creating"
-    },
     {
       "id": "32e0f86f2e234c1fba4fc120f3a6f248",
       "owner": "52642143341:1",
@@ -174,7 +96,7 @@
           "__datetime__": "2026-12-30T09:04:15.823577+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "7ad57986fca141ce8b9e246720a99a45",
@@ -240,7 +162,7 @@
     }
   ],
   "prepare_cursor": "811c5c3fb49b40a0b4130b691c61c241",
-  "deliver_cursor": "e1b55e41ee6c4544afedc90231bbd0d9",
+  "deliver_cursor": "32e0f86f2e234c1fba4fc120f3a6f248",
   "excluded_events": [
     {
       "event": {
