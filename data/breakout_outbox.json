@@ -1,8 +1,89 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "027d18e4dd7a41968eb1aba967d24b66",
+  "events": [
+    {
+      "id": "7cee3f1d90264aaa902e24f9de3025ef",
+      "operation": "_set_outcome",
+      "args": [
+        "297890",
+        "자금부족",
+        "현금 부족(필요 892,823원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-30T11:04:42.077228+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "b1a894f1368d4a759cb7505763c9d799",
+      "owner": "52659547610:1",
+      "events": [
+        "7cee3f1d90264aaa902e24f9de3025ef"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "69e880ae9876474992c674b66b179bdb",
+        "order_no": "",
+        "order_day": null,
+        "key": "4300fc3e-53fc-81f9-9609-fa6bbf269100",
+        "page_id": "4300fc3e-53fc-81f9-9609-fa6bbf269100",
+        "name": "HB솔루션",
+        "ticker": "297890",
+        "first_detected_at": {
+          "__datetime__": "2026-12-08T14:43:00+09:00"
+        },
+        "first_threshold": 1650.0,
+        "first_price": 1653.0,
+        "first_atr": 90.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 892,823원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-30T11:04:42.077228+09:00"
+        },
+        "latest_close": 1754.0,
+        "latest_date": {
+          "__date__": "2026-12-29"
+        },
+        "latest_atr": 100.0,
+        "latest_line": 1798.0,
+        "change_pct": 6.3,
+        "atr_mult": 1.16,
+        "dist_to_line": 44.0,
+        "dist_to_line_atr": 0.44,
+        "level_state": "최초선위",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4300fc3e-53fc-81f9-9609-fa6bbf269100",
+      "fields": {
+        "outcome_reason": "현금 부족(필요 892,823원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-30T11:04:42.077228+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "bbc54cac0e344b478a1d59864b3ac6a3",
   "deliver_cursor": "4bc09aae376346f6bdeadc5af4952903",
   "excluded_events": [
     {
@@ -19702,6 +19783,48 @@
       },
       "reason": "held_without_active_track",
       "resolved_by": "52658181866:1"
+    },
+    {
+      "event": {
+        "id": "6f245c00d3c040a389d004f5ddbedbd7",
+        "operation": "_set_outcome",
+        "args": [
+          "068760",
+          "자금부족",
+          "현금 부족(필요 1,438,800원 · 가용 354,890원)",
+          {
+            "__datetime__": "2026-12-30T11:04:42.022951+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "52659547610:1"
+    },
+    {
+      "event": {
+        "id": "bbc54cac0e344b478a1d59864b3ac6a3",
+        "operation": "_set_outcome",
+        "args": [
+          "078600",
+          "자금부족",
+          "현금 부족(필요 607,000원 · 가용 354,890원)",
+          {
+            "__datetime__": "2026-12-30T11:04:42.130225+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "52659547610:1"
     }
   ]
 }
