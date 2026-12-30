@@ -1,8 +1,247 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "81f608dcef76428cba4fe0bdd91231e0",
+  "events": [
+    {
+      "id": "84dd1e5058d243c4aaa14927988eec3b",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "223250",
+          "name": "드림씨아이에스",
+          "high20": 5600.0,
+          "price": 5900.0,
+          "atr20": 340.0
+        },
+        {
+          "__datetime__": "2026-12-30T09:23:45.216290+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "d5a9428392364ef28b9ef8b6ead3da32",
+      "operation": "_set_outcome",
+      "args": [
+        "223250",
+        "미주문",
+        "추격 구간(+0.88N) - 매수 대상 제외",
+        {
+          "__datetime__": "2026-12-30T09:23:45.216290+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "ab7ea91e74cb41f587519e87c0341220",
+      "operation": "_set_outcome",
+      "args": [
+        "011170",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-29 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-30T09:24:36.267414+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "8d231c7a0f574e0e98a4d977061e2826",
+      "operation": "_set_outcome",
+      "args": [
+        "241520",
+        "자금부족",
+        "현금 부족(필요 800,850원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-30T09:24:43.882491+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "5789d5597be7404ea93cccfbf4c18515",
+      "owner": "52645218120:1",
+      "events": [
+        "84dd1e5058d243c4aaa14927988eec3b",
+        "d5a9428392364ef28b9ef8b6ead3da32"
+      ],
+      "record": {
+        "event_id": "84dd1e5058d243c4aaa14927988eec3b",
+        "ticker": "223250",
+        "name": "드림씨아이에스",
+        "first_detected_at": {
+          "__datetime__": "2026-12-30T09:23:45.216290+09:00"
+        },
+        "first_threshold": 5600.0,
+        "first_price": 5900.0,
+        "first_atr": 340.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "추격 구간(+0.88N) - 매수 대상 제외",
+        "outcome_at": {
+          "__datetime__": "2026-12-30T09:23:45.216290+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "84dd1e5058d243c4aaa14927988eec3b",
+        "ticker": "223250",
+        "name": "드림씨아이에스",
+        "first_detected_at": {
+          "__datetime__": "2026-12-30T09:23:45.216290+09:00"
+        },
+        "first_threshold": 5600.0,
+        "first_price": 5900.0,
+        "first_atr": 340.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "추격 구간(+0.88N) - 매수 대상 제외",
+        "outcome_at": {
+          "__datetime__": "2026-12-30T09:23:45.216290+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "c3f535d6688a43d7b63a309509728790",
+      "owner": "52645218120:1",
+      "events": [
+        "ab7ea91e74cb41f587519e87c0341220"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "4907628f8afe4ca4941344eaed40bdb8",
+        "order_no": "",
+        "order_day": null,
+        "key": "4300fc3e-53fc-8179-a182-fcac33c720e0",
+        "page_id": "4300fc3e-53fc-8179-a182-fcac33c720e0",
+        "name": "롯데케미칼",
+        "ticker": "011170",
+        "first_detected_at": {
+          "__datetime__": "2026-12-08T11:03:00+09:00"
+        },
+        "first_threshold": 50000.0,
+        "first_price": 50100.0,
+        "first_atr": 2497.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-29 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-30T09:24:36.267414+09:00"
+        },
+        "latest_close": 60400.0,
+        "latest_date": {
+          "__date__": "2026-12-29"
+        },
+        "latest_atr": 2791.0,
+        "latest_line": 61400.0,
+        "change_pct": 20.8,
+        "atr_mult": 4.16,
+        "dist_to_line": 1000.0,
+        "dist_to_line_atr": 0.36,
+        "level_state": "최초선위",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4300fc3e-53fc-8179-a182-fcac33c720e0",
+      "fields": {
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-29 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-30T09:24:36.267414+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "e669975e17554aebaedd8cf68e5f59bf",
+      "owner": "52645218120:1",
+      "events": [
+        "8d231c7a0f574e0e98a4d977061e2826"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "2475930ec5ba46fd9604e7b3ce67d7b8",
+        "order_no": "",
+        "order_day": null,
+        "key": "3ec0fc3e-53fc-81e0-931d-d2b48150cca0",
+        "page_id": "3ec0fc3e-53fc-81e0-931d-d2b48150cca0",
+        "name": "DSC인베스트먼트",
+        "ticker": "241520",
+        "first_detected_at": {
+          "__datetime__": "2026-10-01T13:53:00+09:00"
+        },
+        "first_threshold": 8450.0,
+        "first_price": 8460.0,
+        "first_atr": 419.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 800,850원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-30T09:24:43.882491+09:00"
+        },
+        "latest_close": 8120.0,
+        "latest_date": {
+          "__date__": "2026-12-29"
+        },
+        "latest_atr": 523.0,
+        "latest_line": 8400.0,
+        "change_pct": -3.91,
+        "atr_mult": -0.79,
+        "dist_to_line": 280.0,
+        "dist_to_line_atr": 0.54,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "3ec0fc3e-53fc-81e0-931d-d2b48150cca0",
+      "fields": {
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 800,850원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-30T09:24:43.882491+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "b8ea93e45ccc4191869c12fb54f79fca",
   "deliver_cursor": "c4eca8b5566e493a9166254ed456fbdc",
   "excluded_events": [
     {
@@ -19324,6 +19563,48 @@
       },
       "reason": "held_without_active_track",
       "resolved_by": "52643710489:1"
+    },
+    {
+      "event": {
+        "id": "1c725a6fd9a447128cb1f5b19fb0a535",
+        "operation": "_set_outcome",
+        "args": [
+          "068760",
+          "자금부족",
+          "현금 부족(필요 1,438,800원 · 가용 354,890원)",
+          {
+            "__datetime__": "2026-12-30T09:24:43.758690+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "52645218120:1"
+    },
+    {
+      "event": {
+        "id": "b8ea93e45ccc4191869c12fb54f79fca",
+        "operation": "_set_outcome",
+        "args": [
+          "078600",
+          "자금부족",
+          "현금 부족(필요 607,000원 · 가용 354,890원)",
+          {
+            "__datetime__": "2026-12-30T09:24:43.946214+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "52645218120:1"
     }
   ]
 }
