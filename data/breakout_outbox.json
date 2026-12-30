@@ -1,8 +1,247 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "753c7d657ff4433fb813c28fb08d9045",
+  "events": [
+    {
+      "id": "d1ebe915a3b24775a35fc51ca6c410e4",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "006650",
+          "name": "대한유화",
+          "high20": 94900.0,
+          "price": 95100.0,
+          "atr20": 4403.0
+        },
+        {
+          "__datetime__": "2026-12-30T09:53:39.464476+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "a580a6fbd5f34006a439a09a34e6f7d6",
+      "operation": "_set_outcome",
+      "args": [
+        "006650",
+        "미주문",
+        "KOSPI 지수 필터: 2026-12-29 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        {
+          "__datetime__": "2026-12-30T09:54:48.764240+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "1417168051464f4c8abf3f915846e80e",
+      "operation": "_set_outcome",
+      "args": [
+        "241520",
+        "자금부족",
+        "현금 부족(필요 800,850원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-30T09:54:54.886558+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "2ba03bd6029c47d091011ac90099f259",
+      "operation": "_set_outcome",
+      "args": [
+        "297890",
+        "자금부족",
+        "현금 부족(필요 898,256원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-30T09:54:54.922213+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "f8cf85e9fb49485aa6e1580689501504",
+      "owner": "52649676409:1",
+      "events": [
+        "d1ebe915a3b24775a35fc51ca6c410e4",
+        "a580a6fbd5f34006a439a09a34e6f7d6"
+      ],
+      "record": {
+        "event_id": "d1ebe915a3b24775a35fc51ca6c410e4",
+        "ticker": "006650",
+        "name": "대한유화",
+        "first_detected_at": {
+          "__datetime__": "2026-12-30T09:53:39.464476+09:00"
+        },
+        "first_threshold": 94900.0,
+        "first_price": 95100.0,
+        "first_atr": 4403.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-29 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-30T09:54:48.764240+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "d1ebe915a3b24775a35fc51ca6c410e4",
+        "ticker": "006650",
+        "name": "대한유화",
+        "first_detected_at": {
+          "__datetime__": "2026-12-30T09:53:39.464476+09:00"
+        },
+        "first_threshold": 94900.0,
+        "first_price": 95100.0,
+        "first_atr": 4403.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "KOSPI 지수 필터: 2026-12-29 마감 기준 · 2026-12-15 종가 10일 저가 이탈",
+        "outcome_at": {
+          "__datetime__": "2026-12-30T09:54:48.764240+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "36b1ac935f0d49f9b7f57469c0fdc385",
+      "owner": "52649676409:1",
+      "events": [
+        "1417168051464f4c8abf3f915846e80e"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "2475930ec5ba46fd9604e7b3ce67d7b8",
+        "order_no": "",
+        "order_day": null,
+        "key": "3ec0fc3e-53fc-81e0-931d-d2b48150cca0",
+        "page_id": "3ec0fc3e-53fc-81e0-931d-d2b48150cca0",
+        "name": "DSC인베스트먼트",
+        "ticker": "241520",
+        "first_detected_at": {
+          "__datetime__": "2026-10-01T13:53:00+09:00"
+        },
+        "first_threshold": 8450.0,
+        "first_price": 8460.0,
+        "first_atr": 419.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 800,850원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-30T09:54:54.886558+09:00"
+        },
+        "latest_close": 8120.0,
+        "latest_date": {
+          "__date__": "2026-12-29"
+        },
+        "latest_atr": 523.0,
+        "latest_line": 8400.0,
+        "change_pct": -3.91,
+        "atr_mult": -0.79,
+        "dist_to_line": 280.0,
+        "dist_to_line_atr": 0.54,
+        "level_state": "최초선아래",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "3ec0fc3e-53fc-81e0-931d-d2b48150cca0",
+      "fields": {
+        "outcome_reason": "현금 부족(필요 800,850원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-30T09:54:54.886558+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "643335d86acd414e865a4974f4514d54",
+      "owner": "52649676409:1",
+      "events": [
+        "2ba03bd6029c47d091011ac90099f259"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "69e880ae9876474992c674b66b179bdb",
+        "order_no": "",
+        "order_day": null,
+        "key": "4300fc3e-53fc-81f9-9609-fa6bbf269100",
+        "page_id": "4300fc3e-53fc-81f9-9609-fa6bbf269100",
+        "name": "HB솔루션",
+        "ticker": "297890",
+        "first_detected_at": {
+          "__datetime__": "2026-12-08T14:43:00+09:00"
+        },
+        "first_threshold": 1650.0,
+        "first_price": 1653.0,
+        "first_atr": 90.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 898,256원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-30T09:54:54.922213+09:00"
+        },
+        "latest_close": 1754.0,
+        "latest_date": {
+          "__date__": "2026-12-29"
+        },
+        "latest_atr": 100.0,
+        "latest_line": 1798.0,
+        "change_pct": 6.3,
+        "atr_mult": 1.16,
+        "dist_to_line": 44.0,
+        "dist_to_line_atr": 0.44,
+        "level_state": "최초선위",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4300fc3e-53fc-81f9-9609-fa6bbf269100",
+      "fields": {
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 898,256원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-30T09:54:54.922213+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "beeb11b5da71430b889ce6f858331368",
   "deliver_cursor": "6123156ce0e2481885afa4cf3227e726",
   "excluded_events": [
     {
@@ -19450,6 +19689,48 @@
       },
       "reason": "held_without_active_track",
       "resolved_by": "52648191491:1"
+    },
+    {
+      "event": {
+        "id": "6459438b2cb942c597f2725eaf692c3f",
+        "operation": "_set_outcome",
+        "args": [
+          "068760",
+          "자금부족",
+          "현금 부족(필요 1,438,800원 · 가용 354,890원)",
+          {
+            "__datetime__": "2026-12-30T09:54:54.846537+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "52649676409:1"
+    },
+    {
+      "event": {
+        "id": "beeb11b5da71430b889ce6f858331368",
+        "operation": "_set_outcome",
+        "args": [
+          "078600",
+          "자금부족",
+          "현금 부족(필요 607,000원 · 가용 354,890원)",
+          {
+            "__datetime__": "2026-12-30T09:54:54.980171+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "52649676409:1"
     }
   ]
 }
