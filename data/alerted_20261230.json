@@ -300,6 +300,66 @@
       "value_avg_5": 4266954237.0,
       "vol_active_days": 2,
       "status": "추격금지"
+    },
+    "068270": {
+      "time": "09:33",
+      "name": "셀트리온",
+      "sector": "제약",
+      "market": "KOSPI",
+      "price": 228500.0,
+      "high20": 227000.0,
+      "atr20": 7338.0,
+      "gap_atr": 0.204,
+      "unit_shares": 68,
+      "value_avg_20": 95937744005.0,
+      "value_avg_5": 99267057700.0,
+      "vol_active_days": 2,
+      "status": "진입가능"
+    },
+    "000020": {
+      "time": "09:33",
+      "name": "동화약품",
+      "sector": "제약",
+      "market": "KOSPI",
+      "price": 5310.0,
+      "high20": 5300.0,
+      "atr20": 143.0,
+      "gap_atr": 0.07,
+      "unit_shares": 3496,
+      "value_avg_20": 334162865.0,
+      "value_avg_5": 385091978.0,
+      "vol_active_days": 3,
+      "status": "진입가능"
+    },
+    "395400": {
+      "time": "09:33",
+      "name": "SK리츠",
+      "sector": "부동산",
+      "market": "KOSPI",
+      "price": 5440.0,
+      "high20": 5420.0,
+      "atr20": 188.0,
+      "gap_atr": 0.106,
+      "unit_shares": 2659,
+      "value_avg_20": 1086642496.0,
+      "value_avg_5": 770042816.0,
+      "vol_active_days": 0,
+      "status": "진입가능"
+    },
+    "179290": {
+      "time": "09:33",
+      "name": "엠아이텍",
+      "sector": "의료·정밀기기",
+      "market": "KOSDAQ",
+      "price": 4325.0,
+      "high20": 4320.0,
+      "atr20": 164.0,
+      "gap_atr": 0.03,
+      "unit_shares": 3048,
+      "value_avg_20": 353277719.0,
+      "value_avg_5": 351880804.0,
+      "vol_active_days": 2,
+      "status": "진입가능"
     }
   }
 }
