@@ -508,6 +508,36 @@
       "value_avg_5": 1150274153.0,
       "vol_active_days": 3,
       "status": "진입가능"
+    },
+    "000700": {
+      "time": "10:13",
+      "name": "유수홀딩스",
+      "sector": "일반서비스",
+      "market": "KOSPI",
+      "price": 12875.0,
+      "high20": 12870.0,
+      "atr20": 337.0,
+      "gap_atr": 0.015,
+      "unit_shares": 1483,
+      "value_avg_20": 4213622955.0,
+      "value_avg_5": 2079695236.0,
+      "vol_active_days": 1,
+      "status": "진입가능"
+    },
+    "099430": {
+      "time": "10:13",
+      "name": "바이오플러스",
+      "sector": "제약",
+      "market": "KOSDAQ",
+      "price": 3980.0,
+      "high20": 3975.0,
+      "atr20": 172.0,
+      "gap_atr": 0.029,
+      "unit_shares": 2906,
+      "value_avg_20": 447069640.0,
+      "value_avg_5": 876662924.0,
+      "vol_active_days": 4,
+      "status": "진입가능"
     }
   }
 }
