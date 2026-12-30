@@ -2,7 +2,7 @@
   "version": 1,
   "events": [],
   "plans": [],
-  "prepare_cursor": "e7dfe482b9014986bf2987f41e87f041",
+  "prepare_cursor": "922b917d1d084dcca7161010daaf2831",
   "deliver_cursor": "f984c7a0c5cd41cab66150d60cf8e00b",
   "excluded_events": [
     {
@@ -19534,6 +19534,48 @@
       },
       "reason": "held_without_active_track",
       "resolved_by": "52652584019:1"
+    },
+    {
+      "event": {
+        "id": "31cb1026fd1b4c49aaa7a4f8fede82c3",
+        "operation": "_set_outcome",
+        "args": [
+          "068760",
+          "자금부족",
+          "현금 부족(필요 1,438,800원 · 가용 354,890원)",
+          {
+            "__datetime__": "2026-12-30T10:25:14.160892+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "52654033647:1"
+    },
+    {
+      "event": {
+        "id": "922b917d1d084dcca7161010daaf2831",
+        "operation": "_set_outcome",
+        "args": [
+          "078600",
+          "자금부족",
+          "현금 부족(필요 607,000원 · 가용 354,890원)",
+          {
+            "__datetime__": "2026-12-30T10:25:14.313439+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "52654033647:1"
     }
   ]
 }
