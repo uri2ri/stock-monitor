@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "5080e92bdc864fbb82c9944496c34179",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "208370",
-          "name": "셀바스헬스케어",
-          "high20": 2395.0,
-          "price": 2415.0,
-          "atr20": 145.0
-        },
-        {
-          "__datetime__": "2026-12-30T09:04:02.469721+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "18c6cd1b9ee1408bbda23bd490da1d8e",
       "operation": "record_breakout",
       "args": [
@@ -70,23 +53,6 @@
       }
     },
     {
-      "id": "0e3e62ae1bc746c88d686a8114474c89",
-      "operation": "_set_outcome",
-      "args": [
-        "208370",
-        "미주문",
-        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        {
-          "__datetime__": "2026-12-30T09:04:15.773108+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
-    },
-    {
       "id": "ab11fbf7d26647ac85a89d0f11e1d8be",
       "operation": "_set_outcome",
       "args": [
@@ -122,50 +88,6 @@
     }
   ],
   "plans": [
-    {
-      "id": "b7eaf41dcf584dd4906a8bc1331f6af9",
-      "owner": "52642143341:1",
-      "events": [
-        "5080e92bdc864fbb82c9944496c34179",
-        "0e3e62ae1bc746c88d686a8114474c89"
-      ],
-      "record": {
-        "event_id": "5080e92bdc864fbb82c9944496c34179",
-        "ticker": "208370",
-        "name": "셀바스헬스케어",
-        "first_detected_at": {
-          "__datetime__": "2026-12-30T09:04:02.469721+09:00"
-        },
-        "first_threshold": 2395.0,
-        "first_price": 2415.0,
-        "first_atr": 145.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-30T09:04:15.773108+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "5080e92bdc864fbb82c9944496c34179",
-        "ticker": "208370",
-        "name": "셀바스헬스케어",
-        "first_detected_at": {
-          "__datetime__": "2026-12-30T09:04:02.469721+09:00"
-        },
-        "first_threshold": 2395.0,
-        "first_price": 2415.0,
-        "first_atr": 145.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-30T09:04:15.773108+09:00"
-        }
-      },
-      "state": "creating"
-    },
     {
       "id": "e1b55e41ee6c4544afedc90231bbd0d9",
       "owner": "52642143341:1",
@@ -208,7 +130,7 @@
           "__datetime__": "2026-12-30T09:04:15.806902+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "32e0f86f2e234c1fba4fc120f3a6f248",
@@ -318,7 +240,7 @@
     }
   ],
   "prepare_cursor": "811c5c3fb49b40a0b4130b691c61c241",
-  "deliver_cursor": "b7eaf41dcf584dd4906a8bc1331f6af9",
+  "deliver_cursor": "e1b55e41ee6c4544afedc90231bbd0d9",
   "excluded_events": [
     {
       "event": {
