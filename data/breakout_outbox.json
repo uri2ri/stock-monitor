@@ -2,23 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "3ba803a4277a4a8d88c532b2927d73f8",
-      "operation": "record_breakout",
-      "args": [
-        {
-          "ticker": "005250",
-          "name": "녹십자홀딩스",
-          "high20": 10500.0,
-          "price": 10540.0,
-          "atr20": 395.0
-        },
-        {
-          "__datetime__": "2026-12-30T09:04:02.469721+09:00"
-        }
-      ],
-      "kwargs": {}
-    },
-    {
       "id": "fd9dd939f6124467b67415d77f938037",
       "operation": "record_breakout",
       "args": [
@@ -85,23 +68,6 @@
         }
       ],
       "kwargs": {}
-    },
-    {
-      "id": "92aee80e3d0f401ebb4ccad79fb37762",
-      "operation": "_set_outcome",
-      "args": [
-        "005250",
-        "미주문",
-        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        {
-          "__datetime__": "2026-12-30T09:04:15.620416+09:00"
-        }
-      ],
-      "kwargs": {
-        "order_no": "",
-        "order_day": null,
-        "identity": null
-      }
     },
     {
       "id": "295c626730084d82be74403dc3d9563f",
@@ -191,50 +157,6 @@
   ],
   "plans": [
     {
-      "id": "e28bcba9a4e74e9aab1a93270bdeb085",
-      "owner": "52642143341:1",
-      "events": [
-        "3ba803a4277a4a8d88c532b2927d73f8",
-        "92aee80e3d0f401ebb4ccad79fb37762"
-      ],
-      "record": {
-        "event_id": "3ba803a4277a4a8d88c532b2927d73f8",
-        "ticker": "005250",
-        "name": "녹십자홀딩스",
-        "first_detected_at": {
-          "__datetime__": "2026-12-30T09:04:02.469721+09:00"
-        },
-        "first_threshold": 10500.0,
-        "first_price": 10540.0,
-        "first_atr": 395.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-30T09:04:15.620416+09:00"
-        }
-      },
-      "page_id": null,
-      "fields": {
-        "event_id": "3ba803a4277a4a8d88c532b2927d73f8",
-        "ticker": "005250",
-        "name": "녹십자홀딩스",
-        "first_detected_at": {
-          "__datetime__": "2026-12-30T09:04:02.469721+09:00"
-        },
-        "first_threshold": 10500.0,
-        "first_price": 10540.0,
-        "first_atr": 395.0,
-        "status": "추적중",
-        "outcome": "미주문",
-        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
-        "outcome_at": {
-          "__datetime__": "2026-12-30T09:04:15.620416+09:00"
-        }
-      },
-      "state": "creating"
-    },
-    {
       "id": "c554b3f5d26e47f38ffb120c2a3eb949",
       "owner": "52642143341:1",
       "events": [
@@ -276,7 +198,7 @@
           "__datetime__": "2026-12-30T09:04:15.659746+09:00"
         }
       },
-      "state": "queued"
+      "state": "creating"
     },
     {
       "id": "b7eaf41dcf584dd4906a8bc1331f6af9",
@@ -474,7 +396,7 @@
     }
   ],
   "prepare_cursor": "811c5c3fb49b40a0b4130b691c61c241",
-  "deliver_cursor": "e28bcba9a4e74e9aab1a93270bdeb085",
+  "deliver_cursor": "c554b3f5d26e47f38ffb120c2a3eb949",
   "excluded_events": [
     {
       "event": {
