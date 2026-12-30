@@ -1,8 +1,89 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "1b9b9617107a445296d24a42c4a1e696",
+  "events": [
+    {
+      "id": "d592b87cfb7e4938a844f7c2a22883ac",
+      "operation": "_set_outcome",
+      "args": [
+        "321820",
+        "자금부족",
+        "현금 부족(필요 613,410원 · 가용 354,890원)",
+        {
+          "__datetime__": "2026-12-30T11:35:08.861969+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "de71c0613a5b4adfa90b22077bc9e200",
+      "owner": "52663717013:1",
+      "events": [
+        "d592b87cfb7e4938a844f7c2a22883ac"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "d02b11c822ea4dd8bd3cffa44ef4e9c0",
+        "order_no": "",
+        "order_day": null,
+        "key": "4310fc3e-53fc-8130-9404-d0e3a720815e",
+        "page_id": "4310fc3e-53fc-8130-9404-d0e3a720815e",
+        "name": "아티스트컴퍼니",
+        "ticker": "321820",
+        "first_detected_at": {
+          "__datetime__": "2026-12-09T11:33:00+09:00"
+        },
+        "first_threshold": 4310.0,
+        "first_price": 4315.0,
+        "first_atr": 367.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "자금부족",
+        "outcome_reason": "현금 부족(필요 613,410원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-30T11:35:08.861969+09:00"
+        },
+        "latest_close": 4735.0,
+        "latest_date": {
+          "__date__": "2026-12-29"
+        },
+        "latest_atr": 387.0,
+        "latest_line": 4820.0,
+        "change_pct": 9.86,
+        "atr_mult": 1.16,
+        "dist_to_line": 85.0,
+        "dist_to_line_atr": 0.22,
+        "level_state": "최초선위",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4310fc3e-53fc-8130-9404-d0e3a720815e",
+      "fields": {
+        "outcome_reason": "현금 부족(필요 613,410원 · 가용 354,890원)",
+        "outcome_at": {
+          "__datetime__": "2026-12-30T11:35:08.861969+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "c98ac585fdfa4e76a561160493cfbe06",
   "deliver_cursor": "945fef040ed84b49adee2999b37c0c4a",
   "excluded_events": [
     {
@@ -19786,6 +19867,48 @@
       },
       "reason": "held_without_active_track",
       "resolved_by": "52662335382:1"
+    },
+    {
+      "event": {
+        "id": "077e906d1724469c93962beb3fcda92f",
+        "operation": "_set_outcome",
+        "args": [
+          "068760",
+          "자금부족",
+          "현금 부족(필요 1,438,800원 · 가용 354,890원)",
+          {
+            "__datetime__": "2026-12-30T11:35:08.888016+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "52663717013:1"
+    },
+    {
+      "event": {
+        "id": "c98ac585fdfa4e76a561160493cfbe06",
+        "operation": "_set_outcome",
+        "args": [
+          "078600",
+          "자금부족",
+          "현금 부족(필요 607,000원 · 가용 354,890원)",
+          {
+            "__datetime__": "2026-12-30T11:35:09.039790+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "52663717013:1"
     }
   ]
 }
