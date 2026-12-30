@@ -1,8 +1,479 @@
 {
   "version": 1,
-  "events": [],
-  "plans": [],
-  "prepare_cursor": "0321b07809eb47d1bb7e3aa96286aafa",
+  "events": [
+    {
+      "id": "3ba803a4277a4a8d88c532b2927d73f8",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "005250",
+          "name": "녹십자홀딩스",
+          "high20": 10500.0,
+          "price": 10540.0,
+          "atr20": 395.0
+        },
+        {
+          "__datetime__": "2026-12-30T09:04:02.469721+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "fd9dd939f6124467b67415d77f938037",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "004370",
+          "name": "농심",
+          "high20": 364500.0,
+          "price": 367000.0,
+          "atr20": 10715.0
+        },
+        {
+          "__datetime__": "2026-12-30T09:04:02.469721+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "5080e92bdc864fbb82c9944496c34179",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "208370",
+          "name": "셀바스헬스케어",
+          "high20": 2395.0,
+          "price": 2415.0,
+          "atr20": 145.0
+        },
+        {
+          "__datetime__": "2026-12-30T09:04:02.469721+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "18c6cd1b9ee1408bbda23bd490da1d8e",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "042000",
+          "name": "카페24",
+          "high20": 25600.0,
+          "price": 25700.0,
+          "atr20": 1950.0
+        },
+        {
+          "__datetime__": "2026-12-30T09:04:02.469721+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "427548b3b0184925b75bc7bae174ac2b",
+      "operation": "record_breakout",
+      "args": [
+        {
+          "ticker": "453450",
+          "name": "그리드위즈",
+          "high20": 14170.0,
+          "price": 14250.0,
+          "atr20": 776.0
+        },
+        {
+          "__datetime__": "2026-12-30T09:04:02.469721+09:00"
+        }
+      ],
+      "kwargs": {}
+    },
+    {
+      "id": "92aee80e3d0f401ebb4ccad79fb37762",
+      "operation": "_set_outcome",
+      "args": [
+        "005250",
+        "미주문",
+        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        {
+          "__datetime__": "2026-12-30T09:04:15.620416+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "295c626730084d82be74403dc3d9563f",
+      "operation": "_set_outcome",
+      "args": [
+        "004370",
+        "미주문",
+        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        {
+          "__datetime__": "2026-12-30T09:04:15.659746+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "f3f9d301fd6542ae822fecac9e2addd5",
+      "operation": "_set_outcome",
+      "args": [
+        "443060",
+        "미주문",
+        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        {
+          "__datetime__": "2026-12-30T09:04:15.756390+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "0e3e62ae1bc746c88d686a8114474c89",
+      "operation": "_set_outcome",
+      "args": [
+        "208370",
+        "미주문",
+        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        {
+          "__datetime__": "2026-12-30T09:04:15.773108+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "ab11fbf7d26647ac85a89d0f11e1d8be",
+      "operation": "_set_outcome",
+      "args": [
+        "042000",
+        "미주문",
+        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        {
+          "__datetime__": "2026-12-30T09:04:15.806902+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    },
+    {
+      "id": "c316828faf5c485490758effbc4a6f1a",
+      "operation": "_set_outcome",
+      "args": [
+        "453450",
+        "미주문",
+        "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        {
+          "__datetime__": "2026-12-30T09:04:15.823577+09:00"
+        }
+      ],
+      "kwargs": {
+        "order_no": "",
+        "order_day": null,
+        "identity": null
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "e28bcba9a4e74e9aab1a93270bdeb085",
+      "owner": "52642143341:1",
+      "events": [
+        "3ba803a4277a4a8d88c532b2927d73f8",
+        "92aee80e3d0f401ebb4ccad79fb37762"
+      ],
+      "record": {
+        "event_id": "3ba803a4277a4a8d88c532b2927d73f8",
+        "ticker": "005250",
+        "name": "녹십자홀딩스",
+        "first_detected_at": {
+          "__datetime__": "2026-12-30T09:04:02.469721+09:00"
+        },
+        "first_threshold": 10500.0,
+        "first_price": 10540.0,
+        "first_atr": 395.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        "outcome_at": {
+          "__datetime__": "2026-12-30T09:04:15.620416+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "3ba803a4277a4a8d88c532b2927d73f8",
+        "ticker": "005250",
+        "name": "녹십자홀딩스",
+        "first_detected_at": {
+          "__datetime__": "2026-12-30T09:04:02.469721+09:00"
+        },
+        "first_threshold": 10500.0,
+        "first_price": 10540.0,
+        "first_atr": 395.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        "outcome_at": {
+          "__datetime__": "2026-12-30T09:04:15.620416+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "c554b3f5d26e47f38ffb120c2a3eb949",
+      "owner": "52642143341:1",
+      "events": [
+        "fd9dd939f6124467b67415d77f938037",
+        "295c626730084d82be74403dc3d9563f"
+      ],
+      "record": {
+        "event_id": "fd9dd939f6124467b67415d77f938037",
+        "ticker": "004370",
+        "name": "농심",
+        "first_detected_at": {
+          "__datetime__": "2026-12-30T09:04:02.469721+09:00"
+        },
+        "first_threshold": 364500.0,
+        "first_price": 367000.0,
+        "first_atr": 10715.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        "outcome_at": {
+          "__datetime__": "2026-12-30T09:04:15.659746+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "fd9dd939f6124467b67415d77f938037",
+        "ticker": "004370",
+        "name": "농심",
+        "first_detected_at": {
+          "__datetime__": "2026-12-30T09:04:02.469721+09:00"
+        },
+        "first_threshold": 364500.0,
+        "first_price": 367000.0,
+        "first_atr": 10715.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        "outcome_at": {
+          "__datetime__": "2026-12-30T09:04:15.659746+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "b7eaf41dcf584dd4906a8bc1331f6af9",
+      "owner": "52642143341:1",
+      "events": [
+        "5080e92bdc864fbb82c9944496c34179",
+        "0e3e62ae1bc746c88d686a8114474c89"
+      ],
+      "record": {
+        "event_id": "5080e92bdc864fbb82c9944496c34179",
+        "ticker": "208370",
+        "name": "셀바스헬스케어",
+        "first_detected_at": {
+          "__datetime__": "2026-12-30T09:04:02.469721+09:00"
+        },
+        "first_threshold": 2395.0,
+        "first_price": 2415.0,
+        "first_atr": 145.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        "outcome_at": {
+          "__datetime__": "2026-12-30T09:04:15.773108+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "5080e92bdc864fbb82c9944496c34179",
+        "ticker": "208370",
+        "name": "셀바스헬스케어",
+        "first_detected_at": {
+          "__datetime__": "2026-12-30T09:04:02.469721+09:00"
+        },
+        "first_threshold": 2395.0,
+        "first_price": 2415.0,
+        "first_atr": 145.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        "outcome_at": {
+          "__datetime__": "2026-12-30T09:04:15.773108+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "e1b55e41ee6c4544afedc90231bbd0d9",
+      "owner": "52642143341:1",
+      "events": [
+        "18c6cd1b9ee1408bbda23bd490da1d8e",
+        "ab11fbf7d26647ac85a89d0f11e1d8be"
+      ],
+      "record": {
+        "event_id": "18c6cd1b9ee1408bbda23bd490da1d8e",
+        "ticker": "042000",
+        "name": "카페24",
+        "first_detected_at": {
+          "__datetime__": "2026-12-30T09:04:02.469721+09:00"
+        },
+        "first_threshold": 25600.0,
+        "first_price": 25700.0,
+        "first_atr": 1950.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        "outcome_at": {
+          "__datetime__": "2026-12-30T09:04:15.806902+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "18c6cd1b9ee1408bbda23bd490da1d8e",
+        "ticker": "042000",
+        "name": "카페24",
+        "first_detected_at": {
+          "__datetime__": "2026-12-30T09:04:02.469721+09:00"
+        },
+        "first_threshold": 25600.0,
+        "first_price": 25700.0,
+        "first_atr": 1950.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        "outcome_at": {
+          "__datetime__": "2026-12-30T09:04:15.806902+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "32e0f86f2e234c1fba4fc120f3a6f248",
+      "owner": "52642143341:1",
+      "events": [
+        "427548b3b0184925b75bc7bae174ac2b",
+        "c316828faf5c485490758effbc4a6f1a"
+      ],
+      "record": {
+        "event_id": "427548b3b0184925b75bc7bae174ac2b",
+        "ticker": "453450",
+        "name": "그리드위즈",
+        "first_detected_at": {
+          "__datetime__": "2026-12-30T09:04:02.469721+09:00"
+        },
+        "first_threshold": 14170.0,
+        "first_price": 14250.0,
+        "first_atr": 776.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        "outcome_at": {
+          "__datetime__": "2026-12-30T09:04:15.823577+09:00"
+        }
+      },
+      "page_id": null,
+      "fields": {
+        "event_id": "427548b3b0184925b75bc7bae174ac2b",
+        "ticker": "453450",
+        "name": "그리드위즈",
+        "first_detected_at": {
+          "__datetime__": "2026-12-30T09:04:02.469721+09:00"
+        },
+        "first_threshold": 14170.0,
+        "first_price": 14250.0,
+        "first_atr": 776.0,
+        "status": "추적중",
+        "outcome": "미주문",
+        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        "outcome_at": {
+          "__datetime__": "2026-12-30T09:04:15.823577+09:00"
+        }
+      },
+      "state": "queued"
+    },
+    {
+      "id": "7ad57986fca141ce8b9e246720a99a45",
+      "owner": "52642143341:1",
+      "events": [
+        "f3f9d301fd6542ae822fecac9e2addd5"
+      ],
+      "record": {
+        "account_type": "",
+        "account_key": "",
+        "order_side": "",
+        "order_qty": null,
+        "filled_qty": null,
+        "unverified_qty": null,
+        "execution_price": null,
+        "execution_state": "",
+        "execution_checked_at": null,
+        "event_id": "04759c0961d14ea8a8794ceb22830faa",
+        "order_no": "",
+        "order_day": null,
+        "key": "4300fc3e-53fc-81ba-ba9d-e8fb8a3fe256",
+        "page_id": "4300fc3e-53fc-81ba-ba9d-e8fb8a3fe256",
+        "name": "HD현대마린솔루션",
+        "ticker": "443060",
+        "first_detected_at": {
+          "__datetime__": "2026-12-08T15:23:00+09:00"
+        },
+        "first_threshold": 197500.0,
+        "first_price": 197600.0,
+        "first_atr": 9748.0,
+        "status": "추적중",
+        "closed_reason": "",
+        "closed_at": null,
+        "outcome": "미주문",
+        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        "outcome_at": {
+          "__datetime__": "2026-12-30T09:04:15.756390+09:00"
+        },
+        "latest_close": 208000.0,
+        "latest_date": {
+          "__date__": "2026-12-29"
+        },
+        "latest_atr": 8572.0,
+        "latest_line": 210000.0,
+        "change_pct": 5.32,
+        "atr_mult": 1.08,
+        "dist_to_line": 2000.0,
+        "dist_to_line_atr": 0.23,
+        "level_state": "최초선위",
+        "new_breakout": "미해당",
+        "refresh_state": "갱신됨",
+        "refresh_note": "",
+        "user_memo": ""
+      },
+      "page_id": "4300fc3e-53fc-81ba-ba9d-e8fb8a3fe256",
+      "fields": {
+        "outcome_reason": "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+        "outcome_at": {
+          "__datetime__": "2026-12-30T09:04:15.756390+09:00"
+        }
+      },
+      "state": "queued"
+    }
+  ],
+  "prepare_cursor": "811c5c3fb49b40a0b4130b691c61c241",
   "deliver_cursor": "6270f7abc82e441581e95ac3d0a4bcfd",
   "excluded_events": [
     {
@@ -19198,6 +19669,90 @@
       },
       "reason": "held_without_active_track",
       "resolved_by": "50698259832:1"
+    },
+    {
+      "event": {
+        "id": "f0485565b280430b800692fe033d8d01",
+        "operation": "record_breakout",
+        "args": [
+          {
+            "ticker": "068760",
+            "name": "셀트리온제약",
+            "high20": 43550.0,
+            "price": 43600.0,
+            "atr20": 1483.0
+          },
+          {
+            "__datetime__": "2026-12-30T09:04:02.469721+09:00"
+          }
+        ],
+        "kwargs": {}
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "52642143341:1"
+    },
+    {
+      "event": {
+        "id": "efe654878b404bf69dcaed3c73c6f73a",
+        "operation": "record_breakout",
+        "args": [
+          {
+            "ticker": "078600",
+            "name": "대주전자재료",
+            "high20": 119400.0,
+            "price": 121400.0,
+            "atr20": 8308.0
+          },
+          {
+            "__datetime__": "2026-12-30T09:04:02.469721+09:00"
+          }
+        ],
+        "kwargs": {}
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "52642143341:1"
+    },
+    {
+      "event": {
+        "id": "b6152f40b07f4ab583bce57c4310a1c3",
+        "operation": "_set_outcome",
+        "args": [
+          "068760",
+          "미주문",
+          "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+          {
+            "__datetime__": "2026-12-30T09:04:15.705162+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "52642143341:1"
+    },
+    {
+      "event": {
+        "id": "811c5c3fb49b40a0b4130b691c61c241",
+        "operation": "_set_outcome",
+        "args": [
+          "078600",
+          "미주문",
+          "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+          {
+            "__datetime__": "2026-12-30T09:04:15.840695+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "52642143341:1"
     }
   ]
 }
