@@ -2,7 +2,7 @@
   "version": 1,
   "events": [],
   "plans": [],
-  "prepare_cursor": "0c12b18911364ab19ecb58a517862165",
+  "prepare_cursor": "e1bdcc1f51614d19be1218b2d76ce761",
   "deliver_cursor": "5b1dcd00996949229a4a07a4b7a50589",
   "excluded_events": [
     {
@@ -20668,6 +20668,48 @@
       },
       "reason": "held_without_active_track",
       "resolved_by": "52696892684:1"
+    },
+    {
+      "event": {
+        "id": "ab86c2c7261a42f28818a7e2b75c8e3e",
+        "operation": "_set_outcome",
+        "args": [
+          "068760",
+          "미주문",
+          "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+          {
+            "__datetime__": "2026-12-30T15:53:56.228566+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "52698270336:1"
+    },
+    {
+      "event": {
+        "id": "6b8c3e5149e24efcbad8e92fcc832946",
+        "operation": "_set_outcome",
+        "args": [
+          "078600",
+          "미주문",
+          "거래 시간(09:10~15:20) 밖 - 자동매수 건너뜀",
+          {
+            "__datetime__": "2026-12-30T15:53:56.371169+09:00"
+          }
+        ],
+        "kwargs": {
+          "order_no": "",
+          "order_day": null,
+          "identity": null
+        }
+      },
+      "reason": "held_without_active_track",
+      "resolved_by": "52698270336:1"
     }
   ]
 }
